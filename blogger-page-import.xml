@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+      xmlns:blogger="http://schemas.google.com/blogger/2008"
+      xmlns:gd="http://schemas.google.com/g/2005">
+  <id>tag:blogger.com,1999:blog-SECTIONOFFICERQUIZ</id>
+  <title type="text">Section Officer Quiz Page Import</title>
+  <updated>2026-11-28T00:00:00.000Z</updated>
+  <author><name>Section Officer Quiz</name></author>
+  <generator>Blogger</generator>
+  <entry>
+    <id>tag:blogger.com,1999:blog-SECTIONOFFICERQUIZ.page-section-officer-first-paper</id>
+    <published>2026-11-28T00:00:00.000Z</published>
+    <updated>2026-11-28T00:00:00.000Z</updated>
+    <title type="text">Section Officer First Paper – Online Practice</title>
+    <content type="html"><![CDATA[<div id="section-officer-quiz"></div>
+<link rel="stylesheet" href="https://YOUR-GITHUB-USERNAME.github.io/section-officer-quiz/styles.css">
+<script src="https://YOUR-GITHUB-USERNAME.github.io/section-officer-quiz/app.js"></script>]]></content>
+    <category scheme="http://schemas.google.com/g/2005#kind" term="http://schemas.google.com/blogger/2008/kind#page"/>
+    <blogger:pageName>section-officer-first-paper</blogger:pageName>
+    <blogger:status>draft</blogger:status>
+  </entry>
+</feed>

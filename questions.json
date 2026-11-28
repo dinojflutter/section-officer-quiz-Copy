@@ -1,0 +1,1459 @@
+{
+  "schemaVersion": "1.0",
+  "exam": "Section Officer (Gazetted Third Class) – Paper I: Administrative Aptitude Test",
+  "language": "English",
+  "notice": "Starter question bank for system testing and practice. Not an official question paper. Check current PSC syllabus and source references before relying on any item.",
+  "questionCount": 50,
+  "questions": [
+    {
+      "id": "GA001",
+      "part": "A",
+      "subject": "Geography",
+      "topic": "Nepal geography",
+      "difficulty": "medium",
+      "question": "Which river system drains the largest area of Nepal?",
+      "options": [
+        {
+          "id": "GA001_O1",
+          "text": "Koshi"
+        },
+        {
+          "id": "GA001_O2",
+          "text": "Gandaki"
+        },
+        {
+          "id": "GA001_O3",
+          "text": "Karnali"
+        },
+        {
+          "id": "GA001_O4",
+          "text": "Mahakali"
+        }
+      ],
+      "answer": 2,
+      "explanation": "The Karnali river system drains the largest area among Nepal's major river systems.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "GA002",
+      "part": "A",
+      "subject": "Geography",
+      "topic": "World geography",
+      "difficulty": "medium",
+      "question": "Which imaginary line is located at 0° latitude?",
+      "options": [
+        {
+          "id": "GA002_O1",
+          "text": "Tropic of Cancer"
+        },
+        {
+          "id": "GA002_O2",
+          "text": "Equator"
+        },
+        {
+          "id": "GA002_O3",
+          "text": "Prime Meridian"
+        },
+        {
+          "id": "GA002_O4",
+          "text": "Arctic Circle"
+        }
+      ],
+      "answer": 1,
+      "explanation": "The Equator is the line of 0° latitude.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "GA003",
+      "part": "A",
+      "subject": "Geography",
+      "topic": "Nepal geography",
+      "difficulty": "medium",
+      "question": "The Terai region of Nepal is mainly characterized by which type of landform?",
+      "options": [
+        {
+          "id": "GA003_O1",
+          "text": "High mountain peaks"
+        },
+        {
+          "id": "GA003_O2",
+          "text": "Rolling glaciated plateau"
+        },
+        {
+          "id": "GA003_O3",
+          "text": "Low, relatively flat plains"
+        },
+        {
+          "id": "GA003_O4",
+          "text": "Arid desert basin"
+        }
+      ],
+      "answer": 2,
+      "explanation": "The Terai is the southern lowland plain of Nepal.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "GA004",
+      "part": "A",
+      "subject": "Geography",
+      "topic": "World geography",
+      "difficulty": "medium",
+      "question": "Which is the largest ocean on Earth?",
+      "options": [
+        {
+          "id": "GA004_O1",
+          "text": "Atlantic Ocean"
+        },
+        {
+          "id": "GA004_O2",
+          "text": "Indian Ocean"
+        },
+        {
+          "id": "GA004_O3",
+          "text": "Arctic Ocean"
+        },
+        {
+          "id": "GA004_O4",
+          "text": "Pacific Ocean"
+        }
+      ],
+      "answer": 3,
+      "explanation": "The Pacific Ocean is the largest ocean by area.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "GA005",
+      "part": "A",
+      "subject": "Geography",
+      "topic": "Nepal geography",
+      "difficulty": "medium",
+      "question": "Which of the following is a major trans-Himalayan district of Nepal?",
+      "options": [
+        {
+          "id": "GA005_O1",
+          "text": "Jhapa"
+        },
+        {
+          "id": "GA005_O2",
+          "text": "Mustang"
+        },
+        {
+          "id": "GA005_O3",
+          "text": "Morang"
+        },
+        {
+          "id": "GA005_O4",
+          "text": "Saptari"
+        }
+      ],
+      "answer": 1,
+      "explanation": "Mustang lies north of the main Himalayan range and has a trans-Himalayan environment.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "GA006",
+      "part": "A",
+      "subject": "History, Culture and Social System",
+      "topic": "World history",
+      "difficulty": "medium",
+      "question": "The Magna Carta was sealed in which year?",
+      "options": [
+        {
+          "id": "GA006_O1",
+          "text": "1066"
+        },
+        {
+          "id": "GA006_O2",
+          "text": "1215"
+        },
+        {
+          "id": "GA006_O3",
+          "text": "1492"
+        },
+        {
+          "id": "GA006_O4",
+          "text": "1776"
+        }
+      ],
+      "answer": 1,
+      "explanation": "King John sealed the Magna Carta in 1215.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "GA007",
+      "part": "A",
+      "subject": "History, Culture and Social System",
+      "topic": "World history",
+      "difficulty": "medium",
+      "question": "The Industrial Revolution first began in which country?",
+      "options": [
+        {
+          "id": "GA007_O1",
+          "text": "France"
+        },
+        {
+          "id": "GA007_O2",
+          "text": "Germany"
+        },
+        {
+          "id": "GA007_O3",
+          "text": "Great Britain"
+        },
+        {
+          "id": "GA007_O4",
+          "text": "Italy"
+        }
+      ],
+      "answer": 2,
+      "explanation": "The Industrial Revolution began in Great Britain in the eighteenth century.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "GA008",
+      "part": "A",
+      "subject": "History, Culture and Social System",
+      "topic": "Nepal history",
+      "difficulty": "medium",
+      "question": "Who is traditionally credited with founding the Gorkha kingdom's Shah dynasty?",
+      "options": [
+        {
+          "id": "GA008_O1",
+          "text": "Prithvi Narayan Shah"
+        },
+        {
+          "id": "GA008_O2",
+          "text": "Dravya Shah"
+        },
+        {
+          "id": "GA008_O3",
+          "text": "Ram Shah"
+        },
+        {
+          "id": "GA008_O4",
+          "text": "Jung Bahadur Rana"
+        }
+      ],
+      "answer": 1,
+      "explanation": "Dravya Shah established the Shah rule in Gorkha in 1559.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "GA009",
+      "part": "A",
+      "subject": "History, Culture and Social System",
+      "topic": "Nepal history",
+      "difficulty": "medium",
+      "question": "The political change of 2007 BS in Nepal primarily ended which system?",
+      "options": [
+        {
+          "id": "GA009_O1",
+          "text": "Rana rule"
+        },
+        {
+          "id": "GA009_O2",
+          "text": "Panchayat system"
+        },
+        {
+          "id": "GA009_O3",
+          "text": "Party-less system"
+        },
+        {
+          "id": "GA009_O4",
+          "text": "Absolute monarchy"
+        }
+      ],
+      "answer": 0,
+      "explanation": "The 1951 political change ended the Rana oligarchy and restored a multiparty political process.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "GA010",
+      "part": "A",
+      "subject": "History, Culture and Social System",
+      "topic": "Culture",
+      "difficulty": "medium",
+      "question": "Which of the following is a UNESCO World Heritage property in Nepal?",
+      "options": [
+        {
+          "id": "GA010_O1",
+          "text": "Rara Lake"
+        },
+        {
+          "id": "GA010_O2",
+          "text": "Lumbini"
+        },
+        {
+          "id": "GA010_O3",
+          "text": "Tilicho Lake"
+        },
+        {
+          "id": "GA010_O4",
+          "text": "Gosaikunda"
+        }
+      ],
+      "answer": 1,
+      "explanation": "Lumbini, the birthplace of Gautama Buddha, is a UNESCO World Heritage property.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "GA011",
+      "part": "A",
+      "subject": "Polity and Governance",
+      "topic": "Constitution",
+      "difficulty": "medium",
+      "question": "When was the Constitution of Nepal promulgated?",
+      "options": [
+        {
+          "id": "GA011_O1",
+          "text": "20 September 2015"
+        },
+        {
+          "id": "GA011_O2",
+          "text": "28 May 2008"
+        },
+        {
+          "id": "GA011_O3",
+          "text": "18 May 2006"
+        },
+        {
+          "id": "GA011_O4",
+          "text": "15 January 2007"
+        }
+      ],
+      "answer": 0,
+      "explanation": "The Constitution of Nepal was promulgated on 20 September 2015 (3 Ashwin 2072 BS).",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "GA012",
+      "part": "A",
+      "subject": "Polity and Governance",
+      "topic": "Constitution",
+      "difficulty": "medium",
+      "question": "According to the Constitution of Nepal, sovereignty and state authority are vested in whom?",
+      "options": [
+        {
+          "id": "GA012_O1",
+          "text": "The President"
+        },
+        {
+          "id": "GA012_O2",
+          "text": "The Federal Parliament"
+        },
+        {
+          "id": "GA012_O3",
+          "text": "The Nepali people"
+        },
+        {
+          "id": "GA012_O4",
+          "text": "The Council of Ministers"
+        }
+      ],
+      "answer": 2,
+      "explanation": "The Constitution states that sovereignty and state authority are vested in the Nepali people.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "GA013",
+      "part": "A",
+      "subject": "Polity and Governance",
+      "topic": "Federalism",
+      "difficulty": "medium",
+      "question": "How many levels of government are provided for by the Constitution of Nepal?",
+      "options": [
+        {
+          "id": "GA013_O1",
+          "text": "Two"
+        },
+        {
+          "id": "GA013_O2",
+          "text": "Three"
+        },
+        {
+          "id": "GA013_O3",
+          "text": "Four"
+        },
+        {
+          "id": "GA013_O4",
+          "text": "Five"
+        }
+      ],
+      "answer": 1,
+      "explanation": "Nepal has federal, provincial and local levels of government.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "GA014",
+      "part": "A",
+      "subject": "Polity and Governance",
+      "topic": "Fundamental rights",
+      "difficulty": "medium",
+      "question": "Which part of the Constitution of Nepal contains the fundamental rights and duties?",
+      "options": [
+        {
+          "id": "GA014_O1",
+          "text": "Part 2"
+        },
+        {
+          "id": "GA014_O2",
+          "text": "Part 3"
+        },
+        {
+          "id": "GA014_O3",
+          "text": "Part 4"
+        },
+        {
+          "id": "GA014_O4",
+          "text": "Part 5"
+        }
+      ],
+      "answer": 1,
+      "explanation": "Part 3 of the Constitution contains fundamental rights and duties.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "GA015",
+      "part": "A",
+      "subject": "Economic Development",
+      "topic": "Economy",
+      "difficulty": "medium",
+      "question": "Which institution is the central bank of Nepal?",
+      "options": [
+        {
+          "id": "GA015_O1",
+          "text": "Rastriya Banijya Bank"
+        },
+        {
+          "id": "GA015_O2",
+          "text": "Nepal Bank Limited"
+        },
+        {
+          "id": "GA015_O3",
+          "text": "Nepal Rastra Bank"
+        },
+        {
+          "id": "GA015_O4",
+          "text": "Agricultural Development Bank"
+        }
+      ],
+      "answer": 2,
+      "explanation": "Nepal Rastra Bank is Nepal's central bank.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "GA016",
+      "part": "A",
+      "subject": "Economic Development",
+      "topic": "Planning",
+      "difficulty": "medium",
+      "question": "Which plan is generally regarded as Nepal's first periodic plan?",
+      "options": [
+        {
+          "id": "GA016_O1",
+          "text": "First Five-Year Plan (1956–1961)"
+        },
+        {
+          "id": "GA016_O2",
+          "text": "Second Three-Year Plan (1962–1965)"
+        },
+        {
+          "id": "GA016_O3",
+          "text": "First Perspective Plan (1970–1980)"
+        },
+        {
+          "id": "GA016_O4",
+          "text": "First Annual Plan (1951–1952)"
+        }
+      ],
+      "answer": 0,
+      "explanation": "Nepal's First Plan began in 1956 and covered 1956–1961.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "GA017",
+      "part": "A",
+      "subject": "Economic Development",
+      "topic": "Infrastructure",
+      "difficulty": "medium",
+      "question": "Which sector is a major source of foreign-exchange earnings for Nepal?",
+      "options": [
+        {
+          "id": "GA017_O1",
+          "text": "Tourism"
+        },
+        {
+          "id": "GA017_O2",
+          "text": "Coal mining"
+        },
+        {
+          "id": "GA017_O3",
+          "text": "Ocean shipping"
+        },
+        {
+          "id": "GA017_O4",
+          "text": "Automobile manufacturing"
+        }
+      ],
+      "answer": 0,
+      "explanation": "Tourism is an important service-export and foreign-exchange earning sector for Nepal.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "GA018",
+      "part": "A",
+      "subject": "Environment and Sustainable Development",
+      "topic": "Environment",
+      "difficulty": "medium",
+      "question": "Which gas is the largest contributor to human-caused global warming in terms of total emissions?",
+      "options": [
+        {
+          "id": "GA018_O1",
+          "text": "Oxygen"
+        },
+        {
+          "id": "GA018_O2",
+          "text": "Carbon dioxide"
+        },
+        {
+          "id": "GA018_O3",
+          "text": "Argon"
+        },
+        {
+          "id": "GA018_O4",
+          "text": "Neon"
+        }
+      ],
+      "answer": 1,
+      "explanation": "Carbon dioxide is the largest contributor to anthropogenic greenhouse-gas emissions.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "GA019",
+      "part": "A",
+      "subject": "Environment and Sustainable Development",
+      "topic": "Biodiversity",
+      "difficulty": "medium",
+      "question": "Chitwan National Park is especially well known for the conservation of which animal?",
+      "options": [
+        {
+          "id": "GA019_O1",
+          "text": "One-horned rhinoceros"
+        },
+        {
+          "id": "GA019_O2",
+          "text": "Red panda"
+        },
+        {
+          "id": "GA019_O3",
+          "text": "Snow leopard"
+        },
+        {
+          "id": "GA019_O4",
+          "text": "Wild yak"
+        }
+      ],
+      "answer": 0,
+      "explanation": "Chitwan National Park is a major stronghold for the greater one-horned rhinoceros.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "GA020",
+      "part": "A",
+      "subject": "Environment and Sustainable Development",
+      "topic": "Sustainable development",
+      "difficulty": "medium",
+      "question": "Which of the following best describes sustainable development?",
+      "options": [
+        {
+          "id": "GA020_O1",
+          "text": "Using all resources as quickly as possible"
+        },
+        {
+          "id": "GA020_O2",
+          "text": "Meeting present needs without compromising future generations"
+        },
+        {
+          "id": "GA020_O3",
+          "text": "Stopping all forms of economic activity"
+        },
+        {
+          "id": "GA020_O4",
+          "text": "Prioritizing only short-term production"
+        }
+      ],
+      "answer": 1,
+      "explanation": "This is the widely used Brundtland Commission definition of sustainable development.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "GA021",
+      "part": "A",
+      "subject": "Science and Technology",
+      "topic": "Science",
+      "difficulty": "medium",
+      "question": "Which part of a plant cell contains chlorophyll?",
+      "options": [
+        {
+          "id": "GA021_O1",
+          "text": "Nucleus"
+        },
+        {
+          "id": "GA021_O2",
+          "text": "Mitochondrion"
+        },
+        {
+          "id": "GA021_O3",
+          "text": "Chloroplast"
+        },
+        {
+          "id": "GA021_O4",
+          "text": "Ribosome"
+        }
+      ],
+      "answer": 2,
+      "explanation": "Chlorophyll is located in chloroplasts, where photosynthesis occurs.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "GA022",
+      "part": "A",
+      "subject": "Science and Technology",
+      "topic": "Health",
+      "difficulty": "medium",
+      "question": "Which vitamin is produced in human skin in response to sunlight?",
+      "options": [
+        {
+          "id": "GA022_O1",
+          "text": "Vitamin A"
+        },
+        {
+          "id": "GA022_O2",
+          "text": "Vitamin C"
+        },
+        {
+          "id": "GA022_O3",
+          "text": "Vitamin D"
+        },
+        {
+          "id": "GA022_O4",
+          "text": "Vitamin K"
+        }
+      ],
+      "answer": 2,
+      "explanation": "Ultraviolet B exposure helps the skin synthesize vitamin D.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "GA023",
+      "part": "A",
+      "subject": "International Affairs",
+      "topic": "United Nations",
+      "difficulty": "medium",
+      "question": "In which year was the United Nations established?",
+      "options": [
+        {
+          "id": "GA023_O1",
+          "text": "1919"
+        },
+        {
+          "id": "GA023_O2",
+          "text": "1945"
+        },
+        {
+          "id": "GA023_O3",
+          "text": "1948"
+        },
+        {
+          "id": "GA023_O4",
+          "text": "1955"
+        }
+      ],
+      "answer": 1,
+      "explanation": "The UN officially came into existence on 24 October 1945.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "GA024",
+      "part": "A",
+      "subject": "International Affairs",
+      "topic": "Regional organizations",
+      "difficulty": "medium",
+      "question": "Where is the SAARC Secretariat located?",
+      "options": [
+        {
+          "id": "GA024_O1",
+          "text": "Dhaka"
+        },
+        {
+          "id": "GA024_O2",
+          "text": "New Delhi"
+        },
+        {
+          "id": "GA024_O3",
+          "text": "Kathmandu"
+        },
+        {
+          "id": "GA024_O4",
+          "text": "Colombo"
+        }
+      ],
+      "answer": 2,
+      "explanation": "The SAARC Secretariat is located in Kathmandu, Nepal.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "GA025",
+      "part": "A",
+      "subject": "International Affairs",
+      "topic": "International institutions",
+      "difficulty": "medium",
+      "question": "Which UN organ has primary responsibility for maintaining international peace and security?",
+      "options": [
+        {
+          "id": "GA025_O1",
+          "text": "General Assembly"
+        },
+        {
+          "id": "GA025_O2",
+          "text": "Security Council"
+        },
+        {
+          "id": "GA025_O3",
+          "text": "Economic and Social Council"
+        },
+        {
+          "id": "GA025_O4",
+          "text": "Secretariat"
+        }
+      ],
+      "answer": 1,
+      "explanation": "The UN Security Council has primary responsibility for international peace and security.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "AP001",
+      "part": "B",
+      "subject": "Verbal reasoning",
+      "topic": "Number series",
+      "difficulty": "medium",
+      "question": "Find the next number: 3, 7, 15, 31, 63, ?",
+      "options": [
+        {
+          "id": "AP001_O1",
+          "text": "95"
+        },
+        {
+          "id": "AP001_O2",
+          "text": "111"
+        },
+        {
+          "id": "AP001_O3",
+          "text": "127"
+        },
+        {
+          "id": "AP001_O4",
+          "text": "129"
+        }
+      ],
+      "answer": 2,
+      "explanation": "Each term is twice the previous term plus one: 63 × 2 + 1 = 127.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "AP002",
+      "part": "B",
+      "subject": "Verbal reasoning",
+      "topic": "Analogy",
+      "difficulty": "medium",
+      "question": "Book is to reading as fork is to:",
+      "options": [
+        {
+          "id": "AP002_O1",
+          "text": "Writing"
+        },
+        {
+          "id": "AP002_O2",
+          "text": "Eating"
+        },
+        {
+          "id": "AP002_O3",
+          "text": "Cutting"
+        },
+        {
+          "id": "AP002_O4",
+          "text": "Drawing"
+        }
+      ],
+      "answer": 1,
+      "explanation": "A book is used for reading; a fork is used for eating.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "AP003",
+      "part": "B",
+      "subject": "Verbal reasoning",
+      "topic": "Classification",
+      "difficulty": "medium",
+      "question": "Choose the item that does not belong to the group.",
+      "options": [
+        {
+          "id": "AP003_O1",
+          "text": "Square"
+        },
+        {
+          "id": "AP003_O2",
+          "text": "Triangle"
+        },
+        {
+          "id": "AP003_O3",
+          "text": "Circle"
+        },
+        {
+          "id": "AP003_O4",
+          "text": "Cube"
+        }
+      ],
+      "answer": 3,
+      "explanation": "A cube is three-dimensional; the other shapes are two-dimensional.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "AP004",
+      "part": "B",
+      "subject": "Verbal reasoning",
+      "topic": "Coding-decoding",
+      "difficulty": "medium",
+      "question": "If CAT is coded as DBU by shifting each letter one place forward, how is DOG coded?",
+      "options": [
+        {
+          "id": "AP004_O1",
+          "text": "EPH"
+        },
+        {
+          "id": "AP004_O2",
+          "text": "CNG"
+        },
+        {
+          "id": "AP004_O3",
+          "text": "FQI"
+        },
+        {
+          "id": "AP004_O4",
+          "text": "EOG"
+        }
+      ],
+      "answer": 0,
+      "explanation": "D→E, O→P and G→H, giving EPH.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "AP005",
+      "part": "B",
+      "subject": "Verbal reasoning",
+      "topic": "Direction sense",
+      "difficulty": "medium",
+      "question": "A person walks 4 km north, then 3 km east. How far is the person from the starting point?",
+      "options": [
+        {
+          "id": "AP005_O1",
+          "text": "5 km"
+        },
+        {
+          "id": "AP005_O2",
+          "text": "6 km"
+        },
+        {
+          "id": "AP005_O3",
+          "text": "7 km"
+        },
+        {
+          "id": "AP005_O4",
+          "text": "8 km"
+        }
+      ],
+      "answer": 0,
+      "explanation": "The route forms a 3–4–5 right triangle, so the straight-line distance is 5 km.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "AP006",
+      "part": "B",
+      "subject": "Quantitative aptitude",
+      "topic": "Percentage",
+      "difficulty": "medium",
+      "question": "What is 20% of 350?",
+      "options": [
+        {
+          "id": "AP006_O1",
+          "text": "50"
+        },
+        {
+          "id": "AP006_O2",
+          "text": "60"
+        },
+        {
+          "id": "AP006_O3",
+          "text": "70"
+        },
+        {
+          "id": "AP006_O4",
+          "text": "80"
+        }
+      ],
+      "answer": 2,
+      "explanation": "20% of 350 = 0.20 × 350 = 70.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "AP007",
+      "part": "B",
+      "subject": "Quantitative aptitude",
+      "topic": "Ratio",
+      "difficulty": "medium",
+      "question": "The ratio of A to B is 3:5 and their total is 64. What is B?",
+      "options": [
+        {
+          "id": "AP007_O1",
+          "text": "24"
+        },
+        {
+          "id": "AP007_O2",
+          "text": "32"
+        },
+        {
+          "id": "AP007_O3",
+          "text": "40"
+        },
+        {
+          "id": "AP007_O4",
+          "text": "48"
+        }
+      ],
+      "answer": 2,
+      "explanation": "There are 8 total parts; one part is 64 ÷ 8 = 8, so B = 5 × 8 = 40.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "AP008",
+      "part": "B",
+      "subject": "Quantitative aptitude",
+      "topic": "Average",
+      "difficulty": "medium",
+      "question": "The average of 12, 15, 18 and 25 is:",
+      "options": [
+        {
+          "id": "AP008_O1",
+          "text": "16.5"
+        },
+        {
+          "id": "AP008_O2",
+          "text": "17"
+        },
+        {
+          "id": "AP008_O3",
+          "text": "17.5"
+        },
+        {
+          "id": "AP008_O4",
+          "text": "18"
+        }
+      ],
+      "answer": 2,
+      "explanation": "The sum is 70; 70 ÷ 4 = 17.5.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "AP009",
+      "part": "B",
+      "subject": "Quantitative aptitude",
+      "topic": "Profit and loss",
+      "difficulty": "medium",
+      "question": "An item costs Rs. 800 and is sold for Rs. 920. What is the profit percentage?",
+      "options": [
+        {
+          "id": "AP009_O1",
+          "text": "10%"
+        },
+        {
+          "id": "AP009_O2",
+          "text": "12%"
+        },
+        {
+          "id": "AP009_O3",
+          "text": "15%"
+        },
+        {
+          "id": "AP009_O4",
+          "text": "20%"
+        }
+      ],
+      "answer": 2,
+      "explanation": "Profit = Rs. 120; (120 ÷ 800) × 100 = 15%.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "AP010",
+      "part": "B",
+      "subject": "Quantitative aptitude",
+      "topic": "Time and work",
+      "difficulty": "medium",
+      "question": "If 6 workers complete a task in 10 days at the same rate, how many days will 12 workers take?",
+      "options": [
+        {
+          "id": "AP010_O1",
+          "text": "4"
+        },
+        {
+          "id": "AP010_O2",
+          "text": "5"
+        },
+        {
+          "id": "AP010_O3",
+          "text": "6"
+        },
+        {
+          "id": "AP010_O4",
+          "text": "8"
+        }
+      ],
+      "answer": 1,
+      "explanation": "The work is 6 × 10 = 60 worker-days; 60 ÷ 12 = 5 days.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "AP011",
+      "part": "B",
+      "subject": "General mental ability",
+      "topic": "Ranking",
+      "difficulty": "medium",
+      "question": "Mina is taller than Sita but shorter than Gita. Who is the tallest?",
+      "options": [
+        {
+          "id": "AP011_O1",
+          "text": "Mina"
+        },
+        {
+          "id": "AP011_O2",
+          "text": "Sita"
+        },
+        {
+          "id": "AP011_O3",
+          "text": "Gita"
+        },
+        {
+          "id": "AP011_O4",
+          "text": "Cannot be determined"
+        }
+      ],
+      "answer": 2,
+      "explanation": "The given order is Gita > Mina > Sita.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "AP012",
+      "part": "B",
+      "subject": "General mental ability",
+      "topic": "Logical reasoning",
+      "difficulty": "medium",
+      "question": "All roses are flowers. Some flowers fade quickly. Which conclusion necessarily follows?",
+      "options": [
+        {
+          "id": "AP012_O1",
+          "text": "All roses fade quickly"
+        },
+        {
+          "id": "AP012_O2",
+          "text": "Some roses fade quickly"
+        },
+        {
+          "id": "AP012_O3",
+          "text": "All flowers are roses"
+        },
+        {
+          "id": "AP012_O4",
+          "text": "No conclusion about roses fading necessarily follows"
+        }
+      ],
+      "answer": 3,
+      "explanation": "The statement about some flowers does not establish whether any roses are among them.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "AP013",
+      "part": "B",
+      "subject": "Data interpretation",
+      "topic": "Data interpretation",
+      "difficulty": "medium",
+      "question": "A library issued 120 books on Monday and 150 on Tuesday. How many more books were issued on Tuesday?",
+      "options": [
+        {
+          "id": "AP013_O1",
+          "text": "20"
+        },
+        {
+          "id": "AP013_O2",
+          "text": "25"
+        },
+        {
+          "id": "AP013_O3",
+          "text": "30"
+        },
+        {
+          "id": "AP013_O4",
+          "text": "35"
+        }
+      ],
+      "answer": 2,
+      "explanation": "150 − 120 = 30.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "AP014",
+      "part": "B",
+      "subject": "Data interpretation",
+      "topic": "Data interpretation",
+      "difficulty": "medium",
+      "question": "A department has 40 staff members, of whom 25 are women. What percentage are women?",
+      "options": [
+        {
+          "id": "AP014_O1",
+          "text": "50%"
+        },
+        {
+          "id": "AP014_O2",
+          "text": "60%"
+        },
+        {
+          "id": "AP014_O3",
+          "text": "62.5%"
+        },
+        {
+          "id": "AP014_O4",
+          "text": "65%"
+        }
+      ],
+      "answer": 2,
+      "explanation": "(25 ÷ 40) × 100 = 62.5%.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "AP015",
+      "part": "B",
+      "subject": "Quantitative aptitude",
+      "topic": "Fractions",
+      "difficulty": "medium",
+      "question": "What is 3/4 of 80?",
+      "options": [
+        {
+          "id": "AP015_O1",
+          "text": "40"
+        },
+        {
+          "id": "AP015_O2",
+          "text": "50"
+        },
+        {
+          "id": "AP015_O3",
+          "text": "60"
+        },
+        {
+          "id": "AP015_O4",
+          "text": "70"
+        }
+      ],
+      "answer": 2,
+      "explanation": "80 × 3/4 = 60.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "EN001",
+      "part": "C",
+      "subject": "English",
+      "topic": "Vocabulary",
+      "difficulty": "medium",
+      "question": "Choose the closest synonym of 'prudent'.",
+      "options": [
+        {
+          "id": "EN001_O1",
+          "text": "Careless"
+        },
+        {
+          "id": "EN001_O2",
+          "text": "Wise"
+        },
+        {
+          "id": "EN001_O3",
+          "text": "Hasty"
+        },
+        {
+          "id": "EN001_O4",
+          "text": "Noisy"
+        }
+      ],
+      "answer": 1,
+      "explanation": "Prudent means acting with care, good judgment and foresight.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "EN002",
+      "part": "C",
+      "subject": "English",
+      "topic": "Vocabulary",
+      "difficulty": "medium",
+      "question": "Choose the antonym of 'scarce'.",
+      "options": [
+        {
+          "id": "EN002_O1",
+          "text": "Rare"
+        },
+        {
+          "id": "EN002_O2",
+          "text": "Limited"
+        },
+        {
+          "id": "EN002_O3",
+          "text": "Abundant"
+        },
+        {
+          "id": "EN002_O4",
+          "text": "Insufficient"
+        }
+      ],
+      "answer": 2,
+      "explanation": "Abundant means plentiful, the opposite of scarce.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "EN003",
+      "part": "C",
+      "subject": "English",
+      "topic": "Vocabulary",
+      "difficulty": "medium",
+      "question": "A person who speaks many languages is called a:",
+      "options": [
+        {
+          "id": "EN003_O1",
+          "text": "Linguist"
+        },
+        {
+          "id": "EN003_O2",
+          "text": "Polyglot"
+        },
+        {
+          "id": "EN003_O3",
+          "text": "Orator"
+        },
+        {
+          "id": "EN003_O4",
+          "text": "Novelist"
+        }
+      ],
+      "answer": 1,
+      "explanation": "A polyglot is a person who knows and uses several languages.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "EN004",
+      "part": "C",
+      "subject": "English",
+      "topic": "Grammar",
+      "difficulty": "medium",
+      "question": "Choose the grammatically correct sentence.",
+      "options": [
+        {
+          "id": "EN004_O1",
+          "text": "She do not agree."
+        },
+        {
+          "id": "EN004_O2",
+          "text": "She does not agrees."
+        },
+        {
+          "id": "EN004_O3",
+          "text": "She does not agree."
+        },
+        {
+          "id": "EN004_O4",
+          "text": "She did not agrees."
+        }
+      ],
+      "answer": 2,
+      "explanation": "After 'does not', the main verb takes its base form: agree.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "EN005",
+      "part": "C",
+      "subject": "English",
+      "topic": "Grammar",
+      "difficulty": "medium",
+      "question": "Neither the manager nor the employees _____ available yesterday.",
+      "options": [
+        {
+          "id": "EN005_O1",
+          "text": "was"
+        },
+        {
+          "id": "EN005_O2",
+          "text": "were"
+        },
+        {
+          "id": "EN005_O3",
+          "text": "is"
+        },
+        {
+          "id": "EN005_O4",
+          "text": "has been"
+        }
+      ],
+      "answer": 1,
+      "explanation": "With 'neither…nor', the verb agrees with the nearer subject; 'employees' is plural.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "EN006",
+      "part": "C",
+      "subject": "English",
+      "topic": "Grammar",
+      "difficulty": "medium",
+      "question": "Choose the correct passive form: 'The committee approved the proposal.'",
+      "options": [
+        {
+          "id": "EN006_O1",
+          "text": "The proposal approved the committee."
+        },
+        {
+          "id": "EN006_O2",
+          "text": "The proposal was approved by the committee."
+        },
+        {
+          "id": "EN006_O3",
+          "text": "The proposal is approving by the committee."
+        },
+        {
+          "id": "EN006_O4",
+          "text": "The committee was approved by the proposal."
+        }
+      ],
+      "answer": 1,
+      "explanation": "The simple past passive is formed with 'was/were + past participle'.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "EN007",
+      "part": "C",
+      "subject": "English",
+      "topic": "Prepositions",
+      "difficulty": "medium",
+      "question": "She has been working here _____ 2020.",
+      "options": [
+        {
+          "id": "EN007_O1",
+          "text": "for"
+        },
+        {
+          "id": "EN007_O2",
+          "text": "since"
+        },
+        {
+          "id": "EN007_O3",
+          "text": "from"
+        },
+        {
+          "id": "EN007_O4",
+          "text": "during"
+        }
+      ],
+      "answer": 1,
+      "explanation": "Use 'since' with a starting point in time.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "EN008",
+      "part": "C",
+      "subject": "English",
+      "topic": "Tense",
+      "difficulty": "medium",
+      "question": "By the time we arrived, the meeting _____.",
+      "options": [
+        {
+          "id": "EN008_O1",
+          "text": "starts"
+        },
+        {
+          "id": "EN008_O2",
+          "text": "has started"
+        },
+        {
+          "id": "EN008_O3",
+          "text": "had started"
+        },
+        {
+          "id": "EN008_O4",
+          "text": "will start"
+        }
+      ],
+      "answer": 2,
+      "explanation": "The past perfect describes an action completed before another past event.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "EN009",
+      "part": "C",
+      "subject": "English",
+      "topic": "Sentence structure",
+      "difficulty": "medium",
+      "question": "Choose the correct conditional sentence.",
+      "options": [
+        {
+          "id": "EN009_O1",
+          "text": "If I had known, I would have called you."
+        },
+        {
+          "id": "EN009_O2",
+          "text": "If I know, I would have called you."
+        },
+        {
+          "id": "EN009_O3",
+          "text": "If I had knew, I will call you."
+        },
+        {
+          "id": "EN009_O4",
+          "text": "If I knew yesterday, I will have called you."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The third conditional uses 'if + past perfect' and 'would have + past participle'.",
+      "source": "Original practice question; verify against current official references"
+    },
+    {
+      "id": "EN010",
+      "part": "C",
+      "subject": "English",
+      "topic": "Comprehension",
+      "difficulty": "medium",
+      "question": "Read: 'Public libraries provide access to information and learning resources regardless of a person's income.' What is the main idea?",
+      "options": [
+        {
+          "id": "EN010_O1",
+          "text": "Libraries are only for students"
+        },
+        {
+          "id": "EN010_O2",
+          "text": "Libraries support equitable access to learning resources"
+        },
+        {
+          "id": "EN010_O3",
+          "text": "Libraries replace all schools"
+        },
+        {
+          "id": "EN010_O4",
+          "text": "Libraries charge the same fee to everyone"
+        }
+      ],
+      "answer": 1,
+      "explanation": "The sentence emphasizes access to information and learning resources regardless of income.",
+      "source": "Original practice question; verify against current official references"
+    }
+  ]
+}

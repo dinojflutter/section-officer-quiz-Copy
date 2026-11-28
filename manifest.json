@@ -1,0 +1,27 @@
+{
+  "exam": "Section Officer Paper I",
+  "officialPattern": {
+    "questions": 100,
+    "marks": 100,
+    "durationMinutes": 90,
+    "passMarks": 45,
+    "negativeMarkingPerWrong": 0.2,
+    "parts": {
+      "A": {
+        "name": "General Awareness",
+        "questions": 50
+      },
+      "B": {
+        "name": "Aptitude Test",
+        "questions": 30
+      },
+      "C": {
+        "name": "English Language Competence Test",
+        "questions": 20
+      }
+    }
+  },
+  "starterBankQuestions": 50,
+  "targetQuestionBank": 15000,
+  "questionFile": "questions.json"
+}

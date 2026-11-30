@@ -22,7 +22,7 @@
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const store = { get: (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (e) { return d; } }, set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { } }, del: k => localStorage.removeItem(k) };
-  let lang = store.get(LANG, "both");
+  const lang = "en";  // questions are shown in English only
   const fmt = s => `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
   const remaining = () => Math.max(0, state.duration - Math.floor((Date.now() - state.startedAt) / 1000));
   const unitInfo = c => (state.index.units.find(u => u.code === c) || { code: c, name: c, name_np: "" });
@@ -30,19 +30,13 @@
 
   root.innerHTML = `<div class="so-shell">
     <header class="so-header"><div class="so-kicker">LOK SEWA AAYOG · EXAM PREPARATION</div><h1>Section Officer – First Paper</h1>
-      <p>Administrative Aptitude Test · प्रशासनिक अभिरुचि परीक्षण</p>
-      <div class="so-lang" role="group" aria-label="Question language"><small>Question language</small>${["en", "np", "both"].map(l => `<button data-lang="${l}" class="${l === lang ? "on" : ""}">${{ en: "English", np: "नेपाली", both: "Both / दुवै" }[l]}</button>`).join("")}</div></header>
+      <p>Administrative Aptitude Test · Online Practice</p></header>
     <div id="so-alert" class="so-alert" role="status"></div>
     <main id="so-main"><div class="so-loading">Loading question bank…</div></main>
     <footer class="so-footer">Independent learning resource. Not affiliated with or endorsed by the Public Service Commission of Nepal.</footer></div>`;
   const main = root.querySelector("#so-main"), alertBox = root.querySelector("#so-alert");
   const alert = (m, k = "info") => { alertBox.className = `so-alert show ${k}`; alertBox.textContent = m; };
   const clearAlert = () => { alertBox.className = "so-alert"; alertBox.textContent = ""; };
-  root.querySelectorAll("[data-lang]").forEach(b => b.onclick = () => {
-    lang = b.dataset.lang; store.set(LANG, lang);
-    root.querySelectorAll("[data-lang]").forEach(x => x.classList.toggle("on", x === b));
-    if (state.questions.length && !state.submitted) renderQuestion(); else if (state.submitted) renderResult(state.lastAuto);
-  });
 
   async function getJSON(path) {
     const url = BASE + path + (state.index ? `?v=${state.index.version}` : `?t=${Math.floor(Date.now() / 600000)}`);
@@ -79,7 +73,7 @@
     const weak = ix.units.map(u => ({ u, s: stats[u.code] })).filter(x => x.s && x.s.n >= 10).map(x => ({ ...x, p: x.s.c / x.s.n })).sort((a, b) => a.p - b.p).slice(0, 4);
     main.innerHTML = `
       <section class="so-summary">
-        <div class="so-stat"><strong>${ix.total.toLocaleString()}</strong><span>Questions in the bank</span></div>
+        <div class="so-stat"><strong>${ix.units.length}</strong><span>Syllabus units covered</span></div>
         <div class="so-stat"><strong>${ix.mocks.count}</strong><span>Full mock papers</span></div>
         <div class="so-stat"><strong>90 min</strong><span>100 MCQ · pass 45 · −0.2 per wrong</span></div>
       </section>
@@ -136,7 +130,7 @@
     main.innerHTML = `<section class="so-panel">${START_UNIT && preselect === START_UNIT ? "" : `<button class="so-back" id="so-back">← Back</button>`}<span class="so-eyebrow">UNIT-WISE PRACTICE</span><h2>Choose a syllabus unit</h2>
       <p class="so-muted">20 random questions from the unit, 1 minute each. In Part A you can practise only Level II (statement, match, assertion, order) questions.</p>
       ${["A", "B", "C"].map(p => `<h3>Part ${p}: ${PART[p]}</h3><div class="so-subject-grid">${ix.units.filter(u => u.part === p).map(u => `
-        <div class="so-subject-button ${u.code === preselect ? "pre" : ""}"><strong>${u.code} ${esc(u.name)}</strong><span>${esc(u.name_np)} · ${u.count} questions${u.level2 ? ` · ${u.level2} Level II` : ""}</span>
+        <div class="so-subject-button ${u.code === preselect ? "pre" : ""}"><strong>${u.code} ${esc(u.name)}</strong><span>${esc(u.part === "A" ? "Level I and Level II questions" : PART[u.part])}</span>
         <div class="so-row">${u.count ? `<button class="so-btn so-btn-primary" data-go="${u.code}">Practise</button>${u.level2 >= 10 ? `<button class="so-btn so-btn-light" data-go2="${u.code}">Level II only</button>` : ""}` : `<small class="so-muted">Coming soon</small>`}</div></div>`).join("")}</div>`).join("")}</section>`;
     on("#so-back", home);
     main.querySelectorAll("[data-go]").forEach(b => b.onclick = () => startUnit(b.dataset.go, false));
@@ -161,7 +155,7 @@
 
   function pastPicker() {
     main.innerHTML = `<section class="so-panel"><button class="so-back" id="so-back">← Back</button><span class="so-eyebrow">PAST PAPERS</span><h2>Choose a paper</h2>
-      <div class="so-subject-grid">${state.index.past.map(p => `<button class="so-subject-button" data-past="${esc(p.slug)}"><strong>${esc(p.name)}</strong><span>${p.count} questions</span></button>`).join("")}</div></section>`;
+      <div class="so-subject-grid">${state.index.past.map(p => `<button class="so-subject-button" data-past="${esc(p.slug)}"><strong>${esc(p.name)}</strong><span>Past paper</span></button>`).join("")}</div></section>`;
     on("#so-back", home);
     main.querySelectorAll("[data-past]").forEach(b => b.onclick = async () => {
       loading();

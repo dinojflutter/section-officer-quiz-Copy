@@ -23,6 +23,8 @@ PUBLISH = {"verified", "reviewed", "generated", "legacy"}
 SEED = 2081
 # Questions are published in English + Nepali; answer options and explanations in English only.
 ANSWERS_ENGLISH_ONLY = True
+# Site shows questions in English only (Nepali text stays in content/ for possible later use).
+QUESTIONS_ENGLISH_ONLY = True
 
 
 def stimuli_for(questions, stimuli):
@@ -113,6 +115,10 @@ def main():
         q = dict(q)
         q.pop("status", None)
         q.pop("reviewNote", None)
+        if QUESTIONS_ENGLISH_ONLY:
+            q.pop("question_np", None)
+            if q.get("table"):
+                q["table"] = {k: v for k, v in q["table"].items() if k != "caption_np"}
         if ANSWERS_ENGLISH_ONLY:
             q.pop("explanation_np", None)
             q["options"] = [{k: v for k, v in o.items() if k != "text_np"} for o in q["options"]]

@@ -1,6 +1,6 @@
 {
  "schemaVersion": "2.0",
- "version": "2ace441aae",
+ "version": "ea65461d7f",
  "generated": "2026-11-30",
  "exam": "Section Officer (Gazetted Third Class) – Stage I, Paper I: Administrative Aptitude Test",
  "pattern": {
@@ -31,7 +31,7 @@
    "questions": 20
   }
  },
- "total": 3411,
+ "total": 3707,
  "units": [
   {
    "code": "A1.1",
@@ -39,8 +39,8 @@
    "name": "Geography",
    "name_np": "भूगोल",
    "perPaper": 6,
-   "count": 37,
-   "level2": 11
+   "count": 75,
+   "level2": 22
   },
   {
    "code": "A1.2",
@@ -48,8 +48,8 @@
    "name": "History, Culture and Social System",
    "name_np": "इतिहास, संस्कृति र सामाजिक व्यवस्था",
    "perPaper": 6,
-   "count": 47,
-   "level2": 14
+   "count": 100,
+   "level2": 28
   },
   {
    "code": "A1.3",
@@ -57,8 +57,8 @@
    "name": "Polity and Governance",
    "name_np": "शासन पद्धति र शासन",
    "perPaper": 6,
-   "count": 68,
-   "level2": 14
+   "count": 134,
+   "level2": 29
   },
   {
    "code": "A1.4",
@@ -66,8 +66,8 @@
    "name": "Economic Development",
    "name_np": "आर्थिक विकास",
    "perPaper": 6,
-   "count": 40,
-   "level2": 9
+   "count": 66,
+   "level2": 16
   },
   {
    "code": "A1.5",
@@ -75,8 +75,8 @@
    "name": "Sustainable Development and Environment",
    "name_np": "दिगो विकास र वातावरण",
    "perPaper": 6,
-   "count": 40,
-   "level2": 12
+   "count": 75,
+   "level2": 22
   },
   {
    "code": "A1.6",
@@ -84,8 +84,8 @@
    "name": "Science and Technology",
    "name_np": "विज्ञान र प्रविधि",
    "perPaper": 6,
-   "count": 37,
-   "level2": 15
+   "count": 84,
+   "level2": 28
   },
   {
    "code": "A1.7",
@@ -93,8 +93,8 @@
    "name": "International Affairs and Institutions",
    "name_np": "अन्तर्राष्ट्रिय मामिला तथा संघसंस्था",
    "perPaper": 6,
-   "count": 50,
-   "level2": 13
+   "count": 81,
+   "level2": 23
   },
   {
    "code": "A1.8",

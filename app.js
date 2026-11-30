@@ -80,7 +80,7 @@
       ${saved ? `<div class="so-resume"><div><strong>Unfinished attempt found</strong><p>${esc(saved.title || "")} – continue where you stopped.</p></div><button class="so-btn so-btn-primary" id="so-resume">Resume</button><button class="so-btn so-btn-light" id="so-discard">Discard</button></div>` : ""}
       <section class="so-section"><div class="so-section-heading"><div><span class="so-eyebrow">CHOOSE YOUR MODE</span><h2>Start practising</h2></div></div>
         <div class="so-mode-grid">
-          <button class="so-mode-card" id="so-full"><span class="so-mode-icon">▤</span><strong>Full Mock Test</strong><span>100 questions · 90 minutes</span><small>Follows the PSC Table of Specification</small></button>
+          <button class="so-mode-card${store.get(KEY + "fullSeen", false) ? "" : " so-hint"}" id="so-full"><span class="so-mode-icon">▤</span><strong>Full Mock Test</strong><span>100 questions · 90 minutes</span><small>Follows the PSC Table of Specification</small></button>
           <button class="so-mode-card" id="so-quick"><span class="so-mode-icon">⤨</span><strong>Quick Practice</strong><span>50 questions · 45 minutes</span><small>Half-length balanced paper</small></button>
           <button class="so-mode-card" id="so-unit"><span class="so-mode-icon">▣</span><strong>Unit-wise Practice</strong><span>20 questions · ${ix.units.length} syllabus units</span><small>Target your weak areas</small></button>
           ${ix.past.length ? `<button class="so-mode-card" id="so-past"><span class="so-mode-icon">⌛</span><strong>Past Papers</strong><span>${ix.past.length} set(s)</span><small>Real PSC questions</small></button>` : ""}
@@ -91,7 +91,7 @@
       <section class="so-section"><div class="so-section-heading"><div><span class="so-eyebrow">OFFICIAL EXAM STRUCTURE</span><h2>Paper I distribution</h2></div></div>
         <div class="so-part-list">${["A", "B", "C"].map(p => `<div><span class="so-part-badge">${p}</span><div><strong>${PART[p]}</strong><small>${ix.units.filter(u => u.part === p).map(u => `${u.name} (${u.perPaper})`).join(" · ")}</small></div><b>${ix.parts[p].questions} marks</b></div>`).join("")}</div></section>
       <div class="so-note"><strong>Scoring:</strong> +1 for a correct answer, −0.20 for a wrong answer, 0 for no answer. Part A has 60% Level I (simple) and 40% Level II (statements, match, assertion–reason, order) questions, as in the official specification.</div>`;
-    on("#so-full", startRandomMock); on("#so-quick", () => startMock(null, true)); on("#so-unit", () => unitPicker());
+    on("#so-full", () => { store.set(KEY + "fullSeen", true); startRandomMock(); }); on("#so-quick", () => startMock(null, true)); on("#so-unit", () => unitPicker());
     on("#so-past", pastPicker); on("#so-resume", resume); on("#so-discard", () => { store.del(SAVE); home(); });
     main.querySelectorAll("[data-unit]").forEach(b => b.onclick = () => unitPicker(b.dataset.unit));
   }

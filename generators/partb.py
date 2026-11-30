@@ -1128,18 +1128,18 @@ def t_ds(rng):
 
 # ---------------------------------------------------------------- driver
 PLAN = {
-    "B2.1": [(t_number_series, 4), (t_letter_series, 2), (t_coding, 3), (t_alphabet_position, 1), (t_direction_distance, 2),
-             (t_facing, 1), (t_ranking, 2), (t_number_analogy, 2), (t_odd_number, 1)],
+    "B2.1": [(t_number_series, 5), (t_letter_series, 2), (t_coding, 4), (t_alphabet_position, 1), (t_direction_distance, 3),
+             (t_facing, 1), (t_ranking, 2), (t_number_analogy, 3), (t_odd_number, 2)],
     "B2.2": [(t_mirror, 3), (t_rotation_series, 3), (t_polygon_series, 1), (t_count_squares, 1), (t_count_triangles, 1),
              (t_dot_matrix, 2), (t_odd_figure, 1), (t_venn, 2)],
-    "B2.3": [(t_percent_of, 1), (t_percent_change, 1), (t_successive, 1), (t_profit_loss, 2), (t_interest, 2), (t_average, 2),
-             (t_ratio, 2), (t_time_work, 2), (t_speed, 2), (t_fraction, 1), (t_lcm_hcf, 1), (t_calendar, 1)],
-    "B2.4": [(t_syllogism, 3), (t_clock, 1), (t_cube, 1), (t_operation, 2), (t_order, 2), (t_blood, 2)],
-    "B2.5": [(t_di, 4), (t_ds, 1)],
+    "B2.3": [(t_percent_of, 1), (t_percent_change, 1), (t_successive, 2), (t_profit_loss, 3), (t_interest, 3), (t_average, 2),
+             (t_ratio, 3), (t_time_work, 3), (t_speed, 3), (t_fraction, 1), (t_lcm_hcf, 1), (t_calendar, 2)],
+    "B2.4": [(t_syllogism, 4), (t_clock, 2), (t_cube, 1), (t_operation, 3), (t_order, 2), (t_blood, 2)],
+    "B2.5": [(t_di, 4), (t_ds, 2)],
 }
 # per-template ceilings keep small parameter spaces from dominating a unit
-CAPS = {t_venn: 38, t_mirror: 170, t_rotation_series: 170, t_count_squares: 5, t_count_triangles: 15, t_polygon_series: 14, t_odd_figure: 30, t_dot_matrix: 40, t_blood: 120,
-        t_cube: 20, t_clock: 140, t_facing: 120, t_lcm_hcf: 60, t_percent_of: 60}
+CAPS = {t_venn: 38, t_mirror: 260, t_rotation_series: 260, t_count_squares: 5, t_count_triangles: 15, t_polygon_series: 14, t_odd_figure: 30, t_dot_matrix: 40, t_blood: 120,
+        t_cube: 20, t_clock: 140, t_facing: 120, t_lcm_hcf: 50, t_percent_of: 40, t_fraction: 50, t_alphabet_position: 60, t_letter_series: 80}
 
 
 def generate(unit, target, rng):

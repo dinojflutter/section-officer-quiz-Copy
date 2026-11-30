@@ -155,7 +155,11 @@
       if (code === "C3.1") {  // keep passages together
         const groups = {}; pool.forEach(q => (groups[q.stimulus || q.id] = groups[q.stimulus || q.id] || []).push(q));
         picked = shuffle(Object.values(groups)).slice(0, 4).flat();
-      } else picked = shuffle(pool).slice(0, 20);
+      } else {  // rotate through topics so one large topic cannot fill the whole set
+        const byTopic = {}; shuffle(pool).forEach(q => (byTopic[q.topic || ""] = byTopic[q.topic || ""] || []).push(q));
+        const lists = shuffle(Object.values(byTopic)); picked = [];
+        for (let k = 0; picked.length < 20 && lists.some(l => l.length); k = (k + 1) % lists.length) if (lists[k].length) picked.push(lists[k].pop());
+      }
       const u = unitInfo(code);
       begin("unit", `${code} ${u.name}${l2 ? " (Level II)" : ""}`, picked, d.stimuli, picked.length * 60, null);
     } catch (e) { fail(e); }

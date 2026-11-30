@@ -21,6 +21,7 @@ from qlib import DATA, SYLLABUS, UNITS, dump_json, iter_content, load_stimuli
 
 PUBLISH = {"verified", "reviewed", "generated", "legacy"}
 SEED = 2081
+TOPIC_CAP = 2  # max questions from one topic per unit in a paper
 # Questions are published in English + Nepali; answer options and explanations in English only.
 ANSWERS_ENGLISH_ONLY = True
 # Site shows questions in English only (Nepali text stays in content/ for possible later use).
@@ -37,8 +38,9 @@ class Pool:
     def __init__(self, items, rng):
         self.items, self.rng, self.queue = list(items), rng, []
 
-    def take(self, n, exclude):
-        out = []
+    def take(self, n, exclude, topics=None, cap=TOPIC_CAP):
+        """Take n items; at most `cap` per topic within one paper/unit so big topic tables cannot dominate."""
+        out, skipped = [], []
         guard = 0
         while len(out) < n and self.items and guard < 4 * len(self.items) + 10:
             guard += 1
@@ -46,9 +48,17 @@ class Pool:
                 self.queue = self.items[:]
                 self.rng.shuffle(self.queue)
             q = self.queue.pop()
-            if q["id"] not in exclude:
-                out.append(q)
-                exclude.add(q["id"])
+            if q["id"] in exclude:
+                continue
+            t = q.get("topic")
+            if topics is not None and topics[t] >= cap and len(skipped) < 3 * len(self.items):
+                skipped.append(q)
+                continue
+            out.append(q)
+            exclude.add(q["id"])
+            if topics is not None:
+                topics[t] += 1
+        self.queue = skipped + self.queue  # skipped items stay available for later papers
         return out
 
 
@@ -77,13 +87,14 @@ def build_mocks(by_unit, n_mocks, rng):
                 got = rng.sample(p[0]["qs"], 5) if p else []
                 used.update(q["id"] for q in got)
             elif u["part"] == "A":
+                topics = collections.Counter()
                 l2 = round(need * 0.4)
-                got = pools[(code, 2)].take(l2, used)
-                got += pools[(code, 1)].take(need - len(got), used)
+                got = pools[(code, 2)].take(l2, used, topics)
+                got += pools[(code, 1)].take(need - len(got), used, topics)
                 if len(got) < need:
-                    got += pools[(code, 0)].take(need - len(got), used)
+                    got += pools[(code, 0)].take(need - len(got), used, topics)
             else:
-                got = pools[(code, 0)].take(need, used)
+                got = pools[(code, 0)].take(need, used, collections.Counter())
             paper += got
             if len(got) < need:
                 short.append((u["part"], need - len(got)))
@@ -91,7 +102,14 @@ def build_mocks(by_unit, n_mocks, rng):
         for part, missing in short:
             extra = [q for c, qs in by_unit.items() if UNITS[c]["part"] == part for q in qs if q["id"] not in used]
             rng.shuffle(extra)
-            for q in extra[:missing]:
+            seen_topics, picked = set(), []
+            for q in extra:  # one per topic so the filler is varied
+                if q.get("topic") not in seen_topics:
+                    picked.append(q)
+                    seen_topics.add(q.get("topic"))
+                if len(picked) == missing:
+                    break
+            for q in picked:
                 used.add(q["id"])
                 paper.append(q)
         order = {"A": 0, "B": 1, "C": 2}

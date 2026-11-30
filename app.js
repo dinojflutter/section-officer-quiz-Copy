@@ -91,11 +91,19 @@
       <section class="so-section"><div class="so-section-heading"><div><span class="so-eyebrow">OFFICIAL EXAM STRUCTURE</span><h2>Paper I distribution</h2></div></div>
         <div class="so-part-list">${["A", "B", "C"].map(p => `<div><span class="so-part-badge">${p}</span><div><strong>${PART[p]}</strong><small>${ix.units.filter(u => u.part === p).map(u => `${u.name} (${u.perPaper})`).join(" · ")}</small></div><b>${ix.parts[p].questions} marks</b></div>`).join("")}</div></section>
       <div class="so-note"><strong>Scoring:</strong> +1 for a correct answer, −0.20 for a wrong answer, 0 for no answer. Part A has 60% Level I (simple) and 40% Level II (statements, match, assertion–reason, order) questions, as in the official specification.</div>`;
-    on("#so-full", mockPicker); on("#so-quick", () => startMock(null, true)); on("#so-unit", () => unitPicker());
+    on("#so-full", startRandomMock); on("#so-quick", () => startMock(null, true)); on("#so-unit", () => unitPicker());
     on("#so-past", pastPicker); on("#so-resume", resume); on("#so-discard", () => { store.del(SAVE); home(); });
     main.querySelectorAll("[data-unit]").forEach(b => b.onclick = () => unitPicker(b.dataset.unit));
   }
   const on = (sel, fn) => { const el = main.querySelector(sel); if (el) el.onclick = fn; };
+
+  // Full mock: go straight to Question 1 of a paper not yet attempted on this device
+  function startRandomMock() {
+    const n = state.index.mocks.count, done = new Set(store.get(KEY + "mocksDone", []));
+    const left = Array.from({ length: n }, (_, i) => i + 1).filter(i => !done.has(i));
+    const pick = left.length ? left : Array.from({ length: n }, (_, i) => i + 1);
+    startMock(pick[Math.floor(Math.random() * pick.length)], false);
+  }
 
   function mockPicker() {
     const n = state.index.mocks.count, done = new Set(store.get(KEY + "mocksDone", []));
@@ -278,7 +286,7 @@
   getJSON("data/index.json").then(ix => {
     state.index = ix;
     if (START_UNIT && ix.units.some(u => u.code === START_UNIT)) unitPicker(START_UNIT);
-    else if (START_MODE === "mock") mockPicker();
+    else if (START_MODE === "mock") startRandomMock();
     else home();
   }).catch(e => {
     main.innerHTML = `<section class="so-panel so-error"><h2>Question bank could not be loaded</h2><p>${esc(e.message)}</p><p>Check that GitHub Pages is published and that the script URL in the Blogger post is correct.</p></section>`;

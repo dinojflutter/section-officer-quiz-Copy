@@ -164,6 +164,17 @@ def main():
         "past": past_index,
     }
     dump_json(DATA / "index.json", index)
+
+    # Backward compatibility: browsers holding the cached v1 app.js request /questions.json.
+    # Serve them a text-only subset in the v1 shape so they never hit a 404.
+    compat_rng = random.Random(SEED)
+    simple = [q for qs in by_unit.values() for q in qs
+              if not q.get("figure") and not q.get("table") and not q.get("stimulus") and not any(o.get("svg") for o in q["options"])]
+    compat = []
+    for part, n in (("A", 150), ("B", 90), ("C", 60)):
+        pool = [q for q in simple if q["part"] == part]
+        compat += compat_rng.sample(pool, min(n, len(pool)))
+    dump_json(DATA.parent / "questions.json", {"schemaVersion": "1.0-compat", "questionCount": len(compat), "questions": compat}, compact=True)
     print(f"Built {total} questions in {len(units_index)} units, {len(mocks)} mocks "
           f"({index['mocks']['complete']} complete), {len(past_index)} past-paper sets. version {index['version']}")
 

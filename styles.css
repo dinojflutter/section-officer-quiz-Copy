@@ -29,6 +29,11 @@
 #section-officer-quiz .so-mode-card strong{font-size:17px;color:var(--so-ink)}
 #section-officer-quiz .so-mode-card span:not(.so-mode-icon){font-size:13px;color:var(--so-muted)}
 #section-officer-quiz .so-mode-card small{font-size:11px;color:var(--so-blue);margin-top:5px}
+#section-officer-quiz #so-full{position:relative;border:2px solid #e8590c;background:#fff4e6;animation:soGlow 1.6s ease-in-out infinite}
+#section-officer-quiz #so-full::after{content:"👉 Click here to start";position:absolute;top:-11px;right:12px;background:#e8590c;color:#fff;font-size:11px;font-weight:700;padding:3px 10px;border-radius:20px;letter-spacing:.2px}
+#section-officer-quiz #so-full strong{color:#d9480f}
+@keyframes soGlow{0%,100%{box-shadow:0 0 0 0 rgba(232,89,12,.45)}50%{box-shadow:0 0 0 8px rgba(232,89,12,0)}}
+@media(prefers-reduced-motion:reduce){#section-officer-quiz #so-full{animation:none}}
 #section-officer-quiz .so-mode-icon{font-size:27px;color:var(--so-blue)}
 #section-officer-quiz .so-part-list{border:1px solid var(--so-line);border-radius:14px;overflow:hidden;background:#fff}
 #section-officer-quiz .so-part-list>div{display:flex;align-items:center;gap:13px;padding:15px;border-bottom:1px solid var(--so-line)}

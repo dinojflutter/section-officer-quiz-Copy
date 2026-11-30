@@ -1,0 +1,697 @@
+{
+ "questions": [
+  {
+   "id": "GA021",
+   "unit": "A1.6",
+   "part": "A",
+   "subject": "Science and Technology",
+   "topic": "Science",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which part of a plant cell contains chlorophyll?",
+   "options": [
+    {
+     "id": "GA021_O1",
+     "text": "Nucleus"
+    },
+    {
+     "id": "GA021_O2",
+     "text": "Mitochondrion"
+    },
+    {
+     "id": "GA021_O3",
+     "text": "Chloroplast"
+    },
+    {
+     "id": "GA021_O4",
+     "text": "Ribosome"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Chlorophyll is located in chloroplasts, where photosynthesis occurs.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "GA022",
+   "unit": "A1.6",
+   "part": "A",
+   "subject": "Science and Technology",
+   "topic": "Health",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which vitamin is produced in human skin in response to sunlight?",
+   "options": [
+    {
+     "id": "GA022_O1",
+     "text": "Vitamin A"
+    },
+    {
+     "id": "GA022_O2",
+     "text": "Vitamin C"
+    },
+    {
+     "id": "GA022_O3",
+     "text": "Vitamin D"
+    },
+    {
+     "id": "GA022_O4",
+     "text": "Vitamin K"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Ultraviolet B exposure helps the skin synthesize vitamin D.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "GA141",
+   "unit": "A1.6",
+   "part": "A",
+   "subject": "Science and Technology",
+   "topic": "Basic Science",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "What is the chemical formula of water?",
+   "options": [
+    {
+     "id": "GA141_O1",
+     "text": "CO2"
+    },
+    {
+     "id": "GA141_O2",
+     "text": "H2O"
+    },
+    {
+     "id": "GA141_O3",
+     "text": "O2"
+    },
+    {
+     "id": "GA141_O4",
+     "text": "NaCl"
+    }
+   ],
+   "answer": 1,
+   "explanation": "A water molecule consists of two hydrogen atoms and one oxygen atom.",
+   "source": "Basic chemistry reference",
+   "status": "legacy"
+  },
+  {
+   "id": "GA142",
+   "unit": "A1.6",
+   "part": "A",
+   "subject": "Science and Technology",
+   "topic": "Basic Science",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Which planet is known as the Red Planet?",
+   "options": [
+    {
+     "id": "GA142_O1",
+     "text": "Venus"
+    },
+    {
+     "id": "GA142_O2",
+     "text": "Mars"
+    },
+    {
+     "id": "GA142_O3",
+     "text": "Jupiter"
+    },
+    {
+     "id": "GA142_O4",
+     "text": "Mercury"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Mars is called the Red Planet because iron minerals in its soil give its surface a reddish appearance.",
+   "source": "NASA planetary science reference",
+   "status": "legacy"
+  },
+  {
+   "id": "GA143",
+   "unit": "A1.6",
+   "part": "A",
+   "subject": "Science and Technology",
+   "topic": "Basic Science",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Which organ pumps blood throughout the human body?",
+   "options": [
+    {
+     "id": "GA143_O1",
+     "text": "Liver"
+    },
+    {
+     "id": "GA143_O2",
+     "text": "Heart"
+    },
+    {
+     "id": "GA143_O3",
+     "text": "Kidney"
+    },
+    {
+     "id": "GA143_O4",
+     "text": "Lung"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The heart pumps blood through the circulatory system, supplying oxygen and nutrients to body tissues.",
+   "source": "Basic human biology reference",
+   "status": "legacy"
+  },
+  {
+   "id": "GA145",
+   "unit": "A1.6",
+   "part": "A",
+   "subject": "Science and Technology",
+   "topic": "Basic Science",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which part of a plant is mainly responsible for photosynthesis?",
+   "options": [
+    {
+     "id": "GA145_O1",
+     "text": "Root"
+    },
+    {
+     "id": "GA145_O2",
+     "text": "Leaf"
+    },
+    {
+     "id": "GA145_O3",
+     "text": "Flower"
+    },
+    {
+     "id": "GA145_O4",
+     "text": "Seed"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Leaves contain chloroplasts with chlorophyll, which capture light energy for photosynthesis.",
+   "source": "Basic biology reference",
+   "status": "legacy"
+  },
+  {
+   "id": "GA146",
+   "unit": "A1.6",
+   "part": "A",
+   "subject": "Science and Technology",
+   "topic": "Basic Science",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which gas do plants absorb from the atmosphere during photosynthesis?",
+   "options": [
+    {
+     "id": "GA146_O1",
+     "text": "Oxygen"
+    },
+    {
+     "id": "GA146_O2",
+     "text": "Nitrogen"
+    },
+    {
+     "id": "GA146_O3",
+     "text": "Carbon dioxide"
+    },
+    {
+     "id": "GA146_O4",
+     "text": "Hydrogen"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Plants use carbon dioxide and water, together with light energy, to produce carbohydrates during photosynthesis.",
+   "source": "Basic biology reference",
+   "status": "legacy"
+  },
+  {
+   "id": "GA147",
+   "unit": "A1.6",
+   "part": "A",
+   "subject": "Science and Technology",
+   "topic": "Basic Science",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "What is the basic unit of life?",
+   "options": [
+    {
+     "id": "GA147_O1",
+     "text": "Atom"
+    },
+    {
+     "id": "GA147_O2",
+     "text": "Cell"
+    },
+    {
+     "id": "GA147_O3",
+     "text": "Organ"
+    },
+    {
+     "id": "GA147_O4",
+     "text": "Tissue"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The cell is the basic structural and functional unit of living organisms.",
+   "source": "Basic biology reference",
+   "status": "legacy"
+  },
+  {
+   "id": "GA148",
+   "unit": "A1.6",
+   "part": "A",
+   "subject": "Science and Technology",
+   "topic": "Basic Science",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which blood cells are primarily responsible for fighting infections?",
+   "options": [
+    {
+     "id": "GA148_O1",
+     "text": "Red blood cells"
+    },
+    {
+     "id": "GA148_O2",
+     "text": "White blood cells"
+    },
+    {
+     "id": "GA148_O3",
+     "text": "Platelets"
+    },
+    {
+     "id": "GA148_O4",
+     "text": "Plasma proteins only"
+    }
+   ],
+   "answer": 1,
+   "explanation": "White blood cells are important components of the immune system and help defend the body against infections.",
+   "source": "Basic human biology reference",
+   "status": "legacy"
+  },
+  {
+   "id": "GA149",
+   "unit": "A1.6",
+   "part": "A",
+   "subject": "Science and Technology",
+   "topic": "Basic Science",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Which planet is closest to the Sun?",
+   "options": [
+    {
+     "id": "GA149_O1",
+     "text": "Venus"
+    },
+    {
+     "id": "GA149_O2",
+     "text": "Earth"
+    },
+    {
+     "id": "GA149_O3",
+     "text": "Mercury"
+    },
+    {
+     "id": "GA149_O4",
+     "text": "Mars"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Mercury is the innermost planet of the Solar System.",
+   "source": "NASA planetary science reference",
+   "status": "legacy"
+  },
+  {
+   "id": "GA150",
+   "unit": "A1.6",
+   "part": "A",
+   "subject": "Science and Technology",
+   "topic": "Basic Science",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What is the approximate speed of light in a vacuum?",
+   "options": [
+    {
+     "id": "GA150_O1",
+     "text": "30,000 kilometres per second"
+    },
+    {
+     "id": "GA150_O2",
+     "text": "150,000 kilometres per second"
+    },
+    {
+     "id": "GA150_O3",
+     "text": "300,000 kilometres per second"
+    },
+    {
+     "id": "GA150_O4",
+     "text": "500,000 kilometres per second"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Light travels in a vacuum at approximately 299,792 kilometres per second.",
+   "source": "Basic physics reference",
+   "status": "legacy"
+  },
+  {
+   "id": "GA151",
+   "unit": "A1.6",
+   "part": "A",
+   "subject": "Science and Technology",
+   "topic": "Inventions and Discoveries",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Who is commonly credited with inventing the practical telephone?",
+   "options": [
+    {
+     "id": "GA151_O1",
+     "text": "Thomas Edison"
+    },
+    {
+     "id": "GA151_O2",
+     "text": "Alexander Graham Bell"
+    },
+    {
+     "id": "GA151_O3",
+     "text": "James Watt"
+    },
+    {
+     "id": "GA151_O4",
+     "text": "Isaac Newton"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Alexander Graham Bell is widely credited with the invention of the practical telephone and received a related patent in 1876.",
+   "source": "History of technology reference",
+   "status": "legacy"
+  },
+  {
+   "id": "GA152",
+   "unit": "A1.6",
+   "part": "A",
+   "subject": "Science and Technology",
+   "topic": "Inventions and Discoveries",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Who developed the theory of relativity?",
+   "options": [
+    {
+     "id": "GA152_O1",
+     "text": "Isaac Newton"
+    },
+    {
+     "id": "GA152_O2",
+     "text": "Albert Einstein"
+    },
+    {
+     "id": "GA152_O3",
+     "text": "Galileo Galilei"
+    },
+    {
+     "id": "GA152_O4",
+     "text": "Niels Bohr"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Albert Einstein developed the special and general theories of relativity.",
+   "source": "History of science reference",
+   "status": "legacy"
+  },
+  {
+   "id": "GA153",
+   "unit": "A1.6",
+   "part": "A",
+   "subject": "Science and Technology",
+   "topic": "Inventions and Discoveries",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Who is commonly credited with inventing the first successful printing press in Europe?",
+   "options": [
+    {
+     "id": "GA153_O1",
+     "text": "Johannes Gutenberg"
+    },
+    {
+     "id": "GA153_O2",
+     "text": "Leonardo da Vinci"
+    },
+    {
+     "id": "GA153_O3",
+     "text": "Galileo Galilei"
+    },
+    {
+     "id": "GA153_O4",
+     "text": "James Watt"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Johannes Gutenberg developed the movable-type printing press in Europe during the fifteenth century.",
+   "source": "History of technology reference",
+   "status": "legacy"
+  },
+  {
+   "id": "GA154",
+   "unit": "A1.6",
+   "part": "A",
+   "subject": "Science and Technology",
+   "topic": "Information Technology",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "What does CPU stand for?",
+   "options": [
+    {
+     "id": "GA154_O1",
+     "text": "Central Processing Unit"
+    },
+    {
+     "id": "GA154_O2",
+     "text": "Computer Personal Utility"
+    },
+    {
+     "id": "GA154_O3",
+     "text": "Central Program User"
+    },
+    {
+     "id": "GA154_O4",
+     "text": "Control Processing Utility"
+    }
+   ],
+   "answer": 0,
+   "explanation": "The Central Processing Unit executes instructions and performs essential processing operations in a computer.",
+   "source": "Computer fundamentals",
+   "status": "legacy"
+  },
+  {
+   "id": "GA155",
+   "unit": "A1.6",
+   "part": "A",
+   "subject": "Science and Technology",
+   "topic": "Information Technology",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Which of the following is an operating system?",
+   "options": [
+    {
+     "id": "GA155_O1",
+     "text": "Microsoft Word"
+    },
+    {
+     "id": "GA155_O2",
+     "text": "Windows"
+    },
+    {
+     "id": "GA155_O3",
+     "text": "Google Chrome"
+    },
+    {
+     "id": "GA155_O4",
+     "text": "Adobe Photoshop"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Windows is an operating system that manages computer hardware and software resources.",
+   "source": "Computer fundamentals",
+   "status": "legacy"
+  },
+  {
+   "id": "GA156",
+   "unit": "A1.6",
+   "part": "A",
+   "subject": "Science and Technology",
+   "topic": "Information Technology",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What does URL stand for?",
+   "options": [
+    {
+     "id": "GA156_O1",
+     "text": "Universal Reference Link"
+    },
+    {
+     "id": "GA156_O2",
+     "text": "Uniform Resource Locator"
+    },
+    {
+     "id": "GA156_O3",
+     "text": "United Resource Language"
+    },
+    {
+     "id": "GA156_O4",
+     "text": "Uniform Routing Location"
+    }
+   ],
+   "answer": 1,
+   "explanation": "A Uniform Resource Locator identifies the address of a resource on the internet.",
+   "source": "Internet and web fundamentals",
+   "status": "legacy"
+  },
+  {
+   "id": "GA157",
+   "unit": "A1.6",
+   "part": "A",
+   "subject": "Science and Technology",
+   "topic": "Information Technology",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which protocol is primarily used for secure communication between a web browser and a website?",
+   "options": [
+    {
+     "id": "GA157_O1",
+     "text": "FTP"
+    },
+    {
+     "id": "GA157_O2",
+     "text": "HTTPS"
+    },
+    {
+     "id": "GA157_O3",
+     "text": "SMTP"
+    },
+    {
+     "id": "GA157_O4",
+     "text": "POP3"
+    }
+   ],
+   "answer": 1,
+   "explanation": "HTTPS uses encryption through TLS to protect data exchanged between a browser and a website.",
+   "source": "Internet and web fundamentals",
+   "status": "legacy"
+  },
+  {
+   "id": "GA158",
+   "unit": "A1.6",
+   "part": "A",
+   "subject": "Science and Technology",
+   "topic": "Information Technology",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What is the primary function of a computer firewall?",
+   "options": [
+    {
+     "id": "GA158_O1",
+     "text": "To increase screen brightness"
+    },
+    {
+     "id": "GA158_O2",
+     "text": "To monitor and control network traffic"
+    },
+    {
+     "id": "GA158_O3",
+     "text": "To print documents"
+    },
+    {
+     "id": "GA158_O4",
+     "text": "To store photographs"
+    }
+   ],
+   "answer": 1,
+   "explanation": "A firewall monitors and controls incoming and outgoing network traffic according to security rules.",
+   "source": "Cybersecurity fundamentals",
+   "status": "legacy"
+  },
+  {
+   "id": "GA159",
+   "unit": "A1.6",
+   "part": "A",
+   "subject": "Science and Technology",
+   "topic": "Information Technology",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What is phishing in cybersecurity?",
+   "options": [
+    {
+     "id": "GA159_O1",
+     "text": "A method of increasing internet speed"
+    },
+    {
+     "id": "GA159_O2",
+     "text": "A fraudulent attempt to obtain sensitive information"
+    },
+    {
+     "id": "GA159_O3",
+     "text": "A process of compressing files"
+    },
+    {
+     "id": "GA159_O4",
+     "text": "A method of repairing hardware"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Phishing is a social engineering attack in which attackers impersonate trusted entities to steal sensitive information.",
+   "source": "Cybersecurity fundamentals",
+   "status": "legacy"
+  },
+  {
+   "id": "GA160",
+   "unit": "A1.6",
+   "part": "A",
+   "subject": "Science and Technology",
+   "topic": "Information Technology",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Which unit is commonly used to measure digital information?",
+   "options": [
+    {
+     "id": "GA160_O1",
+     "text": "Kilogram"
+    },
+    {
+     "id": "GA160_O2",
+     "text": "Byte"
+    },
+    {
+     "id": "GA160_O3",
+     "text": "Metre"
+    },
+    {
+     "id": "GA160_O4",
+     "text": "Litre"
+    }
+   ],
+   "answer": 1,
+   "explanation": "A byte is a standard unit of digital information, commonly consisting of eight bits.",
+   "source": "Computer fundamentals",
+   "status": "legacy"
+  }
+ ]
+}

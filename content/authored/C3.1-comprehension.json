@@ -1,0 +1,1364 @@
+{
+ "questions": [
+  {
+   "id": "C3.1-P001-Q1",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Fact finding",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "How many local-level units does the passage mention?",
+   "options": [
+    {
+     "id": "C3.1-P001-Q1_O1",
+     "text": "77"
+    },
+    {
+     "id": "C3.1-P001-Q1_O2",
+     "text": "7"
+    },
+    {
+     "id": "C3.1-P001-Q1_O3",
+     "text": "753"
+    },
+    {
+     "id": "C3.1-P001-Q1_O4",
+     "text": "308"
+    }
+   ],
+   "answer": 2,
+   "explanation": "The passage states that there are 753 units.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P001"
+  },
+  {
+   "id": "C3.1-P001-Q2",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Fact finding",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which of the following is NOT mentioned as a responsibility of local governments?",
+   "options": [
+    {
+     "id": "C3.1-P001-Q2_O1",
+     "text": "Birth registration"
+    },
+    {
+     "id": "C3.1-P001-Q2_O2",
+     "text": "Local roads"
+    },
+    {
+     "id": "C3.1-P001-Q2_O3",
+     "text": "Foreign trade"
+    },
+    {
+     "id": "C3.1-P001-Q2_O4",
+     "text": "School management"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Foreign trade is not listed.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P001"
+  },
+  {
+   "id": "C3.1-P001-Q3",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Inference",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "According to supporters, why does local government make the state more accountable?",
+   "options": [
+    {
+     "id": "C3.1-P001-Q3_O1",
+     "text": "Districts headquarters have been closed."
+    },
+    {
+     "id": "C3.1-P001-Q3_O2",
+     "text": "Local governments receive federal grants."
+    },
+    {
+     "id": "C3.1-P001-Q3_O3",
+     "text": "Elected representatives live among the people they serve."
+    },
+    {
+     "id": "C3.1-P001-Q3_O4",
+     "text": "Local governments levy all taxes."
+    }
+   ],
+   "answer": 2,
+   "explanation": "This reason is given directly.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P001"
+  },
+  {
+   "id": "C3.1-P001-Q4",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Core theme",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which is the most suitable title for the passage?",
+   "options": [
+    {
+     "id": "C3.1-P001-Q4_O1",
+     "text": "The history of Nepal's districts"
+    },
+    {
+     "id": "C3.1-P001-Q4_O2",
+     "text": "How to register a birth"
+    },
+    {
+     "id": "C3.1-P001-Q4_O3",
+     "text": "Local government: promise and challenges"
+    },
+    {
+     "id": "C3.1-P001-Q4_O4",
+     "text": "Taxation in federal countries"
+    }
+   ],
+   "answer": 2,
+   "explanation": "The passage weighs benefits and problems of local government.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P001"
+  },
+  {
+   "id": "C3.1-P001-Q5",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Language based",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In the passage, the word 'levy' most nearly means:",
+   "options": [
+    {
+     "id": "C3.1-P001-Q5_O1",
+     "text": "remove"
+    },
+    {
+     "id": "C3.1-P001-Q5_O2",
+     "text": "collect voluntarily"
+    },
+    {
+     "id": "C3.1-P001-Q5_O3",
+     "text": "impose"
+    },
+    {
+     "id": "C3.1-P001-Q5_O4",
+     "text": "postpone"
+    }
+   ],
+   "answer": 2,
+   "explanation": "To levy a tax is to impose it.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P001"
+  },
+  {
+   "id": "C3.1-P002-Q1",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Fact finding",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What forms glacial lakes, according to the passage?",
+   "options": [
+    {
+     "id": "C3.1-P002-Q1_O1",
+     "text": "Heavy monsoon rain on plains"
+    },
+    {
+     "id": "C3.1-P002-Q1_O2",
+     "text": "Rivers changing their course"
+    },
+    {
+     "id": "C3.1-P002-Q1_O3",
+     "text": "Meltwater collecting behind walls of rock and debris"
+    },
+    {
+     "id": "C3.1-P002-Q1_O4",
+     "text": "Underground springs"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Stated in the second sentence.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P002"
+  },
+  {
+   "id": "C3.1-P002-Q2",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Fact finding",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which lakes does the passage name as having had their water level lowered?",
+   "options": [
+    {
+     "id": "C3.1-P002-Q2_O1",
+     "text": "Tsho Rolpa and Imja"
+    },
+    {
+     "id": "C3.1-P002-Q2_O2",
+     "text": "Imja and Phewa"
+    },
+    {
+     "id": "C3.1-P002-Q2_O3",
+     "text": "Tilicho and Rara"
+    },
+    {
+     "id": "C3.1-P002-Q2_O4",
+     "text": "Rara and Phewa"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Both are named.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P002"
+  },
+  {
+   "id": "C3.1-P002-Q3",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Inference",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Why do scientists say local measures 'can only reduce risk'?",
+   "options": [
+    {
+     "id": "C3.1-P002-Q3_O1",
+     "text": "Because sirens do not work in the mountains"
+    },
+    {
+     "id": "C3.1-P002-Q3_O2",
+     "text": "Because the root cause is global warming, which needs global action"
+    },
+    {
+     "id": "C3.1-P002-Q3_O3",
+     "text": "Because channels cannot be cut"
+    },
+    {
+     "id": "C3.1-P002-Q3_O4",
+     "text": "Because the lakes are too small"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The last sentence explains this.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P002"
+  },
+  {
+   "id": "C3.1-P002-Q4",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "True/false",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which statement is TRUE according to the passage?",
+   "options": [
+    {
+     "id": "C3.1-P002-Q4_O1",
+     "text": "Glacial lakes take centuries to empty."
+    },
+    {
+     "id": "C3.1-P002-Q4_O2",
+     "text": "All Himalayan glaciers are growing."
+    },
+    {
+     "id": "C3.1-P002-Q4_O3",
+     "text": "Early warning systems exist in every valley."
+    },
+    {
+     "id": "C3.1-P002-Q4_O4",
+     "text": "An outburst flood can damage places far downstream."
+    }
+   ],
+   "answer": 3,
+   "explanation": "The passage says floods can destroy villages far downstream.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P002"
+  },
+  {
+   "id": "C3.1-P002-Q5",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Language based",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The word 'retreat' in the first sentence means:",
+   "options": [
+    {
+     "id": "C3.1-P002-Q5_O1",
+     "text": "collapse suddenly"
+    },
+    {
+     "id": "C3.1-P002-Q5_O2",
+     "text": "shrink back"
+    },
+    {
+     "id": "C3.1-P002-Q5_O3",
+     "text": "advance"
+    },
+    {
+     "id": "C3.1-P002-Q5_O4",
+     "text": "freeze"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Retreating glaciers become shorter.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P002"
+  },
+  {
+   "id": "C3.1-P003-Q1",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Fact finding",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What is remittance, as used in the passage?",
+   "options": [
+    {
+     "id": "C3.1-P003-Q1_O1",
+     "text": "Tax paid by migrant workers"
+    },
+    {
+     "id": "C3.1-P003-Q1_O2",
+     "text": "Loans from international banks"
+    },
+    {
+     "id": "C3.1-P003-Q1_O3",
+     "text": "Money sent home by workers abroad"
+    },
+    {
+     "id": "C3.1-P003-Q1_O4",
+     "text": "Foreign aid from donor countries"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Defined in the second sentence.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P003"
+  },
+  {
+   "id": "C3.1-P003-Q2",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Fact finding",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "According to the passage, how has remittance helped families?",
+   "options": [
+    {
+     "id": "C3.1-P003-Q2_O1",
+     "text": "By increasing farm production"
+    },
+    {
+     "id": "C3.1-P003-Q2_O2",
+     "text": "By reducing imports"
+    },
+    {
+     "id": "C3.1-P003-Q2_O3",
+     "text": "By building new airports"
+    },
+    {
+     "id": "C3.1-P003-Q2_O4",
+     "text": "By paying for food, education and health care"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Stated directly.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P003"
+  },
+  {
+   "id": "C3.1-P003-Q3",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Inference",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Why does spending remittance on imported goods widen the trade deficit?",
+   "options": [
+    {
+     "id": "C3.1-P003-Q3_O1",
+     "text": "The currency becomes stronger"
+    },
+    {
+     "id": "C3.1-P003-Q3_O2",
+     "text": "Exports increase too quickly"
+    },
+    {
+     "id": "C3.1-P003-Q3_O3",
+     "text": "Imports rise without a matching rise in exports"
+    },
+    {
+     "id": "C3.1-P003-Q3_O4",
+     "text": "Foreign workers return home"
+    }
+   ],
+   "answer": 2,
+   "explanation": "More imports and unchanged exports widen the gap.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P003"
+  },
+  {
+   "id": "C3.1-P003-Q4",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Core theme",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What is the author's main point?",
+   "options": [
+    {
+     "id": "C3.1-P003-Q4_O1",
+     "text": "Farmland in Nepal is fully used."
+    },
+    {
+     "id": "C3.1-P003-Q4_O2",
+     "text": "Nepalis should stop working abroad."
+    },
+    {
+     "id": "C3.1-P003-Q4_O3",
+     "text": "Remittance brings benefits but heavy dependence on it is risky."
+    },
+    {
+     "id": "C3.1-P003-Q4_O4",
+     "text": "Remittance has no effect on poverty."
+    }
+   ],
+   "answer": 2,
+   "explanation": "The passage balances benefits and risks.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P003"
+  },
+  {
+   "id": "C3.1-P003-Q5",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Language based",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In the passage, 'uncultivated' means:",
+   "options": [
+    {
+     "id": "C3.1-P003-Q5_O1",
+     "text": "irrigated"
+    },
+    {
+     "id": "C3.1-P003-Q5_O2",
+     "text": "fertile"
+    },
+    {
+     "id": "C3.1-P003-Q5_O3",
+     "text": "not farmed"
+    },
+    {
+     "id": "C3.1-P003-Q5_O4",
+     "text": "sold"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Uncultivated land is not used for growing crops.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P003"
+  },
+  {
+   "id": "C3.1-P004-Q1",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Fact finding",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "How can digital systems limit petty corruption, according to the passage?",
+   "options": [
+    {
+     "id": "C3.1-P004-Q1_O1",
+     "text": "Queues become longer."
+    },
+    {
+     "id": "C3.1-P004-Q1_O2",
+     "text": "Offices are closed."
+    },
+    {
+     "id": "C3.1-P004-Q1_O3",
+     "text": "Each step leaves a record."
+    },
+    {
+     "id": "C3.1-P004-Q1_O4",
+     "text": "Officials are paid more."
+    }
+   ],
+   "answer": 2,
+   "explanation": "Stated directly.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P004"
+  },
+  {
+   "id": "C3.1-P004-Q2",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Inference",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Who are most likely to be excluded by a rapid shift to online services?",
+   "options": [
+    {
+     "id": "C3.1-P004-Q2_O1",
+     "text": "Young people in cities"
+    },
+    {
+     "id": "C3.1-P004-Q2_O2",
+     "text": "People in remote areas and those with limited literacy"
+    },
+    {
+     "id": "C3.1-P004-Q2_O3",
+     "text": "Government officials"
+    },
+    {
+     "id": "C3.1-P004-Q2_O4",
+     "text": "Internet companies"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The passage names these groups.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P004"
+  },
+  {
+   "id": "C3.1-P004-Q3",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Fact finding",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which of the following does the passage recommend?",
+   "options": [
+    {
+     "id": "C3.1-P004-Q3_O1",
+     "text": "Keeping help desks in offices"
+    },
+    {
+     "id": "C3.1-P004-Q3_O2",
+     "text": "Closing all physical offices"
+    },
+    {
+     "id": "C3.1-P004-Q3_O3",
+     "text": "Removing data security rules"
+    },
+    {
+     "id": "C3.1-P004-Q3_O4",
+     "text": "Using English-only forms"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Help desks are recommended.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P004"
+  },
+  {
+   "id": "C3.1-P004-Q4",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Core theme",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which sentence best expresses the main idea?",
+   "options": [
+    {
+     "id": "C3.1-P004-Q4_O1",
+     "text": "Online services should be stopped."
+    },
+    {
+     "id": "C3.1-P004-Q4_O2",
+     "text": "Paper records are more secure."
+    },
+    {
+     "id": "C3.1-P004-Q4_O3",
+     "text": "Digital services are useful but must be introduced inclusively."
+    },
+    {
+     "id": "C3.1-P004-Q4_O4",
+     "text": "Technology should replace civil servants."
+    }
+   ],
+   "answer": 2,
+   "explanation": "The passage supports digital services with safeguards.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P004"
+  },
+  {
+   "id": "C3.1-P004-Q5",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Language based",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The word 'petty' in the passage means:",
+   "options": [
+    {
+     "id": "C3.1-P004-Q5_O1",
+     "text": "serious"
+    },
+    {
+     "id": "C3.1-P004-Q5_O2",
+     "text": "international"
+    },
+    {
+     "id": "C3.1-P004-Q5_O3",
+     "text": "organised"
+    },
+    {
+     "id": "C3.1-P004-Q5_O4",
+     "text": "minor"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Petty corruption is small-scale.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P004"
+  },
+  {
+   "id": "C3.1-P005-Q1",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Fact finding",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "According to the passage, why is authority given to civil servants?",
+   "options": [
+    {
+     "id": "C3.1-P005-Q1_O1",
+     "text": "For senior officials only"
+    },
+    {
+     "id": "C3.1-P005-Q1_O2",
+     "text": "For the public good"
+    },
+    {
+     "id": "C3.1-P005-Q1_O3",
+     "text": "For personal benefit"
+    },
+    {
+     "id": "C3.1-P005-Q1_O4",
+     "text": "For political parties"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Stated in the second sentence.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P005"
+  },
+  {
+   "id": "C3.1-P005-Q2",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Fact finding",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which value requires that mistakes be corrected rather than hidden?",
+   "options": [
+    {
+     "id": "C3.1-P005-Q2_O1",
+     "text": "Impartiality"
+    },
+    {
+     "id": "C3.1-P005-Q2_O2",
+     "text": "Secrecy"
+    },
+    {
+     "id": "C3.1-P005-Q2_O3",
+     "text": "Accountability"
+    },
+    {
+     "id": "C3.1-P005-Q2_O4",
+     "text": "Seniority"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Defined in the passage.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P005"
+  },
+  {
+   "id": "C3.1-P005-Q3",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Inference",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What does the example of the clerk and the farmer suggest?",
+   "options": [
+    {
+     "id": "C3.1-P005-Q3_O1",
+     "text": "Clerks are more important than ministers."
+    },
+    {
+     "id": "C3.1-P005-Q3_O2",
+     "text": "Policies are unnecessary."
+    },
+    {
+     "id": "C3.1-P005-Q3_O3",
+     "text": "Farmers do not understand procedures."
+    },
+    {
+     "id": "C3.1-P005-Q3_O4",
+     "text": "Small acts of courtesy build public trust."
+    }
+   ],
+   "answer": 3,
+   "explanation": "The example stresses everyday conduct.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P005"
+  },
+  {
+   "id": "C3.1-P005-Q4",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Issues raised",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Why does the author say codes of conduct are not enough?",
+   "options": [
+    {
+     "id": "C3.1-P005-Q4_O1",
+     "text": "They are too strict."
+    },
+    {
+     "id": "C3.1-P005-Q4_O2",
+     "text": "They are never enforced."
+    },
+    {
+     "id": "C3.1-P005-Q4_O3",
+     "text": "They cannot cover every situation."
+    },
+    {
+     "id": "C3.1-P005-Q4_O4",
+     "text": "They are written in English."
+    }
+   ],
+   "answer": 2,
+   "explanation": "Stated directly.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P005"
+  },
+  {
+   "id": "C3.1-P005-Q5",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Language based",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The word 'impartiality' means:",
+   "options": [
+    {
+     "id": "C3.1-P005-Q5_O1",
+     "text": "strictness"
+    },
+    {
+     "id": "C3.1-P005-Q5_O2",
+     "text": "speed"
+    },
+    {
+     "id": "C3.1-P005-Q5_O3",
+     "text": "secrecy"
+    },
+    {
+     "id": "C3.1-P005-Q5_O4",
+     "text": "fairness without favour"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Impartial means not taking sides.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P005"
+  },
+  {
+   "id": "C3.1-P006-Q1",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Fact finding",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What did the government do in response to forest loss?",
+   "options": [
+    {
+     "id": "C3.1-P006-Q1_O1",
+     "text": "Banned all use of forests"
+    },
+    {
+     "id": "C3.1-P006-Q1_O2",
+     "text": "Sold forests to private companies"
+    },
+    {
+     "id": "C3.1-P006-Q1_O3",
+     "text": "Handed forest management to local user groups"
+    },
+    {
+     "id": "C3.1-P006-Q1_O4",
+     "text": "Planted forests only in the Terai"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Stated in the second sentence.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P006"
+  },
+  {
+   "id": "C3.1-P006-Q2",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Fact finding",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "How do user groups use forest income, according to the passage?",
+   "options": [
+    {
+     "id": "C3.1-P006-Q2_O1",
+     "text": "To buy imported timber"
+    },
+    {
+     "id": "C3.1-P006-Q2_O2",
+     "text": "To pay government taxes"
+    },
+    {
+     "id": "C3.1-P006-Q2_O3",
+     "text": "To build national highways"
+    },
+    {
+     "id": "C3.1-P006-Q2_O4",
+     "text": "For local development such as schools and drinking water"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Stated directly.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P006"
+  },
+  {
+   "id": "C3.1-P006-Q3",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Issues raised",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which problem does the passage mention?",
+   "options": [
+    {
+     "id": "C3.1-P006-Q3_O1",
+     "text": "No one wants to join user groups."
+    },
+    {
+     "id": "C3.1-P006-Q3_O2",
+     "text": "Forest cover has fallen everywhere."
+    },
+    {
+     "id": "C3.1-P006-Q3_O3",
+     "text": "Foreign donors control the forests."
+    },
+    {
+     "id": "C3.1-P006-Q3_O4",
+     "text": "Poorer members are sometimes excluded from decisions."
+    }
+   ],
+   "answer": 3,
+   "explanation": "Mentioned under 'Problems remain'.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P006"
+  },
+  {
+   "id": "C3.1-P006-Q4",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Core theme",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What lesson does the passage draw?",
+   "options": [
+    {
+     "id": "C3.1-P006-Q4_O1",
+     "text": "International praise is unimportant."
+    },
+    {
+     "id": "C3.1-P006-Q4_O2",
+     "text": "Timber should not be harvested."
+    },
+    {
+     "id": "C3.1-P006-Q4_O3",
+     "text": "Forests should be managed only by the state."
+    },
+    {
+     "id": "C3.1-P006-Q4_O4",
+     "text": "People conserve resources when they have a real stake in them."
+    }
+   ],
+   "answer": 3,
+   "explanation": "The final sentence states the lesson.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P006"
+  },
+  {
+   "id": "C3.1-P006-Q5",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Language based",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The word 'participatory' means:",
+   "options": [
+    {
+     "id": "C3.1-P006-Q5_O1",
+     "text": "temporary"
+    },
+    {
+     "id": "C3.1-P006-Q5_O2",
+     "text": "involving the people concerned"
+    },
+    {
+     "id": "C3.1-P006-Q5_O3",
+     "text": "controlled by experts"
+    },
+    {
+     "id": "C3.1-P006-Q5_O4",
+     "text": "secret"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Participatory management includes local people.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P006"
+  },
+  {
+   "id": "C3.1-P007-Q1",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Fact finding",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which problem is NOT mentioned as a result of unplanned urbanisation?",
+   "options": [
+    {
+     "id": "C3.1-P007-Q1_O1",
+     "text": "Shortage of drinking water"
+    },
+    {
+     "id": "C3.1-P007-Q1_O2",
+     "text": "Air pollution"
+    },
+    {
+     "id": "C3.1-P007-Q1_O3",
+     "text": "Rising sea level"
+    },
+    {
+     "id": "C3.1-P007-Q1_O4",
+     "text": "Traffic congestion"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Rising sea level is not mentioned.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P007"
+  },
+  {
+   "id": "C3.1-P007-Q2",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Fact finding",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Why are open spaces important besides recreation?",
+   "options": [
+    {
+     "id": "C3.1-P007-Q2_O1",
+     "text": "They produce rice."
+    },
+    {
+     "id": "C3.1-P007-Q2_O2",
+     "text": "They are used for parking."
+    },
+    {
+     "id": "C3.1-P007-Q2_O3",
+     "text": "They reduce taxes."
+    },
+    {
+     "id": "C3.1-P007-Q2_O4",
+     "text": "They are places of safety after an earthquake."
+    }
+   ],
+   "answer": 3,
+   "explanation": "Stated directly.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P007"
+  },
+  {
+   "id": "C3.1-P007-Q3",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Inference",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Why might developing other cities help Kathmandu?",
+   "options": [
+    {
+     "id": "C3.1-P007-Q3_O1",
+     "text": "Vehicles would become cheaper."
+    },
+    {
+     "id": "C3.1-P007-Q3_O2",
+     "text": "Fewer people would feel the need to move there."
+    },
+    {
+     "id": "C3.1-P007-Q3_O3",
+     "text": "Kathmandu would get more farmland automatically."
+    },
+    {
+     "id": "C3.1-P007-Q3_O4",
+     "text": "Earthquakes would stop."
+    }
+   ],
+   "answer": 1,
+   "explanation": "The passage links other cities to reduced migration.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P007"
+  },
+  {
+   "id": "C3.1-P007-Q4",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "True/false",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which statement is TRUE according to the passage?",
+   "options": [
+    {
+     "id": "C3.1-P007-Q4_O1",
+     "text": "Building codes are strictly enforced."
+    },
+    {
+     "id": "C3.1-P007-Q4_O2",
+     "text": "Infrastructure in the valley has not kept pace with its growth."
+    },
+    {
+     "id": "C3.1-P007-Q4_O3",
+     "text": "The valley's roads are wide enough."
+    },
+    {
+     "id": "C3.1-P007-Q4_O4",
+     "text": "Farmland in the valley is increasing."
+    }
+   ],
+   "answer": 1,
+   "explanation": "The first sentence says so.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P007"
+  },
+  {
+   "id": "C3.1-P007-Q5",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Language based",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The word 'congestion' means:",
+   "options": [
+    {
+     "id": "C3.1-P007-Q5_O1",
+     "text": "speed"
+    },
+    {
+     "id": "C3.1-P007-Q5_O2",
+     "text": "silence"
+    },
+    {
+     "id": "C3.1-P007-Q5_O3",
+     "text": "overcrowding"
+    },
+    {
+     "id": "C3.1-P007-Q5_O4",
+     "text": "cleanliness"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Traffic congestion means overcrowded roads.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P007"
+  },
+  {
+   "id": "C3.1-P008-Q1",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Fact finding",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which group does the passage NOT mention as benefiting from tourism?",
+   "options": [
+    {
+     "id": "C3.1-P008-Q1_O1",
+     "text": "Bank auditors"
+    },
+    {
+     "id": "C3.1-P008-Q1_O2",
+     "text": "Porters"
+    },
+    {
+     "id": "C3.1-P008-Q1_O3",
+     "text": "Artisans"
+    },
+    {
+     "id": "C3.1-P008-Q1_O4",
+     "text": "Guides"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Bank auditors are not mentioned.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P008"
+  },
+  {
+   "id": "C3.1-P008-Q2",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Fact finding",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Why do conservation experts favour traditional methods?",
+   "options": [
+    {
+     "id": "C3.1-P008-Q2_O1",
+     "text": "Because they are cheaper"
+    },
+    {
+     "id": "C3.1-P008-Q2_O2",
+     "text": "Because tourists demand concrete"
+    },
+    {
+     "id": "C3.1-P008-Q2_O3",
+     "text": "To preserve authenticity and keep craft skills alive"
+    },
+    {
+     "id": "C3.1-P008-Q2_O4",
+     "text": "Because concrete is unavailable"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Stated directly.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P008"
+  },
+  {
+   "id": "C3.1-P008-Q3",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Issues raised",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What question did post-earthquake reconstruction raise?",
+   "options": [
+    {
+     "id": "C3.1-P008-Q3_O1",
+     "text": "Whether to stop tourism"
+    },
+    {
+     "id": "C3.1-P008-Q3_O2",
+     "text": "Whether to rebuild with traditional materials or modern concrete"
+    },
+    {
+     "id": "C3.1-P008-Q3_O3",
+     "text": "Whether to sell heritage sites"
+    },
+    {
+     "id": "C3.1-P008-Q3_O4",
+     "text": "Whether to move monuments"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Stated in the passage.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P008"
+  },
+  {
+   "id": "C3.1-P008-Q4",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Core theme",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What does 'sustainable tourism' mean in the passage?",
+   "options": [
+    {
+     "id": "C3.1-P008-Q4_O1",
+     "text": "Attracting as many tourists as possible"
+    },
+    {
+     "id": "C3.1-P008-Q4_O2",
+     "text": "Closing heritage sites"
+    },
+    {
+     "id": "C3.1-P008-Q4_O3",
+     "text": "Earning from heritage while preserving it for the future"
+    },
+    {
+     "id": "C3.1-P008-Q4_O4",
+     "text": "Building more hotels near temples"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Defined in the last sentence.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P008"
+  },
+  {
+   "id": "C3.1-P008-Q5",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Language based",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The word 'accumulates' means:",
+   "options": [
+    {
+     "id": "C3.1-P008-Q5_O1",
+     "text": "disappears"
+    },
+    {
+     "id": "C3.1-P008-Q5_O2",
+     "text": "builds up"
+    },
+    {
+     "id": "C3.1-P008-Q5_O3",
+     "text": "is sold"
+    },
+    {
+     "id": "C3.1-P008-Q5_O4",
+     "text": "is recycled"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Litter accumulating means it piles up.",
+   "source": "Original practice item",
+   "status": "reviewed",
+   "stimulus": "C3.1-P008"
+  }
+ ]
+}

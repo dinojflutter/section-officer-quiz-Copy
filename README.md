@@ -1,91 +1,151 @@
-# Section Officer Paper I – Blogger Quiz Starter
+# Section Officer Paper I – Question Bank and Quiz
 
-## What is included
-- `questions.json`: 50 original English practice MCQs (25 General Awareness, 15 Aptitude, 10 English).
-- `app.js`: quiz engine: random question/option order, 50-question practice, subject practice, timer, answer palette, local resume, negative marking and post-submission explanations.
-- `styles.css`: responsive styles.
-- `blogger-page-import.xml`: Blogger Atom import file containing the one-page quiz shell.
-- `manifest.json`: exam configuration and bank count.
+A practice system for Lok Sewa Aayog **Section Officer (शाखा अधिकृत), Stage I, Paper I: Administrative Aptitude Test**.
 
-## Important exam pattern
-The Section Officer (Gazetted Third Class), non-technical, Paper I Administrative Aptitude Test syllabus used for this starter states:
-- 100 MCQs, 100 marks, 90 minutes
-- General Awareness: 50
-- Aptitude Test: 30
-- English Language Competence: 20
-- Pass mark: 45
-- Negative marking: 20% of the mark for each wrong answer (0.20 per wrong answer)
-Check the latest PSC notice/syllabus before each exam cycle. Judicial service and other posts may have separate syllabuses.
+- The quiz runs on a Blogger page.
+- The question bank lives in this GitHub repository and is served free through GitHub Pages.
+- Questions are shown in English and Nepali. Answer options and explanations are in English only.
 
-## Publish the question bank on GitHub Pages
-1. Create a public GitHub repository named `section-officer-quiz`.
-2. Upload `app.js`, `styles.css`, `questions.json`, and `manifest.json` to the repository root.
-3. In GitHub: Settings -> Pages -> Build and deployment -> Deploy from a branch -> `main` / root -> Save.
-4. Wait until GitHub Pages gives you a published URL, for example:
-   `https://YOUR-USERNAME.github.io/section-officer-quiz/`
-5. Open `blogger-page-import.xml` in a text editor and replace:
-   `https://YOUR-GITHUB-USERNAME.github.io/section-officer-quiz/`
-   with your actual GitHub Pages base URL.
-6. Import the XML into Blogger (instructions below).
+## The exam this follows
 
-## Import the one-page quiz into Blogger
-1. Back up your Blogger theme first: Blogger -> Theme -> dropdown arrow -> Backup.
-2. Back up blog content: Settings -> Manage blog -> Back up content.
-3. Blogger -> Settings -> Manage blog -> Import content.
-4. Select `blogger-page-import.xml`. Turn off automatic publishing if you want to review first.
-5. Find the imported page `section-officer-first-paper`, edit if needed, and publish.
-6. Open the page on desktop and mobile and test all modes.
+The official PSC syllabus (approved 2081/03/20) sets the format:
+- 100 multiple-choice questions, 90 minutes
+- pass mark 45
+- −0.2 marks for each wrong answer
 
-## Adding more questions later
-Append new question objects to the `questions` array in `questions.json`. Keep IDs unique. Each question must use:
-- `id`: unique string, e.g. `GA051`
-- `part`: `A`, `B`, or `C`
-- `subject`, `topic`, `difficulty`
-- `question`
-- `options`: exactly four objects, each with a unique `id` and `text`
-- `answer`: zero-based index into the original `options` array (0–3)
-- `explanation`
-- `source`
+| Part | Units and questions per paper |
+|---|---|
+| A General Awareness (50) | Units 1.1–1.7: 6 each (geography, history and culture, polity, economy, environment, science, international affairs). Unit 1.8, current affairs: 8. |
+| B Aptitude (30) | Verbal, non-verbal, quantitative, mental ability, data interpretation: 6 each |
+| C English (20) | Comprehension 5, vocabulary 7, syntax 8 |
 
-Do not manually shuffle the options in the JSON. The app shuffles them at attempt start and keeps the correct answer linked to the option ID.
+Part A follows the Level split in the syllabus's Table of Specification:
+- **Level I (60%):** simple four-option questions.
+- **Level II (40%):** statement pairs, match the following, assertion–reason and chronological order.
 
-Example:
-```json
-{
-  "id": "GA051",
-  "part": "A",
-  "subject": "Polity and Governance",
-  "topic": "Constitution",
-  "difficulty": "medium",
-  "question": "Example question?",
-  "options": [
-    {"id": "GA051_O1", "text": "Option one"},
-    {"id": "GA051_O2", "text": "Option two"},
-    {"id": "GA051_O3", "text": "Option three"},
-    {"id": "GA051_O4", "text": "Option four"}
-  ],
-  "answer": 2,
-  "explanation": "Explain why the third option is correct.",
-  "source": "Source title or official reference"
-}
+The full syllabus, as data, is in [syllabus/syllabus.json](syllabus/syllabus.json).
+
+## How it fits together
+
+```
+content/  (source questions, edited by you or produced by scripts)
+   │   python tools/validate.py   checks every question; any error blocks publishing
+   │   python tools/build.py      splits the bank into small files
+   ▼
+data/  (published files that the quiz downloads)
+   index.json                 counts and version
+   units/A1.3.json …          one file per syllabus unit
+   mocks/mock-001.json …      100 ready-made 100-question papers in the official distribution
+   past/<exam-year>.json      real past papers, created when such questions exist
+   ▼
+app.js + styles.css  (loaded by the Blogger page)
 ```
 
-After updating `questions.json`, commit the change to GitHub. The Blogger page does not need to be edited again.
+The quiz downloads only what the chosen mode needs. A full mock is one file of roughly 70 KB, not the whole bank.
 
-## Mode availability
-- 50-question Random Practice unlocks at 50 questions.
-- Full Mock Test unlocks automatically at 100 questions.
-- Subject practice selects up to 20 questions from the selected subject.
-- With the starter 50-question bank, the full 100-question mock is intentionally locked until at least 100 unique questions exist. Add the next batch before advertising a full mock test.
+| Folder | What it holds |
+|---|---|
+| `content/legacy/` | The original 250 questions, migrated. 3 are marked `draft`: they had a wrong or conflicting answer. |
+| `content/generated/` | About 2,450 Part B questions from `generators/partb.py`. The script computes every answer. |
+| `content/authored/` | Written batches: Part A batch 1 (Level II formats), and Part C vocabulary, syntax and comprehension. |
+| `content/stimuli.json` | Comprehension passages. |
+| `authoring/` | The source scripts for authored batches, plus the CSV template. |
+| `tools/` | The validator, builder, CSV importer and Preeti→Unicode converter. |
 
-## Technical limitations
-- This is a free, client-side starter. Answers are downloaded to the browser, so this is a practice tool, not a secure high-stakes examination.
-- Attempt resume is stored in the visitor's browser local storage; it does not sync between devices.
-- GitHub Pages is static hosting and subject to GitHub's terms and usage limits. If the site becomes a commercial service or traffic grows significantly, review the hosting terms and move the data to an appropriate host if needed.
-- No user accounts, server-side scoring, or centralized performance tracking are included.
+## Adding questions (the normal workflow)
 
-## Sources
-- PSC Section Officer syllabus PDF (syllabus and examination scheme): https://www.bidhyamandir.com/wp-content/uploads/2026/04/Section-Officer-First-Syllabus-2081.pdf
-- Blogger import help: https://support.google.com/blogger/answer/41387
-- GitHub Pages setup: https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
-- GitHub Pages limits: https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
+1. Copy [authoring/templates/questions-template.csv](authoring/templates/questions-template.csv) into a Google Sheet. Fill one row per question:
+   - Write the **question** in English, and in Nepali in `question_np`.
+   - Write the **options and explanation in English only**.
+   - Set `answer` to A, B, C or D.
+   - In `source`, record where you checked the fact.
+2. Download the sheet as CSV into `authoring/`, then run:
+   ```
+   python tools/import_csv.py authoring/my-batch.csv
+   python tools/validate.py
+   ```
+3. Imported rows start as `status: draft`, and drafts are **not published**. After checking each question, change `status` to `reviewed` (or `verified` after a second person checks it).
+4. Commit and push. The GitHub Action re-validates, rebuilds `data/` and commits it. The Blogger page picks up the new data within about 10 minutes.
+
+You can also run `python tools/build.py` locally and commit `data/` yourself.
+
+### Past papers
+
+Real PSC papers are worth more than any other source. To add one:
+
+1. Fill `past_exam`, for example `PSC Section Officer`, and `past_year`, for example `2081`. The quiz then lists the paper under **Past Papers** automatically.
+2. Convert the Nepali text, because old PSC PDFs use the Preeti font:
+   ```
+   python tools/preeti2unicode.py --pdf paper.pdf > paper.txt
+   python tools/preeti2unicode.py --text "nf]s ;]jf cfof]u"      →  लोक सेवा आयोग
+   ```
+   Always proofread the converted text.
+
+### Current affairs (unit A1.8, 8 questions per paper)
+
+This unit is empty on purpose. Current-affairs questions must be recent and checked against reliable sources, so they are not generated. Until you add them, mock papers fill those 8 slots from other Part A units.
+
+To add them:
+- Add about 100 a month through the CSV.
+- Set `asOf` to the month each fact is valid for, for example `2082-08`.
+- Retire stale items by changing them back to `draft`.
+
+### More Part B questions
+
+```
+python generators/partb.py --per-unit 800
+```
+
+The output is the same every time for a given seed. To add new kinds of questions, write new templates in `generators/partb.py`.
+
+## Blogger embed codes
+
+**Main page** (the existing page). Bump `v=` after big updates so browsers fetch the new engine:
+```html
+<div id="section-officer-quiz"></div>
+<link rel="stylesheet" href="https://dinojflutter.github.io/section-officer-quiz-Copy/styles.css?v=3">
+<script src="https://dinojflutter.github.io/section-officer-quiz-Copy/app.js?v=3"></script>
+```
+
+**Topic page for one unit.** One Blogger post per unit gives Google 16 more pages to index:
+```html
+<h2>Polity and Governance MCQ – Section Officer Paper I</h2>
+<p>Write 150–300 words introducing the unit here; this text is what Google indexes.</p>
+<div id="section-officer-quiz"></div>
+<link rel="stylesheet" href="https://dinojflutter.github.io/section-officer-quiz-Copy/styles.css?v=3">
+<script src="https://dinojflutter.github.io/section-officer-quiz-Copy/app.js?v=3" data-unit="A1.3"></script>
+```
+
+Other script options:
+- `data-mode="mock"` opens straight on the mock-paper list.
+- `data-repo="https://github.com/<user>/<repo>"` sets where the "Report an error" links point.
+
+## Quiz features
+
+- Full mock (100 questions, 90 minutes), quick practice (50 questions, 45 minutes), unit-wise practice (20 questions; "Level II only" in Part A) and past papers.
+- Question text in English, Nepali or both, chosen by the visitor. Options and explanations in English.
+- Comprehension passages, data tables, and figures for non-verbal reasoning (SVG).
+- Negative marking, a pass/fail check against 45, a unit-wise score breakdown, and a "units to revise" list based on the visitor's history on that device.
+- Resume after closing the browser, and a "Report an error" link on every explanation, which opens a pre-filled GitHub issue.
+
+## Testing locally
+
+```
+python -m http.server 8000
+```
+
+Then open http://localhost:8000/test-page.html.
+
+## Roadmap to 10,000+ questions
+
+| Part | Now | Target | How to close the gap |
+|---|---|---|---|
+| A (units 1.1–1.7) | ~320 | 4,550 | CSV batches written from the Constitution, Economic Survey, Census 2078, the 16th Plan and MoFA. Keep about 40% Level II. |
+| A1.8 Current affairs | 0 | 950 | About 100 a month, dated with `asOf`. |
+| B | ~2,450 | 2,500 | Done; add templates for variety. |
+| C | ~630 | 2,000 | More passages (5 questions each) and syntax items. |
+| Past papers | 0 | 1,000–2,000 | Tag them; they show up automatically. |
+
+## Disclaimer
+
+This is an independent learning resource, not affiliated with the Public Service Commission of Nepal. Check the latest PSC syllabus and notices before each exam cycle.

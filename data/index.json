@@ -1,0 +1,186 @@
+{
+ "schemaVersion": "2.0",
+ "version": "8d60b6fe1a",
+ "generated": "2026-11-30",
+ "exam": "Section Officer (Gazetted Third Class) – Stage I, Paper I: Administrative Aptitude Test",
+ "pattern": {
+  "questions": 100,
+  "marksPerQuestion": 1,
+  "durationMinutes": 90,
+  "passMarks": 45,
+  "negativeMarkingPerWrong": 0.2,
+  "partALevelSplit": {
+   "level1": 0.6,
+   "level2": 0.4
+  }
+ },
+ "parts": {
+  "A": {
+   "name": "General Awareness",
+   "name_np": "सामान्य सचेतना",
+   "questions": 50
+  },
+  "B": {
+   "name": "Aptitude Test",
+   "name_np": "अभिरुचि परीक्षण",
+   "questions": 30
+  },
+  "C": {
+   "name": "English Language Competence Test",
+   "name_np": "अङ्ग्रेजी भाषा दक्षता परीक्षण",
+   "questions": 20
+  }
+ },
+ "total": 3411,
+ "units": [
+  {
+   "code": "A1.1",
+   "part": "A",
+   "name": "Geography",
+   "name_np": "भूगोल",
+   "perPaper": 6,
+   "count": 37,
+   "level2": 11
+  },
+  {
+   "code": "A1.2",
+   "part": "A",
+   "name": "History, Culture and Social System",
+   "name_np": "इतिहास, संस्कृति र सामाजिक व्यवस्था",
+   "perPaper": 6,
+   "count": 47,
+   "level2": 14
+  },
+  {
+   "code": "A1.3",
+   "part": "A",
+   "name": "Polity and Governance",
+   "name_np": "शासन पद्धति र शासन",
+   "perPaper": 6,
+   "count": 68,
+   "level2": 14
+  },
+  {
+   "code": "A1.4",
+   "part": "A",
+   "name": "Economic Development",
+   "name_np": "आर्थिक विकास",
+   "perPaper": 6,
+   "count": 40,
+   "level2": 9
+  },
+  {
+   "code": "A1.5",
+   "part": "A",
+   "name": "Sustainable Development and Environment",
+   "name_np": "दिगो विकास र वातावरण",
+   "perPaper": 6,
+   "count": 40,
+   "level2": 12
+  },
+  {
+   "code": "A1.6",
+   "part": "A",
+   "name": "Science and Technology",
+   "name_np": "विज्ञान र प्रविधि",
+   "perPaper": 6,
+   "count": 37,
+   "level2": 15
+  },
+  {
+   "code": "A1.7",
+   "part": "A",
+   "name": "International Affairs and Institutions",
+   "name_np": "अन्तर्राष्ट्रिय मामिला तथा संघसंस्था",
+   "perPaper": 6,
+   "count": 50,
+   "level2": 13
+  },
+  {
+   "code": "A1.8",
+   "part": "A",
+   "name": "Current Affairs",
+   "name_np": "समसामयिक घटना",
+   "perPaper": 8,
+   "count": 0,
+   "level2": 0
+  },
+  {
+   "code": "B2.1",
+   "part": "B",
+   "name": "Verbal Reasoning",
+   "name_np": "शाब्दिक तर्क",
+   "perPaper": 6,
+   "count": 505,
+   "level2": 0
+  },
+  {
+   "code": "B2.2",
+   "part": "B",
+   "name": "Non-verbal Reasoning",
+   "name_np": "अशाब्दिक तर्क",
+   "perPaper": 6,
+   "count": 444,
+   "level2": 0
+  },
+  {
+   "code": "B2.3",
+   "part": "B",
+   "name": "Quantitative Aptitude",
+   "name_np": "संख्यात्मक अभिरुचि",
+   "perPaper": 6,
+   "count": 506,
+   "level2": 0
+  },
+  {
+   "code": "B2.4",
+   "part": "B",
+   "name": "General Mental Ability",
+   "name_np": "सामान्य मानसिक क्षमता",
+   "perPaper": 6,
+   "count": 502,
+   "level2": 0
+  },
+  {
+   "code": "B2.5",
+   "part": "B",
+   "name": "Data Interpretation",
+   "name_np": "तथ्याङ्क विश्लेषण",
+   "perPaper": 6,
+   "count": 502,
+   "level2": 0
+  },
+  {
+   "code": "C3.1",
+   "part": "C",
+   "name": "Comprehension",
+   "name_np": "बोध",
+   "perPaper": 5,
+   "count": 41,
+   "level2": 0
+  },
+  {
+   "code": "C3.2",
+   "part": "C",
+   "name": "Vocabulary",
+   "name_np": "शब्दभण्डार",
+   "perPaper": 7,
+   "count": 464,
+   "level2": 0
+  },
+  {
+   "code": "C3.3",
+   "part": "C",
+   "name": "Syntactic Ability",
+   "name_np": "वाक्यगत क्षमता",
+   "perPaper": 8,
+   "count": 128,
+   "level2": 0
+  }
+ ],
+ "mocks": {
+  "count": 100,
+  "complete": 0
+ },
+ "past": []
+}

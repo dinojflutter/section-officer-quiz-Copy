@@ -110,3 +110,48 @@
 #section-officer-quiz .so-error{border-color:#fecaca;background:#fff7f7}
 @media(max-width:760px){#section-officer-quiz .so-mode-grid{grid-template-columns:1fr}#section-officer-quiz .so-test-layout{grid-template-columns:1fr}#section-officer-quiz .so-palette{position:static;order:-1}#section-officer-quiz .so-palette-grid{grid-template-columns:repeat(10,1fr)}#section-officer-quiz .so-question-panel{padding:16px}#section-officer-quiz .so-header{padding:25px 20px}#section-officer-quiz .so-subject-grid{grid-template-columns:1fr}}
 @media(max-width:460px){#section-officer-quiz .so-summary{gap:7px}#section-officer-quiz .so-stat{padding:11px}#section-officer-quiz .so-stat strong{font-size:20px}#section-officer-quiz .so-nav{flex-wrap:wrap}#section-officer-quiz .so-nav>span{order:3;width:100%}#section-officer-quiz .so-palette-grid{grid-template-columns:repeat(8,1fr)}#section-officer-quiz .so-part-list>div{align-items:flex-start}#section-officer-quiz .so-part-list b{font-size:11px}}
+
+/* ---- v2 additions ---- */
+#section-officer-quiz .so-lang{display:inline-flex;gap:4px;margin-top:16px;background:#ffffff1f;padding:4px;border-radius:999px}
+#section-officer-quiz .so-lang button{appearance:none;border:0;background:transparent;color:#dbeafe;padding:6px 13px;border-radius:999px;font:600 13px/1 inherit;cursor:pointer}
+#section-officer-quiz .so-lang button.on{background:#fff;color:var(--so-blue2)}
+#section-officer-quiz .so-q{white-space:pre-line}
+#section-officer-quiz .so-np{display:block;margin-top:6px;color:#334155;font-family:"Mukta","Noto Sans Devanagari",Inter,sans-serif}
+#section-officer-quiz .so-option .so-np{font-size:.95em;margin-top:2px}
+#section-officer-quiz .so-option-text{flex:1;display:flex;flex-direction:column;align-items:flex-start;text-align:left}
+#section-officer-quiz .so-passage{background:var(--so-bg);border:1px solid var(--so-line);border-left:4px solid var(--so-blue);border-radius:10px;padding:12px 16px;margin:10px 0 4px}
+#section-officer-quiz .so-passage summary{cursor:pointer;font-weight:700;color:var(--so-blue2)}
+#section-officer-quiz .so-passage p{line-height:1.7;text-align:justify}
+#section-officer-quiz .so-figure{margin:8px 0 14px;color:var(--so-ink);overflow-x:auto}
+#section-officer-quiz .so-figure svg{max-width:100%;height:auto}
+#section-officer-quiz .so-opt-svg{display:block;color:var(--so-ink)}
+#section-officer-quiz .so-opt-svg svg{max-width:100%;height:auto;display:block}
+#section-officer-quiz .so-options-fig{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+#section-officer-quiz .so-table-wrap{overflow-x:auto;margin:8px 0 14px}
+#section-officer-quiz .so-table{border-collapse:collapse;font-size:14px;min-width:320px}
+#section-officer-quiz .so-table caption{text-align:left;font-weight:700;margin-bottom:6px;caption-side:top}
+#section-officer-quiz .so-table th,#section-officer-quiz .so-table td{border:1px solid var(--so-line);padding:6px 12px;text-align:right}
+#section-officer-quiz .so-table thead th,#section-officer-quiz .so-table tbody th{background:var(--so-bg);text-align:left}
+#section-officer-quiz .so-mock-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(54px,1fr));gap:8px;margin-top:12px}
+#section-officer-quiz .so-mock-grid .so-btn{grid-column:1/-1}
+#section-officer-quiz .so-mock-grid button{appearance:none;border:1px solid var(--so-line);background:#fff;border-radius:9px;padding:9px 0;cursor:pointer;font:600 14px inherit;color:var(--so-ink)}
+#section-officer-quiz .so-mock-grid button:hover{border-color:var(--so-blue)}
+#section-officer-quiz .so-mock-grid button.done{background:#ecfdf5;border-color:#a7f3d0;color:var(--so-green)}
+#section-officer-quiz .so-subject-button.pre{border-color:var(--so-blue);box-shadow:0 0 0 3px #2458a633}
+#section-officer-quiz .so-row{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+#section-officer-quiz .so-unit-list{display:grid;gap:8px;margin-top:10px}
+#section-officer-quiz .so-unit-row{appearance:none;display:grid;grid-template-columns:56px 1fr auto;gap:10px;align-items:center;text-align:left;background:#fff;border:1px solid var(--so-line);border-radius:11px;padding:11px 14px;cursor:pointer;font:inherit;color:var(--so-ink)}
+#section-officer-quiz .so-unit-row:hover{border-color:var(--so-blue)}
+#section-officer-quiz .so-unit-row em{font-style:normal;color:var(--so-muted);font-size:13px}
+#section-officer-quiz .so-history{display:flex;flex-direction:column;gap:4px;margin-top:8px;font-size:14px;color:var(--so-muted)}
+#section-officer-quiz .so-score-circle.pass{border-color:var(--so-green)}
+#section-officer-quiz .so-score-circle.fail{border-color:#dc2626}
+#section-officer-quiz .so-quit{width:100%;margin-top:8px}
+#section-officer-quiz .so-expl-options .so-opt-svg{display:inline-block;vertical-align:middle;max-width:180px}
+@media (max-width:640px){#section-officer-quiz .so-options-fig{grid-template-columns:1fr 1fr}#section-officer-quiz .so-unit-row{grid-template-columns:48px 1fr}#section-officer-quiz .so-unit-row em{grid-column:2}}
+#section-officer-quiz .so-shared{display:block;margin-top:8px}
+#section-officer-quiz .so-match td,#section-officer-quiz .so-match th{text-align:left;font-weight:500;min-width:170px}
+#section-officer-quiz .so-match thead th{font-weight:700}
+@media (max-width:900px){#section-officer-quiz .so-test-layout{display:flex;flex-direction:column}#section-officer-quiz .so-question-panel{order:1}#section-officer-quiz .so-palette{order:2}}
+#section-officer-quiz .so-lang small{color:#dbeafe;font-size:11px;align-self:center;padding:0 6px 0 10px;opacity:.85}
+@media (max-width:640px){#section-officer-quiz .so-passage p{text-align:left}#section-officer-quiz .so-palette{width:100%}}

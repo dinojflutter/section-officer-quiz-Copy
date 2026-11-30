@@ -1,0 +1,103 @@
+{
+ "questions": [
+  {
+   "id": "EN001",
+   "unit": "C3.2",
+   "part": "C",
+   "subject": "Vocabulary",
+   "topic": "Vocabulary",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Choose the closest synonym of 'prudent'.",
+   "options": [
+    {
+     "id": "EN001_O1",
+     "text": "Careless"
+    },
+    {
+     "id": "EN001_O2",
+     "text": "Wise"
+    },
+    {
+     "id": "EN001_O3",
+     "text": "Hasty"
+    },
+    {
+     "id": "EN001_O4",
+     "text": "Noisy"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Prudent means acting with care, good judgment and foresight.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "EN002",
+   "unit": "C3.2",
+   "part": "C",
+   "subject": "Vocabulary",
+   "topic": "Vocabulary",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Choose the antonym of 'scarce'.",
+   "options": [
+    {
+     "id": "EN002_O1",
+     "text": "Rare"
+    },
+    {
+     "id": "EN002_O2",
+     "text": "Limited"
+    },
+    {
+     "id": "EN002_O3",
+     "text": "Abundant"
+    },
+    {
+     "id": "EN002_O4",
+     "text": "Insufficient"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Abundant means plentiful, the opposite of scarce.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "EN003",
+   "unit": "C3.2",
+   "part": "C",
+   "subject": "Vocabulary",
+   "topic": "Vocabulary",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A person who speaks many languages is called a:",
+   "options": [
+    {
+     "id": "EN003_O1",
+     "text": "Linguist"
+    },
+    {
+     "id": "EN003_O2",
+     "text": "Polyglot"
+    },
+    {
+     "id": "EN003_O3",
+     "text": "Orator"
+    },
+    {
+     "id": "EN003_O4",
+     "text": "Novelist"
+    }
+   ],
+   "answer": 1,
+   "explanation": "A polyglot is a person who knows and uses several languages.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  }
+ ]
+}

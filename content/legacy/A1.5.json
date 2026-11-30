@@ -1,0 +1,829 @@
+{
+ "questions": [
+  {
+   "id": "GA018",
+   "unit": "A1.5",
+   "part": "A",
+   "subject": "Sustainable Development and Environment",
+   "topic": "Environment",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which gas is the largest contributor to human-caused global warming in terms of total emissions?",
+   "options": [
+    {
+     "id": "GA018_O1",
+     "text": "Oxygen"
+    },
+    {
+     "id": "GA018_O2",
+     "text": "Carbon dioxide"
+    },
+    {
+     "id": "GA018_O3",
+     "text": "Argon"
+    },
+    {
+     "id": "GA018_O4",
+     "text": "Neon"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Carbon dioxide is the largest contributor to anthropogenic greenhouse-gas emissions.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "GA019",
+   "unit": "A1.5",
+   "part": "A",
+   "subject": "Sustainable Development and Environment",
+   "topic": "Biodiversity",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Chitwan National Park is especially well known for the conservation of which animal?",
+   "options": [
+    {
+     "id": "GA019_O1",
+     "text": "One-horned rhinoceros"
+    },
+    {
+     "id": "GA019_O2",
+     "text": "Red panda"
+    },
+    {
+     "id": "GA019_O3",
+     "text": "Snow leopard"
+    },
+    {
+     "id": "GA019_O4",
+     "text": "Wild yak"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Chitwan National Park is a major stronghold for the greater one-horned rhinoceros.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "GA020",
+   "unit": "A1.5",
+   "part": "A",
+   "subject": "Sustainable Development and Environment",
+   "topic": "Sustainable development",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which of the following best describes sustainable development?",
+   "options": [
+    {
+     "id": "GA020_O1",
+     "text": "Using all resources as quickly as possible"
+    },
+    {
+     "id": "GA020_O2",
+     "text": "Meeting present needs without compromising future generations"
+    },
+    {
+     "id": "GA020_O3",
+     "text": "Stopping all forms of economic activity"
+    },
+    {
+     "id": "GA020_O4",
+     "text": "Prioritizing only short-term production"
+    }
+   ],
+   "answer": 1,
+   "explanation": "This is the widely used Brundtland Commission definition of sustainable development.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "GA127",
+   "unit": "A1.5",
+   "part": "A",
+   "subject": "Sustainable Development and Environment",
+   "topic": "Environment and Ecology",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Which of the following is a renewable natural resource?",
+   "options": [
+    {
+     "id": "GA127_O1",
+     "text": "Coal"
+    },
+    {
+     "id": "GA127_O2",
+     "text": "Petroleum"
+    },
+    {
+     "id": "GA127_O3",
+     "text": "Solar energy"
+    },
+    {
+     "id": "GA127_O4",
+     "text": "Natural gas"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Solar energy is renewable because it is continuously supplied by the Sun.",
+   "source": "Environmental science reference",
+   "status": "legacy"
+  },
+  {
+   "id": "GA128",
+   "unit": "A1.5",
+   "part": "A",
+   "subject": "Sustainable Development and Environment",
+   "topic": "Environment and Ecology",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What is biodiversity?",
+   "options": [
+    {
+     "id": "GA128_O1",
+     "text": "The variety of life forms"
+    },
+    {
+     "id": "GA128_O2",
+     "text": "The study of rocks"
+    },
+    {
+     "id": "GA128_O3",
+     "text": "The movement of ocean currents"
+    },
+    {
+     "id": "GA128_O4",
+     "text": "The measurement of rainfall"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Biodiversity refers to the variety of living organisms, including diversity within species, between species and ecosystems.",
+   "source": "Convention on Biological Diversity",
+   "status": "legacy"
+  },
+  {
+   "id": "GA129",
+   "unit": "A1.5",
+   "part": "A",
+   "subject": "Sustainable Development and Environment",
+   "topic": "Environment and Ecology",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which international agreement focuses on limiting global temperature rise and addressing climate change?",
+   "options": [
+    {
+     "id": "GA129_O1",
+     "text": "Paris Agreement"
+    },
+    {
+     "id": "GA129_O2",
+     "text": "Geneva Convention"
+    },
+    {
+     "id": "GA129_O3",
+     "text": "Treaty of Versailles"
+    },
+    {
+     "id": "GA129_O4",
+     "text": "Antarctic Treaty"
+    }
+   ],
+   "answer": 0,
+   "explanation": "The Paris Agreement is an international climate treaty adopted in 2015 to strengthen the global response to climate change.",
+   "source": "United Nations Framework Convention on Climate Change",
+   "status": "legacy"
+  },
+  {
+   "id": "GA130",
+   "unit": "A1.5",
+   "part": "A",
+   "subject": "Sustainable Development and Environment",
+   "topic": "Environment and Ecology",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Which layer of the atmosphere contains most of the ozone layer?",
+   "options": [
+    {
+     "id": "GA130_O1",
+     "text": "Troposphere"
+    },
+    {
+     "id": "GA130_O2",
+     "text": "Stratosphere"
+    },
+    {
+     "id": "GA130_O3",
+     "text": "Mesosphere"
+    },
+    {
+     "id": "GA130_O4",
+     "text": "Thermosphere"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Most atmospheric ozone is concentrated in the stratosphere, where it absorbs harmful ultraviolet radiation.",
+   "source": "Environmental science reference",
+   "status": "legacy"
+  },
+  {
+   "id": "GA131",
+   "unit": "A1.5",
+   "part": "A",
+   "subject": "Sustainable Development and Environment",
+   "topic": "Environment and Ecology",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What is the main purpose of a national park?",
+   "options": [
+    {
+     "id": "GA131_O1",
+     "text": "To promote uncontrolled mining"
+    },
+    {
+     "id": "GA131_O2",
+     "text": "To conserve natural ecosystems and wildlife"
+    },
+    {
+     "id": "GA131_O3",
+     "text": "To expand industrial settlements"
+    },
+    {
+     "id": "GA131_O4",
+     "text": "To replace all agricultural land"
+    }
+   ],
+   "answer": 1,
+   "explanation": "National parks protect ecosystems, habitats, biodiversity and wildlife through conservation measures.",
+   "source": "Department of National Parks and Wildlife Conservation",
+   "status": "legacy"
+  },
+  {
+   "id": "GA132",
+   "unit": "A1.5",
+   "part": "A",
+   "subject": "Sustainable Development and Environment",
+   "topic": "Environment and Ecology",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Which of the following is a greenhouse gas?",
+   "options": [
+    {
+     "id": "GA132_O1",
+     "text": "Carbon dioxide"
+    },
+    {
+     "id": "GA132_O2",
+     "text": "Argon"
+    },
+    {
+     "id": "GA132_O3",
+     "text": "Neon"
+    },
+    {
+     "id": "GA132_O4",
+     "text": "Hydrogen"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Carbon dioxide absorbs and emits infrared radiation, contributing to the greenhouse effect.",
+   "source": "Intergovernmental Panel on Climate Change",
+   "status": "legacy"
+  },
+  {
+   "id": "GA134",
+   "unit": "A1.5",
+   "part": "A",
+   "subject": "Sustainable Development and Environment",
+   "topic": "Environment and Ecology",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which human activity is a major cause of deforestation?",
+   "options": [
+    {
+     "id": "GA134_O1",
+     "text": "Afforestation"
+    },
+    {
+     "id": "GA134_O2",
+     "text": "Uncontrolled forest clearing for agriculture"
+    },
+    {
+     "id": "GA134_O3",
+     "text": "Wildlife monitoring"
+    },
+    {
+     "id": "GA134_O4",
+     "text": "Watershed protection"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Clearing forests for agriculture and other land uses is a major driver of deforestation.",
+   "source": "Food and Agriculture Organization",
+   "status": "legacy"
+  },
+  {
+   "id": "GA135",
+   "unit": "A1.5",
+   "part": "A",
+   "subject": "Sustainable Development and Environment",
+   "topic": "Environment and Ecology",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Which of the following is an example of air pollution?",
+   "options": [
+    {
+     "id": "GA135_O1",
+     "text": "Excessive particulate matter in the atmosphere"
+    },
+    {
+     "id": "GA135_O2",
+     "text": "Planting trees"
+    },
+    {
+     "id": "GA135_O3",
+     "text": "Rainwater harvesting"
+    },
+    {
+     "id": "GA135_O4",
+     "text": "Soil conservation"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Particulate matter suspended in the air is a common form of air pollution and can harm human health.",
+   "source": "World Health Organization",
+   "status": "legacy"
+  },
+  {
+   "id": "GA136",
+   "unit": "A1.5",
+   "part": "A",
+   "subject": "Sustainable Development and Environment",
+   "topic": "Environment and Ecology",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What does afforestation mean?",
+   "options": [
+    {
+     "id": "GA136_O1",
+     "text": "Removal of existing forests"
+    },
+    {
+     "id": "GA136_O2",
+     "text": "Establishment of forests on land not recently forested"
+    },
+    {
+     "id": "GA136_O3",
+     "text": "Conversion of forests into farmland"
+    },
+    {
+     "id": "GA136_O4",
+     "text": "Uncontrolled grazing"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Afforestation is the establishment of forest cover on land that has not recently been forested.",
+   "source": "Food and Agriculture Organization",
+   "status": "legacy"
+  },
+  {
+   "id": "GA137",
+   "unit": "A1.5",
+   "part": "A",
+   "subject": "Sustainable Development and Environment",
+   "topic": "Demography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "What does population density measure?",
+   "options": [
+    {
+     "id": "GA137_O1",
+     "text": "Births per year"
+    },
+    {
+     "id": "GA137_O2",
+     "text": "People per unit of area"
+    },
+    {
+     "id": "GA137_O3",
+     "text": "Deaths per year"
+    },
+    {
+     "id": "GA137_O4",
+     "text": "Income per household"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Population density is the number of people living per unit of geographical area.",
+   "source": "Demography reference",
+   "status": "legacy"
+  },
+  {
+   "id": "GA138",
+   "unit": "A1.5",
+   "part": "A",
+   "subject": "Sustainable Development and Environment",
+   "topic": "Demography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What is urbanization?",
+   "options": [
+    {
+     "id": "GA138_O1",
+     "text": "A decline in the number of cities"
+    },
+    {
+     "id": "GA138_O2",
+     "text": "An increasing share of population living in urban areas"
+    },
+    {
+     "id": "GA138_O3",
+     "text": "Movement only from one country to another"
+    },
+    {
+     "id": "GA138_O4",
+     "text": "A reduction in industrial activity"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Urbanization is the process through which an increasing proportion of people live in urban areas.",
+   "source": "United Nations population reference",
+   "status": "legacy"
+  },
+  {
+   "id": "GA139",
+   "unit": "A1.5",
+   "part": "A",
+   "subject": "Sustainable Development and Environment",
+   "topic": "Demography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which measure indicates the average number of children a woman is expected to have during her reproductive years?",
+   "options": [
+    {
+     "id": "GA139_O1",
+     "text": "Infant mortality rate"
+    },
+    {
+     "id": "GA139_O2",
+     "text": "Total fertility rate"
+    },
+    {
+     "id": "GA139_O3",
+     "text": "Life expectancy"
+    },
+    {
+     "id": "GA139_O4",
+     "text": "Migration rate"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Total fertility rate estimates the average number of children a woman would have under prevailing age-specific fertility rates.",
+   "source": "United Nations population reference",
+   "status": "legacy"
+  },
+  {
+   "id": "GA140",
+   "unit": "A1.5",
+   "part": "A",
+   "subject": "Sustainable Development and Environment",
+   "topic": "Natural Resources",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which natural resource is essential for generating hydroelectricity?",
+   "options": [
+    {
+     "id": "GA140_O1",
+     "text": "Wind only"
+    },
+    {
+     "id": "GA140_O2",
+     "text": "Flowing water"
+    },
+    {
+     "id": "GA140_O3",
+     "text": "Coal"
+    },
+    {
+     "id": "GA140_O4",
+     "text": "Uranium"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Hydroelectricity is generated by using the energy of flowing or falling water to drive turbines.",
+   "source": "Renewable energy reference",
+   "status": "legacy"
+  },
+  {
+   "id": "GA191",
+   "unit": "A1.5",
+   "part": "A",
+   "subject": "Sustainable Development and Environment",
+   "topic": "Sustainable Development",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "How many Sustainable Development Goals were adopted by the United Nations in 2015?",
+   "options": [
+    {
+     "id": "GA191_O1",
+     "text": "8"
+    },
+    {
+     "id": "GA191_O2",
+     "text": "12"
+    },
+    {
+     "id": "GA191_O3",
+     "text": "17"
+    },
+    {
+     "id": "GA191_O4",
+     "text": "20"
+    }
+   ],
+   "answer": 2,
+   "explanation": "The 2030 Agenda for Sustainable Development contains 17 Sustainable Development Goals.",
+   "source": "United Nations 2030 Agenda",
+   "status": "legacy"
+  },
+  {
+   "id": "GA192",
+   "unit": "A1.5",
+   "part": "A",
+   "subject": "Sustainable Development and Environment",
+   "topic": "Sustainable Development",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Which Sustainable Development Goal focuses on quality education?",
+   "options": [
+    {
+     "id": "GA192_O1",
+     "text": "SDG 2"
+    },
+    {
+     "id": "GA192_O2",
+     "text": "SDG 4"
+    },
+    {
+     "id": "GA192_O3",
+     "text": "SDG 6"
+    },
+    {
+     "id": "GA192_O4",
+     "text": "SDG 8"
+    }
+   ],
+   "answer": 1,
+   "explanation": "SDG 4 aims to ensure inclusive and equitable quality education and promote lifelong learning opportunities for all.",
+   "source": "United Nations 2030 Agenda",
+   "status": "legacy"
+  },
+  {
+   "id": "GA193",
+   "unit": "A1.5",
+   "part": "A",
+   "subject": "Sustainable Development and Environment",
+   "topic": "Sustainable Development",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Which Sustainable Development Goal focuses on climate action?",
+   "options": [
+    {
+     "id": "GA193_O1",
+     "text": "SDG 7"
+    },
+    {
+     "id": "GA193_O2",
+     "text": "SDG 11"
+    },
+    {
+     "id": "GA193_O3",
+     "text": "SDG 13"
+    },
+    {
+     "id": "GA193_O4",
+     "text": "SDG 15"
+    }
+   ],
+   "answer": 2,
+   "explanation": "SDG 13 calls for urgent action to combat climate change and its impacts.",
+   "source": "United Nations 2030 Agenda",
+   "status": "legacy"
+  },
+  {
+   "id": "GA194",
+   "unit": "A1.5",
+   "part": "A",
+   "subject": "Sustainable Development and Environment",
+   "topic": "Sustainable Development",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which Sustainable Development Goal aims to achieve gender equality?",
+   "options": [
+    {
+     "id": "GA194_O1",
+     "text": "SDG 3"
+    },
+    {
+     "id": "GA194_O2",
+     "text": "SDG 5"
+    },
+    {
+     "id": "GA194_O3",
+     "text": "SDG 9"
+    },
+    {
+     "id": "GA194_O4",
+     "text": "SDG 16"
+    }
+   ],
+   "answer": 1,
+   "explanation": "SDG 5 aims to achieve gender equality and empower all women and girls.",
+   "source": "United Nations 2030 Agenda",
+   "status": "legacy"
+  },
+  {
+   "id": "GA195",
+   "unit": "A1.5",
+   "part": "A",
+   "subject": "Sustainable Development and Environment",
+   "topic": "Disaster Risk Reduction",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which international framework guides disaster risk reduction efforts from 2015 to 2030?",
+   "options": [
+    {
+     "id": "GA195_O1",
+     "text": "Sendai Framework"
+    },
+    {
+     "id": "GA195_O2",
+     "text": "Kyoto Protocol"
+    },
+    {
+     "id": "GA195_O3",
+     "text": "Montreal Protocol"
+    },
+    {
+     "id": "GA195_O4",
+     "text": "Rome Statute"
+    }
+   ],
+   "answer": 0,
+   "explanation": "The Sendai Framework for Disaster Risk Reduction 2015–2030 provides guidance for reducing disaster risks and losses.",
+   "source": "United Nations Office for Disaster Risk Reduction",
+   "status": "legacy"
+  },
+  {
+   "id": "GA196",
+   "unit": "A1.5",
+   "part": "A",
+   "subject": "Sustainable Development and Environment",
+   "topic": "Disaster Risk Reduction",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Which natural hazard is Nepal particularly vulnerable to because of its active tectonic setting?",
+   "options": [
+    {
+     "id": "GA196_O1",
+     "text": "Earthquakes"
+    },
+    {
+     "id": "GA196_O2",
+     "text": "Tornadoes only"
+    },
+    {
+     "id": "GA196_O3",
+     "text": "Tsunamis every year"
+    },
+    {
+     "id": "GA196_O4",
+     "text": "Volcanic eruptions"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Nepal lies in a seismically active region where the Indian and Eurasian tectonic plates interact.",
+   "source": "National Disaster Risk Reduction and Management Authority",
+   "status": "legacy"
+  },
+  {
+   "id": "GA197",
+   "unit": "A1.5",
+   "part": "A",
+   "subject": "Sustainable Development and Environment",
+   "topic": "Disaster Risk Reduction",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What is the main purpose of disaster preparedness?",
+   "options": [
+    {
+     "id": "GA197_O1",
+     "text": "To increase exposure to hazards"
+    },
+    {
+     "id": "GA197_O2",
+     "text": "To improve the ability to respond effectively to disasters"
+    },
+    {
+     "id": "GA197_O3",
+     "text": "To prevent all natural processes"
+    },
+    {
+     "id": "GA197_O4",
+     "text": "To eliminate the need for emergency services"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Disaster preparedness involves planning, training, resources and systems to respond effectively when disasters occur.",
+   "source": "United Nations Office for Disaster Risk Reduction",
+   "status": "legacy"
+  },
+  {
+   "id": "GA198",
+   "unit": "A1.5",
+   "part": "A",
+   "subject": "Sustainable Development and Environment",
+   "topic": "Natural Heritage",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which of the following is a UNESCO World Heritage Site in Nepal?",
+   "options": [
+    {
+     "id": "GA198_O1",
+     "text": "Lumbini"
+    },
+    {
+     "id": "GA198_O2",
+     "text": "Ilam Tea Garden"
+    },
+    {
+     "id": "GA198_O3",
+     "text": "Rara Bazaar"
+    },
+    {
+     "id": "GA198_O4",
+     "text": "Gorkha Palace only"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Lumbini, the birthplace of Gautama Buddha, is included on the UNESCO World Heritage List.",
+   "source": "UNESCO World Heritage Centre",
+   "status": "legacy"
+  },
+  {
+   "id": "GA200",
+   "unit": "A1.5",
+   "part": "A",
+   "subject": "Sustainable Development and Environment",
+   "topic": "Natural Heritage",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which national park is home to Mount Everest?",
+   "options": [
+    {
+     "id": "GA200_O1",
+     "text": "Chitwan National Park"
+    },
+    {
+     "id": "GA200_O2",
+     "text": "Sagarmatha National Park"
+    },
+    {
+     "id": "GA200_O3",
+     "text": "Bardia National Park"
+    },
+    {
+     "id": "GA200_O4",
+     "text": "Langtang National Park"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Mount Everest lies within Sagarmatha National Park in northeastern Nepal.",
+   "source": "Department of National Parks and Wildlife Conservation",
+   "status": "legacy"
+  }
+ ]
+}

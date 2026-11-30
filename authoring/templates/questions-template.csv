@@ -1,0 +1,11 @@
+﻿id,unit,level,format,difficulty,topic,question,question_np,option_a,option_b,option_c,option_d,answer,explanation,source,asOf,past_exam,past_year,stimulus,status
+,A1.3,1,mcq,easy,Executive,Under which article of the Constitution of Nepal is the Prime Minister appointed?,नेपालको संविधानको कुन धारा अन्तर्गत प्रधानमन्त्री नियुक्त हुन्छन्?,Article 76,Article 61,Article 84,Article 129,A,Article 76 deals with the formation of the Council of Ministers.,"Constitution of Nepal, Article 76",,,,,draft
+,A1.5,2,statements,medium,Protected areas,"Consider the following statements:
+1. Koshi Tappu is a wildlife reserve.
+2. Koshi Tappu is a Ramsar site.
+Which of the statements given above is/are correct?","तलका कथन विचार गर्नुहोस्:
+१. कोशी टप्पु वन्यजन्तु आरक्ष हो।
+२. कोशी टप्पु रामसार क्षेत्र हो।
+माथिका मध्ये कुन सही छ/छन्?",Both 1 and 2 are correct,Only 1 is correct,Only 2 is correct,Neither 1 nor 2 is correct,A,Koshi Tappu Wildlife Reserve became Nepal's first Ramsar site in 1987.,DNPWC; Ramsar Convention,,,,,draft
+,A1.8,1,mcq,medium,Current affairs,(Example) Write a current-affairs question here and fill asOf with the month it is valid for.,,Option 1,Option 2,Option 3,Option 4,B,"Explain the answer and cite a reliable source (Gorkhapatra, ministry website, etc.).",Source name + date,2082-08,,,,draft
+,B2.3,1,mcq,medium,Percentage,(Example past-paper question) Fill past_exam and past_year for real PSC questions.,,10%,20%,25%,30%,C,Explanation here.,PSC question paper,,PSC Section Officer,2081,,draft

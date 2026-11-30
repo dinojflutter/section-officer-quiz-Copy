@@ -1,0 +1,70 @@
+{
+ "questions": [
+  {
+   "id": "AP011",
+   "unit": "B2.4",
+   "part": "B",
+   "subject": "General Mental Ability",
+   "topic": "Ranking",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Mina is taller than Sita but shorter than Gita. Who is the tallest?",
+   "options": [
+    {
+     "id": "AP011_O1",
+     "text": "Mina"
+    },
+    {
+     "id": "AP011_O2",
+     "text": "Sita"
+    },
+    {
+     "id": "AP011_O3",
+     "text": "Gita"
+    },
+    {
+     "id": "AP011_O4",
+     "text": "Cannot be determined"
+    }
+   ],
+   "answer": 2,
+   "explanation": "The given order is Gita > Mina > Sita.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "AP012",
+   "unit": "B2.4",
+   "part": "B",
+   "subject": "General Mental Ability",
+   "topic": "Logical reasoning",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "All roses are flowers. Some flowers fade quickly. Which conclusion necessarily follows?",
+   "options": [
+    {
+     "id": "AP012_O1",
+     "text": "All roses fade quickly"
+    },
+    {
+     "id": "AP012_O2",
+     "text": "Some roses fade quickly"
+    },
+    {
+     "id": "AP012_O3",
+     "text": "All flowers are roses"
+    },
+    {
+     "id": "AP012_O4",
+     "text": "No conclusion about roses fading necessarily follows"
+    }
+   ],
+   "answer": 3,
+   "explanation": "The statement about some flowers does not establish whether any roses are among them.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  }
+ ]
+}

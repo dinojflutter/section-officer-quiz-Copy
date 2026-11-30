@@ -1,0 +1,202 @@
+{
+ "questions": [
+  {
+   "id": "AP006",
+   "unit": "B2.3",
+   "part": "B",
+   "subject": "Quantitative Aptitude",
+   "topic": "Percentage",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What is 20% of 350?",
+   "options": [
+    {
+     "id": "AP006_O1",
+     "text": "50"
+    },
+    {
+     "id": "AP006_O2",
+     "text": "60"
+    },
+    {
+     "id": "AP006_O3",
+     "text": "70"
+    },
+    {
+     "id": "AP006_O4",
+     "text": "80"
+    }
+   ],
+   "answer": 2,
+   "explanation": "20% of 350 = 0.20 × 350 = 70.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "AP007",
+   "unit": "B2.3",
+   "part": "B",
+   "subject": "Quantitative Aptitude",
+   "topic": "Ratio",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The ratio of A to B is 3:5 and their total is 64. What is B?",
+   "options": [
+    {
+     "id": "AP007_O1",
+     "text": "24"
+    },
+    {
+     "id": "AP007_O2",
+     "text": "32"
+    },
+    {
+     "id": "AP007_O3",
+     "text": "40"
+    },
+    {
+     "id": "AP007_O4",
+     "text": "48"
+    }
+   ],
+   "answer": 2,
+   "explanation": "There are 8 total parts; one part is 64 ÷ 8 = 8, so B = 5 × 8 = 40.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "AP008",
+   "unit": "B2.3",
+   "part": "B",
+   "subject": "Quantitative Aptitude",
+   "topic": "Average",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The average of 12, 15, 18 and 25 is:",
+   "options": [
+    {
+     "id": "AP008_O1",
+     "text": "16.5"
+    },
+    {
+     "id": "AP008_O2",
+     "text": "17"
+    },
+    {
+     "id": "AP008_O3",
+     "text": "17.5"
+    },
+    {
+     "id": "AP008_O4",
+     "text": "18"
+    }
+   ],
+   "answer": 2,
+   "explanation": "The sum is 70; 70 ÷ 4 = 17.5.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "AP009",
+   "unit": "B2.3",
+   "part": "B",
+   "subject": "Quantitative Aptitude",
+   "topic": "Profit and loss",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "An item costs Rs. 800 and is sold for Rs. 920. What is the profit percentage?",
+   "options": [
+    {
+     "id": "AP009_O1",
+     "text": "10%"
+    },
+    {
+     "id": "AP009_O2",
+     "text": "12%"
+    },
+    {
+     "id": "AP009_O3",
+     "text": "15%"
+    },
+    {
+     "id": "AP009_O4",
+     "text": "20%"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Profit = Rs. 120; (120 ÷ 800) × 100 = 15%.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "AP010",
+   "unit": "B2.3",
+   "part": "B",
+   "subject": "Quantitative Aptitude",
+   "topic": "Time and work",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "If 6 workers complete a task in 10 days at the same rate, how many days will 12 workers take?",
+   "options": [
+    {
+     "id": "AP010_O1",
+     "text": "4"
+    },
+    {
+     "id": "AP010_O2",
+     "text": "5"
+    },
+    {
+     "id": "AP010_O3",
+     "text": "6"
+    },
+    {
+     "id": "AP010_O4",
+     "text": "8"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The work is 6 × 10 = 60 worker-days; 60 ÷ 12 = 5 days.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "AP015",
+   "unit": "B2.3",
+   "part": "B",
+   "subject": "Quantitative Aptitude",
+   "topic": "Fractions",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What is 3/4 of 80?",
+   "options": [
+    {
+     "id": "AP015_O1",
+     "text": "40"
+    },
+    {
+     "id": "AP015_O2",
+     "text": "50"
+    },
+    {
+     "id": "AP015_O3",
+     "text": "60"
+    },
+    {
+     "id": "AP015_O4",
+     "text": "70"
+    }
+   ],
+   "answer": 2,
+   "explanation": "80 × 3/4 = 60.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  }
+ ]
+}

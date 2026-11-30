@@ -1,0 +1,70 @@
+{
+ "questions": [
+  {
+   "id": "AP013",
+   "unit": "B2.5",
+   "part": "B",
+   "subject": "Data Interpretation",
+   "topic": "Data interpretation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A library issued 120 books on Monday and 150 on Tuesday. How many more books were issued on Tuesday?",
+   "options": [
+    {
+     "id": "AP013_O1",
+     "text": "20"
+    },
+    {
+     "id": "AP013_O2",
+     "text": "25"
+    },
+    {
+     "id": "AP013_O3",
+     "text": "30"
+    },
+    {
+     "id": "AP013_O4",
+     "text": "35"
+    }
+   ],
+   "answer": 2,
+   "explanation": "150 − 120 = 30.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "AP014",
+   "unit": "B2.5",
+   "part": "B",
+   "subject": "Data Interpretation",
+   "topic": "Data interpretation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A department has 40 staff members, of whom 25 are women. What percentage are women?",
+   "options": [
+    {
+     "id": "AP014_O1",
+     "text": "50%"
+    },
+    {
+     "id": "AP014_O2",
+     "text": "60%"
+    },
+    {
+     "id": "AP014_O3",
+     "text": "62.5%"
+    },
+    {
+     "id": "AP014_O4",
+     "text": "65%"
+    }
+   ],
+   "answer": 2,
+   "explanation": "(25 ÷ 40) × 100 = 62.5%.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  }
+ ]
+}

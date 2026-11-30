@@ -1,0 +1,44 @@
+{
+ "stimuli": {
+  "C3.1-P001": {
+   "type": "passage",
+   "title": "Local governments",
+   "text": "The Constitution of Nepal created three levels of government: federal, provincial and local. Of these, the local level is closest to citizens. Its 753 units, made up of municipalities and rural municipalities, now deliver services that once required a long journey to a district headquarters. Birth registration, basic health services, school management and local roads are among their responsibilities. Local governments can also levy certain taxes and receive grants from the federal and provincial governments. Supporters argue that this arrangement makes the state more accountable, since elected representatives live among the people they serve. Critics, however, point to weak technical capacity, overlapping jurisdictions and a tendency to spread small budgets across too many projects. Experience so far suggests that federalism works best where local leaders plan carefully, publish their decisions and invite citizens to monitor results."
+  },
+  "C3.1-P002": {
+   "type": "passage",
+   "title": "Glacial lakes",
+   "text": "Rising temperatures are causing many Himalayan glaciers to retreat. As the ice melts, water collects behind loose walls of rock and debris, forming glacial lakes. Some of these lakes have grown rapidly over the past few decades. If a natural dam suddenly fails, the lake can empty within hours, sending a powerful flood down the valley. Such events, called glacial lake outburst floods, can destroy bridges, hydropower plants and villages far downstream. Nepal has carried out projects to lower the water level of the most dangerous lakes, such as Tsho Rolpa and Imja, by cutting channels through their moraine walls. Early warning systems with sensors and sirens have also been installed in some valleys. Scientists stress, however, that local measures can only reduce risk; the underlying cause is global warming, which requires action by all countries."
+  },
+  "C3.1-P003": {
+   "type": "passage",
+   "title": "Remittance",
+   "text": "Every year hundreds of thousands of young Nepalis leave to work in the Gulf countries, Malaysia and elsewhere. The money they send home, known as remittance, has become one of the largest sources of foreign currency for the country. It has helped families pay for food, education and health care, and it has contributed to a fall in poverty. Yet economists warn that heavy dependence on remittance carries risks. Much of the money is spent on imported consumer goods rather than invested in production, which widens the trade deficit. Villages lose their most active workers, and farmland is sometimes left uncultivated. A sudden fall in demand for foreign labour could hurt millions of households at once. The challenge for policy makers is to turn remittance into productive investment and to create enough decent jobs at home."
+  },
+  "C3.1-P004": {
+   "type": "passage",
+   "title": "Digital services",
+   "text": "Government offices in Nepal are increasingly offering services online. Citizens can now apply for some documents, pay certain taxes and check the status of their applications without standing in long queues. Digital systems reduce paperwork and can limit opportunities for petty corruption because each step leaves a record. However, the benefits are not shared equally. People in remote areas may lack reliable internet, and older citizens or those with limited literacy may find online forms difficult. If the government moves too quickly, it risks excluding the very people who most need public services. A sensible approach is to keep help desks in offices, design simple forms in Nepali and English, and protect personal data with strong security rules. Technology, after all, should serve citizens rather than replace human judgement and care."
+  },
+  "C3.1-P005": {
+   "type": "passage",
+   "title": "Ethics in public service",
+   "text": "A civil servant holds a position of trust. The authority to issue licences, approve payments or decide on applications is given not for personal benefit but for the public good. Ethical conduct therefore begins with impartiality: every citizen must be treated equally, whatever their wealth, caste, gender or political connection. It also requires transparency, so that decisions can be explained and checked, and accountability, so that mistakes are corrected rather than hidden. Codes of conduct and anti-corruption laws set minimum standards, but they cannot cover every situation. In the end, the quality of public service depends on the character of individual officials. A clerk who politely explains a procedure to a confused farmer may do as much for public trust as a minister who announces a new policy."
+  },
+  "C3.1-P006": {
+   "type": "passage",
+   "title": "Community forestry",
+   "text": "In the 1970s, Nepal's hills were losing forest cover at an alarming rate. The government responded by handing over the management of many forests to local user groups. These community forest user groups protect the forest, decide how much timber and fodder may be harvested, and use the income for local development such as schools and drinking water. Studies have shown that forest cover has increased in many areas managed by communities. The programme is often cited internationally as a successful example of participatory resource management. Problems remain: poorer and lower-caste members are sometimes excluded from decision-making, and conflicts arise over the sharing of benefits. Nevertheless, community forestry shows that when people gain a real stake in a resource, they have a strong reason to conserve it."
+  },
+  "C3.1-P007": {
+   "type": "passage",
+   "title": "Urban growth",
+   "text": "The Kathmandu Valley has grown faster than its infrastructure. Fields that once produced rice now hold houses, and narrow roads carry far more vehicles than they were built for. Rapid, unplanned urbanisation has brought problems of traffic congestion, air pollution, shortage of drinking water and loss of open space. Open spaces matter not only for recreation but also as places of safety after an earthquake. Urban planners argue that the valley needs better public transport, strict enforcement of building codes and protection of its remaining farmland and heritage sites. Some also suggest developing other cities so that people do not feel they must move to Kathmandu to find jobs and services. Without such measures, they warn, the valley's quality of life will continue to decline."
+  },
+  "C3.1-P008": {
+   "type": "passage",
+   "title": "Tourism and heritage",
+   "text": "Nepal's temples, stupas, palaces and mountain landscapes attract visitors from around the world. Tourism provides jobs for guides, porters, hotel workers and artisans, and it brings valuable foreign currency. Yet the same visitors who admire heritage can also damage it. Crowds wear down ancient steps, unplanned hotels spoil historic townscapes, and litter accumulates on popular trekking routes. After the 2015 earthquake, the reconstruction of monuments raised another question: should damaged buildings be rebuilt with traditional materials and craftsmanship or with modern concrete? Conservation experts generally favour traditional methods, both to preserve authenticity and to keep craft skills alive. Sustainable tourism, they argue, means earning income from heritage while making sure that future generations can still enjoy it."
+  }
+ }
+}

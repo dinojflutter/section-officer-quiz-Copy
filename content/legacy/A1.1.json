@@ -1,0 +1,764 @@
+{
+ "questions": [
+  {
+   "id": "GA001",
+   "unit": "A1.1",
+   "part": "A",
+   "subject": "Geography",
+   "topic": "Nepal geography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which river system drains the largest area of Nepal?",
+   "options": [
+    {
+     "id": "GA001_O1",
+     "text": "Koshi"
+    },
+    {
+     "id": "GA001_O2",
+     "text": "Gandaki"
+    },
+    {
+     "id": "GA001_O3",
+     "text": "Karnali"
+    },
+    {
+     "id": "GA001_O4",
+     "text": "Mahakali"
+    }
+   ],
+   "answer": 2,
+   "explanation": "The Karnali river system drains the largest area among Nepal's major river systems.",
+   "source": "Original practice question; verify against current official references",
+   "status": "draft",
+   "reviewNote": "Was duplicated by GA055 with answer Koshi (GA055 removed). Depends on catchment inside Nepal vs whole basin; reword before publishing."
+  },
+  {
+   "id": "GA002",
+   "unit": "A1.1",
+   "part": "A",
+   "subject": "Geography",
+   "topic": "World geography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which imaginary line is located at 0° latitude?",
+   "options": [
+    {
+     "id": "GA002_O1",
+     "text": "Tropic of Cancer"
+    },
+    {
+     "id": "GA002_O2",
+     "text": "Equator"
+    },
+    {
+     "id": "GA002_O3",
+     "text": "Prime Meridian"
+    },
+    {
+     "id": "GA002_O4",
+     "text": "Arctic Circle"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The Equator is the line of 0° latitude.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "GA003",
+   "unit": "A1.1",
+   "part": "A",
+   "subject": "Geography",
+   "topic": "Nepal geography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The Terai region of Nepal is mainly characterized by which type of landform?",
+   "options": [
+    {
+     "id": "GA003_O1",
+     "text": "High mountain peaks"
+    },
+    {
+     "id": "GA003_O2",
+     "text": "Rolling glaciated plateau"
+    },
+    {
+     "id": "GA003_O3",
+     "text": "Low, relatively flat plains"
+    },
+    {
+     "id": "GA003_O4",
+     "text": "Arid desert basin"
+    }
+   ],
+   "answer": 2,
+   "explanation": "The Terai is the southern lowland plain of Nepal.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "GA004",
+   "unit": "A1.1",
+   "part": "A",
+   "subject": "Geography",
+   "topic": "World geography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which is the largest ocean on Earth?",
+   "options": [
+    {
+     "id": "GA004_O1",
+     "text": "Atlantic Ocean"
+    },
+    {
+     "id": "GA004_O2",
+     "text": "Indian Ocean"
+    },
+    {
+     "id": "GA004_O3",
+     "text": "Arctic Ocean"
+    },
+    {
+     "id": "GA004_O4",
+     "text": "Pacific Ocean"
+    }
+   ],
+   "answer": 3,
+   "explanation": "The Pacific Ocean is the largest ocean by area.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "GA005",
+   "unit": "A1.1",
+   "part": "A",
+   "subject": "Geography",
+   "topic": "Nepal geography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which of the following is a major trans-Himalayan district of Nepal?",
+   "options": [
+    {
+     "id": "GA005_O1",
+     "text": "Jhapa"
+    },
+    {
+     "id": "GA005_O2",
+     "text": "Mustang"
+    },
+    {
+     "id": "GA005_O3",
+     "text": "Morang"
+    },
+    {
+     "id": "GA005_O4",
+     "text": "Saptari"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Mustang lies north of the main Himalayan range and has a trans-Himalayan environment.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "GA051",
+   "unit": "A1.1",
+   "part": "A",
+   "subject": "Geography",
+   "topic": "Nepal Geography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which is the largest province of Nepal by geographical area?",
+   "options": [
+    {
+     "id": "GA051_O1",
+     "text": "Koshi Province"
+    },
+    {
+     "id": "GA051_O2",
+     "text": "Karnali Province"
+    },
+    {
+     "id": "GA051_O3",
+     "text": "Bagmati Province"
+    },
+    {
+     "id": "GA051_O4",
+     "text": "Gandaki Province"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Karnali Province is the largest province of Nepal by geographical area.",
+   "source": "Nepal geographical facts",
+   "status": "legacy"
+  },
+  {
+   "id": "GA052",
+   "unit": "A1.1",
+   "part": "A",
+   "subject": "Geography",
+   "topic": "Nepal Geography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Which is the smallest province of Nepal by area?",
+   "options": [
+    {
+     "id": "GA052_O1",
+     "text": "Madhesh Province"
+    },
+    {
+     "id": "GA052_O2",
+     "text": "Gandaki Province"
+    },
+    {
+     "id": "GA052_O3",
+     "text": "Koshi Province"
+    },
+    {
+     "id": "GA052_O4",
+     "text": "Lumbini Province"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Madhesh Province is the smallest of Nepal's seven provinces by area.",
+   "source": "Nepal geographical facts",
+   "status": "legacy"
+  },
+  {
+   "id": "GA053",
+   "unit": "A1.1",
+   "part": "A",
+   "subject": "Geography",
+   "topic": "Nepal Geography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "How many provinces are there in Nepal?",
+   "options": [
+    {
+     "id": "GA053_O1",
+     "text": "Five"
+    },
+    {
+     "id": "GA053_O2",
+     "text": "Six"
+    },
+    {
+     "id": "GA053_O3",
+     "text": "Seven"
+    },
+    {
+     "id": "GA053_O4",
+     "text": "Eight"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Nepal is divided into seven provinces under its federal system.",
+   "source": "Constitution of Nepal",
+   "status": "legacy"
+  },
+  {
+   "id": "GA054",
+   "unit": "A1.1",
+   "part": "A",
+   "subject": "Geography",
+   "topic": "Nepal Geography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Which district contains Rara Lake?",
+   "options": [
+    {
+     "id": "GA054_O1",
+     "text": "Jumla"
+    },
+    {
+     "id": "GA054_O2",
+     "text": "Mugu"
+    },
+    {
+     "id": "GA054_O3",
+     "text": "Dolpa"
+    },
+    {
+     "id": "GA054_O4",
+     "text": "Humla"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Rara Lake is located in Mugu District of Karnali Province.",
+   "source": "Department of National Parks and Wildlife Conservation",
+   "status": "legacy"
+  },
+  {
+   "id": "GA056",
+   "unit": "A1.1",
+   "part": "A",
+   "subject": "Geography",
+   "topic": "Nepal Geography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Which is the highest mountain in the world?",
+   "options": [
+    {
+     "id": "GA056_O1",
+     "text": "K2"
+    },
+    {
+     "id": "GA056_O2",
+     "text": "Mount Everest"
+    },
+    {
+     "id": "GA056_O3",
+     "text": "Kangchenjunga"
+    },
+    {
+     "id": "GA056_O4",
+     "text": "Lhotse"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Mount Everest is the world's highest mountain above sea level, with an elevation of approximately 8,849 metres.",
+   "source": "Survey Department of Nepal",
+   "status": "legacy"
+  },
+  {
+   "id": "GA057",
+   "unit": "A1.1",
+   "part": "A",
+   "subject": "Geography",
+   "topic": "Nepal Geography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Which is the largest lake in Nepal by surface area?",
+   "options": [
+    {
+     "id": "GA057_O1",
+     "text": "Phewa Lake"
+    },
+    {
+     "id": "GA057_O2",
+     "text": "Rara Lake"
+    },
+    {
+     "id": "GA057_O3",
+     "text": "Begnas Lake"
+    },
+    {
+     "id": "GA057_O4",
+     "text": "Gosaikunda"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Rara Lake is the largest lake in Nepal by surface area.",
+   "source": "Department of National Parks and Wildlife Conservation",
+   "status": "legacy"
+  },
+  {
+   "id": "GA058",
+   "unit": "A1.1",
+   "part": "A",
+   "subject": "Geography",
+   "topic": "Nepal Geography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which river is traditionally regarded as the longest river of Nepal?",
+   "options": [
+    {
+     "id": "GA058_O1",
+     "text": "Bagmati"
+    },
+    {
+     "id": "GA058_O2",
+     "text": "Karnali"
+    },
+    {
+     "id": "GA058_O3",
+     "text": "Rapti"
+    },
+    {
+     "id": "GA058_O4",
+     "text": "Mechi"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The Karnali is generally recognized as the longest river system of Nepal.",
+   "source": "Nepal geographical facts",
+   "status": "legacy"
+  },
+  {
+   "id": "GA059",
+   "unit": "A1.1",
+   "part": "A",
+   "subject": "Geography",
+   "topic": "Nepal Geography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Which geographical region of Nepal is known for fertile alluvial plains?",
+   "options": [
+    {
+     "id": "GA059_O1",
+     "text": "Mountain"
+    },
+    {
+     "id": "GA059_O2",
+     "text": "Hill"
+    },
+    {
+     "id": "GA059_O3",
+     "text": "Terai"
+    },
+    {
+     "id": "GA059_O4",
+     "text": "Himalayan region"
+    }
+   ],
+   "answer": 2,
+   "explanation": "The Terai consists largely of fertile alluvial plains and supports intensive agriculture.",
+   "source": "Nepal geographical facts",
+   "status": "legacy"
+  },
+  {
+   "id": "GA060",
+   "unit": "A1.1",
+   "part": "A",
+   "subject": "Geography",
+   "topic": "Nepal Geography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which mountain range forms Nepal's northern mountainous boundary?",
+   "options": [
+    {
+     "id": "GA060_O1",
+     "text": "Alps"
+    },
+    {
+     "id": "GA060_O2",
+     "text": "Himalayas"
+    },
+    {
+     "id": "GA060_O3",
+     "text": "Andes"
+    },
+    {
+     "id": "GA060_O4",
+     "text": "Aravalli"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The Himalayan mountain range lies along Nepal's northern region and includes the country's highest peaks.",
+   "source": "Nepal geographical facts",
+   "status": "legacy"
+  },
+  {
+   "id": "GA061",
+   "unit": "A1.1",
+   "part": "A",
+   "subject": "Geography",
+   "topic": "World Geography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Which is the largest continent by area?",
+   "options": [
+    {
+     "id": "GA061_O1",
+     "text": "Africa"
+    },
+    {
+     "id": "GA061_O2",
+     "text": "Asia"
+    },
+    {
+     "id": "GA061_O3",
+     "text": "Europe"
+    },
+    {
+     "id": "GA061_O4",
+     "text": "North America"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Asia is the largest continent in the world by geographical area.",
+   "source": "World geography reference",
+   "status": "legacy"
+  },
+  {
+   "id": "GA062",
+   "unit": "A1.1",
+   "part": "A",
+   "subject": "Geography",
+   "topic": "World Geography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Which is the smallest continent by area?",
+   "options": [
+    {
+     "id": "GA062_O1",
+     "text": "Europe"
+    },
+    {
+     "id": "GA062_O2",
+     "text": "Australia"
+    },
+    {
+     "id": "GA062_O3",
+     "text": "Antarctica"
+    },
+    {
+     "id": "GA062_O4",
+     "text": "South America"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Australia is the smallest continent by geographical area.",
+   "source": "World geography reference",
+   "status": "legacy"
+  },
+  {
+   "id": "GA064",
+   "unit": "A1.1",
+   "part": "A",
+   "subject": "Geography",
+   "topic": "World Geography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Which imaginary line divides Earth into the Northern and Southern Hemispheres?",
+   "options": [
+    {
+     "id": "GA064_O1",
+     "text": "Prime Meridian"
+    },
+    {
+     "id": "GA064_O2",
+     "text": "Equator"
+    },
+    {
+     "id": "GA064_O3",
+     "text": "Tropic of Cancer"
+    },
+    {
+     "id": "GA064_O4",
+     "text": "International Date Line"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The Equator is located at 0 degrees latitude and divides Earth into two hemispheres.",
+   "source": "World geography reference",
+   "status": "legacy"
+  },
+  {
+   "id": "GA065",
+   "unit": "A1.1",
+   "part": "A",
+   "subject": "Geography",
+   "topic": "World Geography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which is the largest country in the world by geographical area?",
+   "options": [
+    {
+     "id": "GA065_O1",
+     "text": "Canada"
+    },
+    {
+     "id": "GA065_O2",
+     "text": "China"
+    },
+    {
+     "id": "GA065_O3",
+     "text": "Russia"
+    },
+    {
+     "id": "GA065_O4",
+     "text": "United States"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Russia is the world's largest country by total geographical area.",
+   "source": "World geography reference",
+   "status": "legacy"
+  },
+  {
+   "id": "GA066",
+   "unit": "A1.1",
+   "part": "A",
+   "subject": "Geography",
+   "topic": "World Geography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which is the largest hot desert in the world?",
+   "options": [
+    {
+     "id": "GA066_O1",
+     "text": "Gobi Desert"
+    },
+    {
+     "id": "GA066_O2",
+     "text": "Sahara Desert"
+    },
+    {
+     "id": "GA066_O3",
+     "text": "Kalahari Desert"
+    },
+    {
+     "id": "GA066_O4",
+     "text": "Arabian Desert"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The Sahara is the largest hot desert and is located in northern Africa.",
+   "source": "World geography reference",
+   "status": "legacy"
+  },
+  {
+   "id": "GA067",
+   "unit": "A1.1",
+   "part": "A",
+   "subject": "Geography",
+   "topic": "World Geography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which is the deepest known ocean trench?",
+   "options": [
+    {
+     "id": "GA067_O1",
+     "text": "Java Trench"
+    },
+    {
+     "id": "GA067_O2",
+     "text": "Tonga Trench"
+    },
+    {
+     "id": "GA067_O3",
+     "text": "Mariana Trench"
+    },
+    {
+     "id": "GA067_O4",
+     "text": "Puerto Rico Trench"
+    }
+   ],
+   "answer": 2,
+   "explanation": "The Mariana Trench in the western Pacific contains the deepest known point in the oceans.",
+   "source": "World geography reference",
+   "status": "legacy"
+  },
+  {
+   "id": "GA068",
+   "unit": "A1.1",
+   "part": "A",
+   "subject": "Geography",
+   "topic": "World Geography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Which country is commonly known as the Land of the Rising Sun?",
+   "options": [
+    {
+     "id": "GA068_O1",
+     "text": "China"
+    },
+    {
+     "id": "GA068_O2",
+     "text": "Japan"
+    },
+    {
+     "id": "GA068_O3",
+     "text": "Thailand"
+    },
+    {
+     "id": "GA068_O4",
+     "text": "South Korea"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Japan is traditionally known as the Land of the Rising Sun.",
+   "source": "World geography reference",
+   "status": "legacy"
+  },
+  {
+   "id": "GA069",
+   "unit": "A1.1",
+   "part": "A",
+   "subject": "Geography",
+   "topic": "World Geography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which line of longitude passes through Greenwich, London?",
+   "options": [
+    {
+     "id": "GA069_O1",
+     "text": "180 degrees longitude"
+    },
+    {
+     "id": "GA069_O2",
+     "text": "90 degrees east"
+    },
+    {
+     "id": "GA069_O3",
+     "text": "0 degrees longitude"
+    },
+    {
+     "id": "GA069_O4",
+     "text": "23.5 degrees east"
+    }
+   ],
+   "answer": 2,
+   "explanation": "The Prime Meridian at 0 degrees longitude passes through Greenwich.",
+   "source": "World geography reference",
+   "status": "legacy"
+  },
+  {
+   "id": "GA070",
+   "unit": "A1.1",
+   "part": "A",
+   "subject": "Geography",
+   "topic": "World Geography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which is the largest island in the world, excluding continents?",
+   "options": [
+    {
+     "id": "GA070_O1",
+     "text": "Madagascar"
+    },
+    {
+     "id": "GA070_O2",
+     "text": "Greenland"
+    },
+    {
+     "id": "GA070_O3",
+     "text": "Borneo"
+    },
+    {
+     "id": "GA070_O4",
+     "text": "New Guinea"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Greenland is the largest island in the world that is not classified as a continent.",
+   "source": "World geography reference",
+   "status": "legacy"
+  }
+ ]
+}

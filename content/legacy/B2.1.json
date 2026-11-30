@@ -1,0 +1,169 @@
+{
+ "questions": [
+  {
+   "id": "AP001",
+   "unit": "B2.1",
+   "part": "B",
+   "subject": "Verbal Reasoning",
+   "topic": "Number series",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Find the next number: 3, 7, 15, 31, 63, ?",
+   "options": [
+    {
+     "id": "AP001_O1",
+     "text": "95"
+    },
+    {
+     "id": "AP001_O2",
+     "text": "111"
+    },
+    {
+     "id": "AP001_O3",
+     "text": "127"
+    },
+    {
+     "id": "AP001_O4",
+     "text": "129"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Each term is twice the previous term plus one: 63 × 2 + 1 = 127.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "AP002",
+   "unit": "B2.1",
+   "part": "B",
+   "subject": "Verbal Reasoning",
+   "topic": "Analogy",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Book is to reading as fork is to:",
+   "options": [
+    {
+     "id": "AP002_O1",
+     "text": "Writing"
+    },
+    {
+     "id": "AP002_O2",
+     "text": "Eating"
+    },
+    {
+     "id": "AP002_O3",
+     "text": "Cutting"
+    },
+    {
+     "id": "AP002_O4",
+     "text": "Drawing"
+    }
+   ],
+   "answer": 1,
+   "explanation": "A book is used for reading; a fork is used for eating.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "AP003",
+   "unit": "B2.1",
+   "part": "B",
+   "subject": "Verbal Reasoning",
+   "topic": "Classification",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Choose the item that does not belong to the group.",
+   "options": [
+    {
+     "id": "AP003_O1",
+     "text": "Square"
+    },
+    {
+     "id": "AP003_O2",
+     "text": "Triangle"
+    },
+    {
+     "id": "AP003_O3",
+     "text": "Circle"
+    },
+    {
+     "id": "AP003_O4",
+     "text": "Cube"
+    }
+   ],
+   "answer": 3,
+   "explanation": "A cube is three-dimensional; the other shapes are two-dimensional.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "AP004",
+   "unit": "B2.1",
+   "part": "B",
+   "subject": "Verbal Reasoning",
+   "topic": "Coding-decoding",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "If CAT is coded as DBU by shifting each letter one place forward, how is DOG coded?",
+   "options": [
+    {
+     "id": "AP004_O1",
+     "text": "EPH"
+    },
+    {
+     "id": "AP004_O2",
+     "text": "CNG"
+    },
+    {
+     "id": "AP004_O3",
+     "text": "FQI"
+    },
+    {
+     "id": "AP004_O4",
+     "text": "EOG"
+    }
+   ],
+   "answer": 0,
+   "explanation": "D→E, O→P and G→H, giving EPH.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "AP005",
+   "unit": "B2.1",
+   "part": "B",
+   "subject": "Verbal Reasoning",
+   "topic": "Direction sense",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A person walks 4 km north, then 3 km east. How far is the person from the starting point?",
+   "options": [
+    {
+     "id": "AP005_O1",
+     "text": "5 km"
+    },
+    {
+     "id": "AP005_O2",
+     "text": "6 km"
+    },
+    {
+     "id": "AP005_O3",
+     "text": "7 km"
+    },
+    {
+     "id": "AP005_O4",
+     "text": "8 km"
+    }
+   ],
+   "answer": 0,
+   "explanation": "The route forms a 3–4–5 right triangle, so the straight-line distance is 5 km.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  }
+ ]
+}

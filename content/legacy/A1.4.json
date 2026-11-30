@@ -1,0 +1,928 @@
+{
+ "questions": [
+  {
+   "id": "GA015",
+   "unit": "A1.4",
+   "part": "A",
+   "subject": "Economic Development",
+   "topic": "Economy",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which institution is the central bank of Nepal?",
+   "options": [
+    {
+     "id": "GA015_O1",
+     "text": "Rastriya Banijya Bank"
+    },
+    {
+     "id": "GA015_O2",
+     "text": "Nepal Bank Limited"
+    },
+    {
+     "id": "GA015_O3",
+     "text": "Nepal Rastra Bank"
+    },
+    {
+     "id": "GA015_O4",
+     "text": "Agricultural Development Bank"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Nepal Rastra Bank is Nepal's central bank.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "GA016",
+   "unit": "A1.4",
+   "part": "A",
+   "subject": "Economic Development",
+   "topic": "Planning",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which plan is generally regarded as Nepal's first periodic plan?",
+   "options": [
+    {
+     "id": "GA016_O1",
+     "text": "First Five-Year Plan (1956–1961)"
+    },
+    {
+     "id": "GA016_O2",
+     "text": "Second Three-Year Plan (1962–1965)"
+    },
+    {
+     "id": "GA016_O3",
+     "text": "First Perspective Plan (1970–1980)"
+    },
+    {
+     "id": "GA016_O4",
+     "text": "First Annual Plan (1951–1952)"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Nepal's First Plan began in 1956 and covered 1956–1961.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "GA017",
+   "unit": "A1.4",
+   "part": "A",
+   "subject": "Economic Development",
+   "topic": "Infrastructure",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which sector is a major source of foreign-exchange earnings for Nepal?",
+   "options": [
+    {
+     "id": "GA017_O1",
+     "text": "Tourism"
+    },
+    {
+     "id": "GA017_O2",
+     "text": "Coal mining"
+    },
+    {
+     "id": "GA017_O3",
+     "text": "Ocean shipping"
+    },
+    {
+     "id": "GA017_O4",
+     "text": "Automobile manufacturing"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Tourism is an important service-export and foreign-exchange earning sector for Nepal.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "GA111",
+   "unit": "A1.4",
+   "part": "A",
+   "subject": "Economic Development",
+   "topic": "Nepalese Economy",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Which sector traditionally contributes the largest share of employment in Nepal?",
+   "options": [
+    {
+     "id": "GA111_O1",
+     "text": "Agriculture"
+    },
+    {
+     "id": "GA111_O2",
+     "text": "Mining"
+    },
+    {
+     "id": "GA111_O3",
+     "text": "Aerospace"
+    },
+    {
+     "id": "GA111_O4",
+     "text": "Information technology"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Agriculture remains an important source of employment and livelihood for a large share of Nepal's population.",
+   "source": "National Statistics Office, Nepal",
+   "status": "legacy"
+  },
+  {
+   "id": "GA112",
+   "unit": "A1.4",
+   "part": "A",
+   "subject": "Economic Development",
+   "topic": "Nepalese Economy",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Which institution is responsible for formulating and implementing monetary policy in Nepal?",
+   "options": [
+    {
+     "id": "GA112_O1",
+     "text": "Ministry of Finance"
+    },
+    {
+     "id": "GA112_O2",
+     "text": "Nepal Rastra Bank"
+    },
+    {
+     "id": "GA112_O3",
+     "text": "National Planning Commission"
+    },
+    {
+     "id": "GA112_O4",
+     "text": "Office of the Auditor General"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Nepal Rastra Bank is the central bank of Nepal and is responsible for monetary policy.",
+   "source": "Nepal Rastra Bank Act",
+   "status": "legacy"
+  },
+  {
+   "id": "GA113",
+   "unit": "A1.4",
+   "part": "A",
+   "subject": "Economic Development",
+   "topic": "Nepalese Economy",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "What is the primary objective of a national budget?",
+   "options": [
+    {
+     "id": "GA113_O1",
+     "text": "To record only private income"
+    },
+    {
+     "id": "GA113_O2",
+     "text": "To estimate government revenue and expenditure"
+    },
+    {
+     "id": "GA113_O3",
+     "text": "To control all private businesses"
+    },
+    {
+     "id": "GA113_O4",
+     "text": "To determine international borders"
+    }
+   ],
+   "answer": 1,
+   "explanation": "A government budget estimates public revenue and expenditure for a specified fiscal period.",
+   "source": "Public finance principles",
+   "status": "legacy"
+  },
+  {
+   "id": "GA114",
+   "unit": "A1.4",
+   "part": "A",
+   "subject": "Economic Development",
+   "topic": "Economic Concepts",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "What does GDP stand for?",
+   "options": [
+    {
+     "id": "GA114_O1",
+     "text": "General Development Plan"
+    },
+    {
+     "id": "GA114_O2",
+     "text": "Gross Domestic Product"
+    },
+    {
+     "id": "GA114_O3",
+     "text": "Global Domestic Production"
+    },
+    {
+     "id": "GA114_O4",
+     "text": "Government Development Programme"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Gross Domestic Product measures the total market value of final goods and services produced within a country's borders during a given period.",
+   "source": "Basic macroeconomics",
+   "status": "legacy"
+  },
+  {
+   "id": "GA115",
+   "unit": "A1.4",
+   "part": "A",
+   "subject": "Economic Development",
+   "topic": "Economic Concepts",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which of the following best describes inflation?",
+   "options": [
+    {
+     "id": "GA115_O1",
+     "text": "A sustained increase in the general price level"
+    },
+    {
+     "id": "GA115_O2",
+     "text": "A decrease in population"
+    },
+    {
+     "id": "GA115_O3",
+     "text": "An increase in exports only"
+    },
+    {
+     "id": "GA115_O4",
+     "text": "A fall in government revenue"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Inflation is a sustained rise in the general price level, which reduces the purchasing power of money.",
+   "source": "Basic macroeconomics",
+   "status": "legacy"
+  },
+  {
+   "id": "GA116",
+   "unit": "A1.4",
+   "part": "A",
+   "subject": "Economic Development",
+   "topic": "Economic Concepts",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What is fiscal policy mainly concerned with?",
+   "options": [
+    {
+     "id": "GA116_O1",
+     "text": "Government taxation and expenditure"
+    },
+    {
+     "id": "GA116_O2",
+     "text": "Weather forecasting"
+    },
+    {
+     "id": "GA116_O3",
+     "text": "Private family decisions"
+    },
+    {
+     "id": "GA116_O4",
+     "text": "International sports"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Fiscal policy uses government taxation and spending to influence economic activity.",
+   "source": "Basic macroeconomics",
+   "status": "legacy"
+  },
+  {
+   "id": "GA117",
+   "unit": "A1.4",
+   "part": "A",
+   "subject": "Economic Development",
+   "topic": "Economic Concepts",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What is meant by a trade deficit?",
+   "options": [
+    {
+     "id": "GA117_O1",
+     "text": "Exports exceed imports"
+    },
+    {
+     "id": "GA117_O2",
+     "text": "Imports exceed exports"
+    },
+    {
+     "id": "GA117_O3",
+     "text": "Exports equal imports"
+    },
+    {
+     "id": "GA117_O4",
+     "text": "A country has no foreign trade"
+    }
+   ],
+   "answer": 1,
+   "explanation": "A trade deficit occurs when the value of a country's imports of goods exceeds the value of its exports.",
+   "source": "International economics",
+   "status": "legacy"
+  },
+  {
+   "id": "GA118",
+   "unit": "A1.4",
+   "part": "A",
+   "subject": "Economic Development",
+   "topic": "Economic Concepts",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Which institution prepares periodic plans and advises the Government of Nepal on development planning?",
+   "options": [
+    {
+     "id": "GA118_O1",
+     "text": "Nepal Rastra Bank"
+    },
+    {
+     "id": "GA118_O2",
+     "text": "National Planning Commission"
+    },
+    {
+     "id": "GA118_O3",
+     "text": "Election Commission"
+    },
+    {
+     "id": "GA118_O4",
+     "text": "Public Service Commission"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The National Planning Commission advises the government on national development policies and plans.",
+   "source": "National Planning Commission, Nepal",
+   "status": "legacy"
+  },
+  {
+   "id": "GA119",
+   "unit": "A1.4",
+   "part": "A",
+   "subject": "Economic Development",
+   "topic": "Economic Concepts",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which of the following is an example of human capital?",
+   "options": [
+    {
+     "id": "GA119_O1",
+     "text": "Roads"
+    },
+    {
+     "id": "GA119_O2",
+     "text": "Machinery"
+    },
+    {
+     "id": "GA119_O3",
+     "text": "Education and skills"
+    },
+    {
+     "id": "GA119_O4",
+     "text": "Mineral deposits"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Human capital refers to the knowledge, education, skills and abilities possessed by people.",
+   "source": "Development economics",
+   "status": "legacy"
+  },
+  {
+   "id": "GA120",
+   "unit": "A1.4",
+   "part": "A",
+   "subject": "Economic Development",
+   "topic": "Economic Concepts",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which indicator is commonly used to measure average income per person?",
+   "options": [
+    {
+     "id": "GA120_O1",
+     "text": "Per capita income"
+    },
+    {
+     "id": "GA120_O2",
+     "text": "Trade balance"
+    },
+    {
+     "id": "GA120_O3",
+     "text": "Population density"
+    },
+    {
+     "id": "GA120_O4",
+     "text": "Inflation rate"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Per capita income is calculated by dividing total income by the population.",
+   "source": "Development economics",
+   "status": "legacy"
+  },
+  {
+   "id": "GA121",
+   "unit": "A1.4",
+   "part": "A",
+   "subject": "Economic Development",
+   "topic": "Nepalese Economy",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which of the following is a major potential source of renewable energy in Nepal?",
+   "options": [
+    {
+     "id": "GA121_O1",
+     "text": "Hydropower"
+    },
+    {
+     "id": "GA121_O2",
+     "text": "Coal"
+    },
+    {
+     "id": "GA121_O3",
+     "text": "Petroleum"
+    },
+    {
+     "id": "GA121_O4",
+     "text": "Natural gas"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Nepal's river systems provide substantial potential for generating electricity through hydropower.",
+   "source": "Ministry of Energy, Water Resources and Irrigation",
+   "status": "legacy"
+  },
+  {
+   "id": "GA122",
+   "unit": "A1.4",
+   "part": "A",
+   "subject": "Economic Development",
+   "topic": "Nepalese Economy",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Which economic activity is particularly important in Nepal's Himalayan tourism sector?",
+   "options": [
+    {
+     "id": "GA122_O1",
+     "text": "Deep-sea fishing"
+    },
+    {
+     "id": "GA122_O2",
+     "text": "Mountaineering and trekking"
+    },
+    {
+     "id": "GA122_O3",
+     "text": "Shipbuilding"
+    },
+    {
+     "id": "GA122_O4",
+     "text": "Oil refining"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Mountaineering and trekking attract international visitors to Nepal's Himalayan region.",
+   "source": "Nepal Tourism Board",
+   "status": "legacy"
+  },
+  {
+   "id": "GA123",
+   "unit": "A1.4",
+   "part": "A",
+   "subject": "Economic Development",
+   "topic": "Economic Concepts",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What does remittance mean?",
+   "options": [
+    {
+     "id": "GA123_O1",
+     "text": "Money sent by migrants to recipients in another location"
+    },
+    {
+     "id": "GA123_O2",
+     "text": "Government tax on imports"
+    },
+    {
+     "id": "GA123_O3",
+     "text": "A domestic loan only"
+    },
+    {
+     "id": "GA123_O4",
+     "text": "Money printed by a central bank"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Remittances are transfers of money, often sent by migrant workers to their families or communities.",
+   "source": "World Bank migration and remittance reference",
+   "status": "legacy"
+  },
+  {
+   "id": "GA124",
+   "unit": "A1.4",
+   "part": "A",
+   "subject": "Economic Development",
+   "topic": "Economic Concepts",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which of the following is a direct tax?",
+   "options": [
+    {
+     "id": "GA124_O1",
+     "text": "Value Added Tax"
+    },
+    {
+     "id": "GA124_O2",
+     "text": "Customs duty"
+    },
+    {
+     "id": "GA124_O3",
+     "text": "Personal income tax"
+    },
+    {
+     "id": "GA124_O4",
+     "text": "Excise duty"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Personal income tax is imposed directly on the income of individuals.",
+   "source": "Public finance principles",
+   "status": "legacy"
+  },
+  {
+   "id": "GA125",
+   "unit": "A1.4",
+   "part": "A",
+   "subject": "Economic Development",
+   "topic": "Economic Concepts",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What is the main purpose of a progressive tax system?",
+   "options": [
+    {
+     "id": "GA125_O1",
+     "text": "Everyone pays the same amount"
+    },
+    {
+     "id": "GA125_O2",
+     "text": "Higher-income earners pay a higher proportion of income"
+    },
+    {
+     "id": "GA125_O3",
+     "text": "Only poor people pay tax"
+    },
+    {
+     "id": "GA125_O4",
+     "text": "Tax rates never change"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Under progressive taxation, the tax rate generally increases as taxable income increases.",
+   "source": "Public finance principles",
+   "status": "legacy"
+  },
+  {
+   "id": "GA231",
+   "unit": "A1.4",
+   "part": "A",
+   "subject": "Economic Development",
+   "topic": "Development Planning",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which of the following is a major objective of economic planning?",
+   "options": [
+    {
+     "id": "GA231_O1",
+     "text": "Efficient allocation of resources"
+    },
+    {
+     "id": "GA231_O2",
+     "text": "Increasing resource wastage"
+    },
+    {
+     "id": "GA231_O3",
+     "text": "Eliminating public infrastructure"
+    },
+    {
+     "id": "GA231_O4",
+     "text": "Preventing all investment"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Economic planning helps allocate limited resources toward development priorities and desired economic outcomes.",
+   "source": "Development economics",
+   "status": "legacy"
+  },
+  {
+   "id": "GA232",
+   "unit": "A1.4",
+   "part": "A",
+   "subject": "Economic Development",
+   "topic": "Development Planning",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What is meant by inclusive economic growth?",
+   "options": [
+    {
+     "id": "GA232_O1",
+     "text": "Growth benefiting only large corporations"
+    },
+    {
+     "id": "GA232_O2",
+     "text": "Growth that creates opportunities and benefits across society"
+    },
+    {
+     "id": "GA232_O3",
+     "text": "Growth without employment"
+    },
+    {
+     "id": "GA232_O4",
+     "text": "Growth that excludes disadvantaged groups"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Inclusive growth aims to ensure that different groups in society can participate in and benefit from economic progress.",
+   "source": "Development economics",
+   "status": "legacy"
+  },
+  {
+   "id": "GA233",
+   "unit": "A1.4",
+   "part": "A",
+   "subject": "Economic Development",
+   "topic": "Development Planning",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which measure is most directly associated with reducing poverty?",
+   "options": [
+    {
+     "id": "GA233_O1",
+     "text": "Expanding access to education and employment"
+    },
+    {
+     "id": "GA233_O2",
+     "text": "Reducing access to basic services"
+    },
+    {
+     "id": "GA233_O3",
+     "text": "Increasing unemployment"
+    },
+    {
+     "id": "GA233_O4",
+     "text": "Reducing agricultural productivity"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Education and employment opportunities improve earning capacity and access to economic resources, helping reduce poverty.",
+   "source": "Development economics",
+   "status": "legacy"
+  },
+  {
+   "id": "GA234",
+   "unit": "A1.4",
+   "part": "A",
+   "subject": "Economic Development",
+   "topic": "Development Planning",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What is foreign direct investment?",
+   "options": [
+    {
+     "id": "GA234_O1",
+     "text": "Investment by a foreign entity that establishes a lasting interest in an enterprise"
+    },
+    {
+     "id": "GA234_O2",
+     "text": "A domestic household saving"
+    },
+    {
+     "id": "GA234_O3",
+     "text": "A government salary payment"
+    },
+    {
+     "id": "GA234_O4",
+     "text": "A tax collected on local goods"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Foreign direct investment involves cross-border investment that establishes a lasting interest and significant influence in an enterprise.",
+   "source": "UN Trade and Development",
+   "status": "legacy"
+  },
+  {
+   "id": "GA235",
+   "unit": "A1.4",
+   "part": "A",
+   "subject": "Economic Development",
+   "topic": "Development Planning",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which of the following is an example of physical infrastructure?",
+   "options": [
+    {
+     "id": "GA235_O1",
+     "text": "Roads and bridges"
+    },
+    {
+     "id": "GA235_O2",
+     "text": "Literary traditions"
+    },
+    {
+     "id": "GA235_O3",
+     "text": "Social customs"
+    },
+    {
+     "id": "GA235_O4",
+     "text": "Political ideology"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Roads and bridges are physical infrastructure that support transportation, trade and economic activity.",
+   "source": "Development economics",
+   "status": "legacy"
+  },
+  {
+   "id": "GA236",
+   "unit": "A1.4",
+   "part": "A",
+   "subject": "Economic Development",
+   "topic": "Development Planning",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which indicator combines income, education and life expectancy to measure human development?",
+   "options": [
+    {
+     "id": "GA236_O1",
+     "text": "Consumer Price Index"
+    },
+    {
+     "id": "GA236_O2",
+     "text": "Human Development Index"
+    },
+    {
+     "id": "GA236_O3",
+     "text": "Trade Balance Index"
+    },
+    {
+     "id": "GA236_O4",
+     "text": "Industrial Production Index"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The Human Development Index measures achievements in health, education and standard of living.",
+   "source": "United Nations Development Programme",
+   "status": "legacy"
+  },
+  {
+   "id": "GA237",
+   "unit": "A1.4",
+   "part": "A",
+   "subject": "Economic Development",
+   "topic": "Development Planning",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which organization publishes the Human Development Report?",
+   "options": [
+    {
+     "id": "GA237_O1",
+     "text": "World Trade Organization"
+    },
+    {
+     "id": "GA237_O2",
+     "text": "United Nations Development Programme"
+    },
+    {
+     "id": "GA237_O3",
+     "text": "International Labour Organization"
+    },
+    {
+     "id": "GA237_O4",
+     "text": "World Health Organization"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The United Nations Development Programme publishes the Human Development Report.",
+   "source": "United Nations Development Programme",
+   "status": "legacy"
+  },
+  {
+   "id": "GA238",
+   "unit": "A1.4",
+   "part": "A",
+   "subject": "Economic Development",
+   "topic": "Nepalese Economy",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which sector includes banking, insurance and financial services?",
+   "options": [
+    {
+     "id": "GA238_O1",
+     "text": "Primary sector"
+    },
+    {
+     "id": "GA238_O2",
+     "text": "Secondary sector"
+    },
+    {
+     "id": "GA238_O3",
+     "text": "Tertiary sector"
+    },
+    {
+     "id": "GA238_O4",
+     "text": "Extractive sector"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Banking, insurance and financial services are part of the tertiary or service sector.",
+   "source": "Economic sector classification",
+   "status": "legacy"
+  },
+  {
+   "id": "GA239",
+   "unit": "A1.4",
+   "part": "A",
+   "subject": "Economic Development",
+   "topic": "Nepalese Economy",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which of the following is an example of the primary economic sector?",
+   "options": [
+    {
+     "id": "GA239_O1",
+     "text": "Agriculture"
+    },
+    {
+     "id": "GA239_O2",
+     "text": "Banking"
+    },
+    {
+     "id": "GA239_O3",
+     "text": "Software development"
+    },
+    {
+     "id": "GA239_O4",
+     "text": "Retail trade"
+    }
+   ],
+   "answer": 0,
+   "explanation": "The primary sector involves extracting or obtaining natural resources, including agriculture, forestry and fishing.",
+   "source": "Economic sector classification",
+   "status": "legacy"
+  },
+  {
+   "id": "GA240",
+   "unit": "A1.4",
+   "part": "A",
+   "subject": "Economic Development",
+   "topic": "Nepalese Economy",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which of the following belongs to the secondary economic sector?",
+   "options": [
+    {
+     "id": "GA240_O1",
+     "text": "Agriculture"
+    },
+    {
+     "id": "GA240_O2",
+     "text": "Manufacturing"
+    },
+    {
+     "id": "GA240_O3",
+     "text": "Banking"
+    },
+    {
+     "id": "GA240_O4",
+     "text": "Tourism services"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The secondary sector processes raw materials and includes manufacturing and construction.",
+   "source": "Economic sector classification",
+   "status": "legacy"
+  }
+ ]
+}

@@ -1,0 +1,1687 @@
+{
+ "questions": [
+  {
+   "id": "GA011",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Constitution",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "When was the Constitution of Nepal promulgated?",
+   "options": [
+    {
+     "id": "GA011_O1",
+     "text": "20 September 2015"
+    },
+    {
+     "id": "GA011_O2",
+     "text": "28 May 2008"
+    },
+    {
+     "id": "GA011_O3",
+     "text": "18 May 2006"
+    },
+    {
+     "id": "GA011_O4",
+     "text": "15 January 2007"
+    }
+   ],
+   "answer": 0,
+   "explanation": "The Constitution of Nepal was promulgated on 20 September 2015 (3 Ashwin 2072 BS).",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "GA012",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Constitution",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "According to the Constitution of Nepal, sovereignty and state authority are vested in whom?",
+   "options": [
+    {
+     "id": "GA012_O1",
+     "text": "The President"
+    },
+    {
+     "id": "GA012_O2",
+     "text": "The Federal Parliament"
+    },
+    {
+     "id": "GA012_O3",
+     "text": "The Nepali people"
+    },
+    {
+     "id": "GA012_O4",
+     "text": "The Council of Ministers"
+    }
+   ],
+   "answer": 2,
+   "explanation": "The Constitution states that sovereignty and state authority are vested in the Nepali people.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "GA013",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Federalism",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "How many levels of government are provided for by the Constitution of Nepal?",
+   "options": [
+    {
+     "id": "GA013_O1",
+     "text": "Two"
+    },
+    {
+     "id": "GA013_O2",
+     "text": "Three"
+    },
+    {
+     "id": "GA013_O3",
+     "text": "Four"
+    },
+    {
+     "id": "GA013_O4",
+     "text": "Five"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Nepal has federal, provincial and local levels of government.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "GA014",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Fundamental rights",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which part of the Constitution of Nepal contains the fundamental rights and duties?",
+   "options": [
+    {
+     "id": "GA014_O1",
+     "text": "Part 2"
+    },
+    {
+     "id": "GA014_O2",
+     "text": "Part 3"
+    },
+    {
+     "id": "GA014_O3",
+     "text": "Part 4"
+    },
+    {
+     "id": "GA014_O4",
+     "text": "Part 5"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Part 3 of the Constitution contains fundamental rights and duties.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "GA092",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Constitution of Nepal",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "According to the Constitution of Nepal, what is the form of the state?",
+   "options": [
+    {
+     "id": "GA092_O1",
+     "text": "Unitary monarchy"
+    },
+    {
+     "id": "GA092_O2",
+     "text": "Federal democratic republican"
+    },
+    {
+     "id": "GA092_O3",
+     "text": "Military government"
+    },
+    {
+     "id": "GA092_O4",
+     "text": "Confederation"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The Constitution establishes Nepal as an independent, indivisible, sovereign, secular, inclusive, democratic, socialism-oriented, federal democratic republican state.",
+   "source": "Constitution of Nepal, Article 4",
+   "status": "legacy"
+  },
+  {
+   "id": "GA094",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Constitution of Nepal",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "What is the official language of Nepal?",
+   "options": [
+    {
+     "id": "GA094_O1",
+     "text": "English"
+    },
+    {
+     "id": "GA094_O2",
+     "text": "Nepali in Devanagari script"
+    },
+    {
+     "id": "GA094_O3",
+     "text": "Sanskrit"
+    },
+    {
+     "id": "GA094_O4",
+     "text": "Hindi"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Article 6 of the Constitution recognizes all mother tongues spoken in Nepal as languages of the nation, while Article 7 designates Nepali in Devanagari script as the official language.",
+   "source": "Constitution of Nepal, Articles 6 and 7",
+   "status": "legacy"
+  },
+  {
+   "id": "GA096",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Constitution of Nepal",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which constitutional body is responsible for conducting elections in Nepal?",
+   "options": [
+    {
+     "id": "GA096_O1",
+     "text": "Public Service Commission"
+    },
+    {
+     "id": "GA096_O2",
+     "text": "Election Commission"
+    },
+    {
+     "id": "GA096_O3",
+     "text": "National Planning Commission"
+    },
+    {
+     "id": "GA096_O4",
+     "text": "National Human Rights Commission"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The Election Commission is the constitutional body responsible for conducting, supervising, directing and controlling elections as provided by the Constitution.",
+   "source": "Constitution of Nepal, Article 246",
+   "status": "legacy"
+  },
+  {
+   "id": "GA097",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Constitution of Nepal",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which constitutional body conducts examinations for recruitment into the civil service of Nepal?",
+   "options": [
+    {
+     "id": "GA097_O1",
+     "text": "Election Commission"
+    },
+    {
+     "id": "GA097_O2",
+     "text": "Public Service Commission"
+    },
+    {
+     "id": "GA097_O3",
+     "text": "Auditor General"
+    },
+    {
+     "id": "GA097_O4",
+     "text": "National Assembly"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The Public Service Commission conducts examinations for the selection of suitable candidates for civil service positions.",
+   "source": "Constitution of Nepal, Article 243",
+   "status": "legacy"
+  },
+  {
+   "id": "GA098",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Constitution of Nepal",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "What is the minimum age required to become a member of the House of Representatives in Nepal?",
+   "options": [
+    {
+     "id": "GA098_O1",
+     "text": "18 years"
+    },
+    {
+     "id": "GA098_O2",
+     "text": "21 years"
+    },
+    {
+     "id": "GA098_O3",
+     "text": "25 years"
+    },
+    {
+     "id": "GA098_O4",
+     "text": "30 years"
+    }
+   ],
+   "answer": 2,
+   "explanation": "A person must have completed 25 years of age to be eligible for membership of the House of Representatives.",
+   "source": "Constitution of Nepal, Article 87",
+   "status": "legacy"
+  },
+  {
+   "id": "GA099",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Constitution of Nepal",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What is the normal term of the House of Representatives in Nepal?",
+   "options": [
+    {
+     "id": "GA099_O1",
+     "text": "Four years"
+    },
+    {
+     "id": "GA099_O2",
+     "text": "Five years"
+    },
+    {
+     "id": "GA099_O3",
+     "text": "Six years"
+    },
+    {
+     "id": "GA099_O4",
+     "text": "Seven years"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The normal term of the House of Representatives is five years unless dissolved earlier according to constitutional provisions.",
+   "source": "Constitution of Nepal, Article 85",
+   "status": "legacy"
+  },
+  {
+   "id": "GA100",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Constitution of Nepal",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which house of the Federal Parliament of Nepal is a permanent house?",
+   "options": [
+    {
+     "id": "GA100_O1",
+     "text": "House of Representatives"
+    },
+    {
+     "id": "GA100_O2",
+     "text": "National Assembly"
+    },
+    {
+     "id": "GA100_O3",
+     "text": "Provincial Assembly"
+    },
+    {
+     "id": "GA100_O4",
+     "text": "Constituent Assembly"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The National Assembly is a permanent house and is not subject to dissolution.",
+   "source": "Constitution of Nepal, Article 86",
+   "status": "legacy"
+  },
+  {
+   "id": "GA101",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Constitution of Nepal",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "How many members are there in the National Assembly of Nepal?",
+   "options": [
+    {
+     "id": "GA101_O1",
+     "text": "45"
+    },
+    {
+     "id": "GA101_O2",
+     "text": "55"
+    },
+    {
+     "id": "GA101_O3",
+     "text": "59"
+    },
+    {
+     "id": "GA101_O4",
+     "text": "65"
+    }
+   ],
+   "answer": 2,
+   "explanation": "The National Assembly consists of 59 members, including nominated members.",
+   "source": "Constitution of Nepal, Article 86",
+   "status": "legacy"
+  },
+  {
+   "id": "GA102",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Constitution of Nepal",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Who appoints the Prime Minister of Nepal?",
+   "options": [
+    {
+     "id": "GA102_O1",
+     "text": "Chief Justice"
+    },
+    {
+     "id": "GA102_O2",
+     "text": "President"
+    },
+    {
+     "id": "GA102_O3",
+     "text": "Speaker"
+    },
+    {
+     "id": "GA102_O4",
+     "text": "Chairperson of the National Assembly"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The President appoints the Prime Minister according to the procedures prescribed in Article 76 of the Constitution.",
+   "source": "Constitution of Nepal, Article 76",
+   "status": "legacy"
+  },
+  {
+   "id": "GA103",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Constitution of Nepal",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Who is the head of state of Nepal?",
+   "options": [
+    {
+     "id": "GA103_O1",
+     "text": "Prime Minister"
+    },
+    {
+     "id": "GA103_O2",
+     "text": "President"
+    },
+    {
+     "id": "GA103_O3",
+     "text": "Chief Justice"
+    },
+    {
+     "id": "GA103_O4",
+     "text": "Speaker"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The President is the head of state of Nepal under the federal republican system.",
+   "source": "Constitution of Nepal, Article 61",
+   "status": "legacy"
+  },
+  {
+   "id": "GA104",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Constitution of Nepal",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What is the constitutional term of office of the President of Nepal?",
+   "options": [
+    {
+     "id": "GA104_O1",
+     "text": "Four years"
+    },
+    {
+     "id": "GA104_O2",
+     "text": "Five years"
+    },
+    {
+     "id": "GA104_O3",
+     "text": "Six years"
+    },
+    {
+     "id": "GA104_O4",
+     "text": "Seven years"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The President holds office for a term of five years under Article 63 of the Constitution.",
+   "source": "Constitution of Nepal, Article 63",
+   "status": "legacy"
+  },
+  {
+   "id": "GA105",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Constitution of Nepal",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which institution is the highest court in Nepal?",
+   "options": [
+    {
+     "id": "GA105_O1",
+     "text": "District Court"
+    },
+    {
+     "id": "GA105_O2",
+     "text": "High Court"
+    },
+    {
+     "id": "GA105_O3",
+     "text": "Supreme Court"
+    },
+    {
+     "id": "GA105_O4",
+     "text": "Special Court"
+    }
+   ],
+   "answer": 2,
+   "explanation": "The Supreme Court is the highest court in Nepal and has the final authority to interpret the Constitution and laws.",
+   "source": "Constitution of Nepal, Article 128",
+   "status": "legacy"
+  },
+  {
+   "id": "GA106",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Constitution of Nepal",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which constitutional body audits the accounts of government offices in Nepal?",
+   "options": [
+    {
+     "id": "GA106_O1",
+     "text": "Public Service Commission"
+    },
+    {
+     "id": "GA106_O2",
+     "text": "Auditor General"
+    },
+    {
+     "id": "GA106_O3",
+     "text": "Election Commission"
+    },
+    {
+     "id": "GA106_O4",
+     "text": "National Planning Commission"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The Auditor General audits the accounts of federal, provincial and local government bodies as provided by the Constitution.",
+   "source": "Constitution of Nepal, Article 241",
+   "status": "legacy"
+  },
+  {
+   "id": "GA107",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Governance",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "What does the principle of rule of law primarily mean?",
+   "options": [
+    {
+     "id": "GA107_O1",
+     "text": "Government officials are above the law"
+    },
+    {
+     "id": "GA107_O2",
+     "text": "Everyone is subject to the law"
+    },
+    {
+     "id": "GA107_O3",
+     "text": "Only citizens must obey the law"
+    },
+    {
+     "id": "GA107_O4",
+     "text": "Laws apply only during emergencies"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Rule of law means that all individuals and institutions, including government authorities, are subject to the law.",
+   "source": "Principles of constitutional governance",
+   "status": "legacy"
+  },
+  {
+   "id": "GA108",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Governance",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Which of the following is a key principle of good governance?",
+   "options": [
+    {
+     "id": "GA108_O1",
+     "text": "Secrecy in all decisions"
+    },
+    {
+     "id": "GA108_O2",
+     "text": "Accountability"
+    },
+    {
+     "id": "GA108_O3",
+     "text": "Discrimination"
+    },
+    {
+     "id": "GA108_O4",
+     "text": "Arbitrary authority"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Accountability is a core principle of good governance because public officials must answer for their decisions and actions.",
+   "source": "Good governance principles",
+   "status": "legacy"
+  },
+  {
+   "id": "GA109",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Governance",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What is the main purpose of separation of powers?",
+   "options": [
+    {
+     "id": "GA109_O1",
+     "text": "To concentrate power in one institution"
+    },
+    {
+     "id": "GA109_O2",
+     "text": "To prevent excessive concentration of state power"
+    },
+    {
+     "id": "GA109_O3",
+     "text": "To eliminate the judiciary"
+    },
+    {
+     "id": "GA109_O4",
+     "text": "To weaken constitutional institutions"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Separation of powers distributes government authority among different branches to reduce the risk of abuse of power.",
+   "source": "Principles of constitutional governance",
+   "status": "legacy"
+  },
+  {
+   "id": "GA110",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Governance",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which concept refers to citizens' involvement in public decision-making?",
+   "options": [
+    {
+     "id": "GA110_O1",
+     "text": "Centralization"
+    },
+    {
+     "id": "GA110_O2",
+     "text": "Public participation"
+    },
+    {
+     "id": "GA110_O3",
+     "text": "Bureaucratic secrecy"
+    },
+    {
+     "id": "GA110_O4",
+     "text": "Authoritarianism"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Public participation involves citizens and stakeholders in decisions that affect public affairs.",
+   "source": "Good governance principles",
+   "status": "legacy"
+  },
+  {
+   "id": "GA201",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Federalism in Nepal",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Which level of government is closest to the citizens in Nepal's federal structure?",
+   "options": [
+    {
+     "id": "GA201_O1",
+     "text": "Federal government"
+    },
+    {
+     "id": "GA201_O2",
+     "text": "Provincial government"
+    },
+    {
+     "id": "GA201_O3",
+     "text": "Local government"
+    },
+    {
+     "id": "GA201_O4",
+     "text": "International government"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Local governments are the level of government closest to citizens and provide many everyday public services.",
+   "source": "Constitution of Nepal",
+   "status": "legacy"
+  },
+  {
+   "id": "GA202",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Federalism in Nepal",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "How many local levels are there in Nepal?",
+   "options": [
+    {
+     "id": "GA202_O1",
+     "text": "653"
+    },
+    {
+     "id": "GA202_O2",
+     "text": "753"
+    },
+    {
+     "id": "GA202_O3",
+     "text": "763"
+    },
+    {
+     "id": "GA202_O4",
+     "text": "773"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Nepal has 753 local levels, consisting of metropolitan cities, sub-metropolitan cities, municipalities and rural municipalities.",
+   "source": "Ministry of Federal Affairs and General Administration",
+   "status": "legacy"
+  },
+  {
+   "id": "GA203",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Federalism in Nepal",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which schedule of the Constitution of Nepal lists the powers of local levels?",
+   "options": [
+    {
+     "id": "GA203_O1",
+     "text": "Schedule 5"
+    },
+    {
+     "id": "GA203_O2",
+     "text": "Schedule 6"
+    },
+    {
+     "id": "GA203_O3",
+     "text": "Schedule 8"
+    },
+    {
+     "id": "GA203_O4",
+     "text": "Schedule 9"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Schedule 8 of the Constitution lists the exclusive powers of local levels.",
+   "source": "Constitution of Nepal, Schedule 8",
+   "status": "legacy"
+  },
+  {
+   "id": "GA204",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Federalism in Nepal",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which schedule of the Constitution of Nepal lists the exclusive powers of the federal government?",
+   "options": [
+    {
+     "id": "GA204_O1",
+     "text": "Schedule 5"
+    },
+    {
+     "id": "GA204_O2",
+     "text": "Schedule 6"
+    },
+    {
+     "id": "GA204_O3",
+     "text": "Schedule 7"
+    },
+    {
+     "id": "GA204_O4",
+     "text": "Schedule 8"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Schedule 5 contains the list of exclusive powers of the Federation.",
+   "source": "Constitution of Nepal, Schedule 5",
+   "status": "legacy"
+  },
+  {
+   "id": "GA205",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Federalism in Nepal",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which schedule of the Constitution of Nepal contains the concurrent powers of the Federation, Province and Local Level?",
+   "options": [
+    {
+     "id": "GA205_O1",
+     "text": "Schedule 5"
+    },
+    {
+     "id": "GA205_O2",
+     "text": "Schedule 7"
+    },
+    {
+     "id": "GA205_O3",
+     "text": "Schedule 8"
+    },
+    {
+     "id": "GA205_O4",
+     "text": "Schedule 9"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Schedule 9 contains the concurrent powers of the Federation, Province and Local Level.",
+   "source": "Constitution of Nepal, Schedule 9",
+   "status": "legacy"
+  },
+  {
+   "id": "GA206",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Constitution of Nepal",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which constitutional provision declares Nepal to be a secular state?",
+   "options": [
+    {
+     "id": "GA206_O1",
+     "text": "Article 1"
+    },
+    {
+     "id": "GA206_O2",
+     "text": "Article 4"
+    },
+    {
+     "id": "GA206_O3",
+     "text": "Article 7"
+    },
+    {
+     "id": "GA206_O4",
+     "text": "Article 16"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Article 4 defines Nepal as a secular state, with the constitutional explanation concerning religious and cultural freedom.",
+   "source": "Constitution of Nepal, Article 4",
+   "status": "legacy"
+  },
+  {
+   "id": "GA207",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Fundamental Rights",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which article of the Constitution of Nepal guarantees the right to equality?",
+   "options": [
+    {
+     "id": "GA207_O1",
+     "text": "Article 16"
+    },
+    {
+     "id": "GA207_O2",
+     "text": "Article 18"
+    },
+    {
+     "id": "GA207_O3",
+     "text": "Article 20"
+    },
+    {
+     "id": "GA207_O4",
+     "text": "Article 25"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Article 18 of the Constitution guarantees the right to equality.",
+   "source": "Constitution of Nepal, Article 18",
+   "status": "legacy"
+  },
+  {
+   "id": "GA208",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Fundamental Rights",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which article of the Constitution of Nepal guarantees the right to freedom?",
+   "options": [
+    {
+     "id": "GA208_O1",
+     "text": "Article 16"
+    },
+    {
+     "id": "GA208_O2",
+     "text": "Article 17"
+    },
+    {
+     "id": "GA208_O3",
+     "text": "Article 19"
+    },
+    {
+     "id": "GA208_O4",
+     "text": "Article 22"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Article 17 guarantees the right to freedom, subject to the limitations provided by the Constitution.",
+   "source": "Constitution of Nepal, Article 17",
+   "status": "legacy"
+  },
+  {
+   "id": "GA209",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Fundamental Rights",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which article of the Constitution of Nepal guarantees the right to education?",
+   "options": [
+    {
+     "id": "GA209_O1",
+     "text": "Article 25"
+    },
+    {
+     "id": "GA209_O2",
+     "text": "Article 31"
+    },
+    {
+     "id": "GA209_O3",
+     "text": "Article 35"
+    },
+    {
+     "id": "GA209_O4",
+     "text": "Article 39"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Article 31 provides for the right to education.",
+   "source": "Constitution of Nepal, Article 31",
+   "status": "legacy"
+  },
+  {
+   "id": "GA210",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Fundamental Rights",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which article of the Constitution of Nepal guarantees the right to health?",
+   "options": [
+    {
+     "id": "GA210_O1",
+     "text": "Article 20"
+    },
+    {
+     "id": "GA210_O2",
+     "text": "Article 25"
+    },
+    {
+     "id": "GA210_O3",
+     "text": "Article 35"
+    },
+    {
+     "id": "GA210_O4",
+     "text": "Article 42"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Article 35 guarantees the right to health, including access to basic health services.",
+   "source": "Constitution of Nepal, Article 35",
+   "status": "legacy"
+  },
+  {
+   "id": "GA211",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Constitution of Nepal",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which article of the Constitution of Nepal deals with the right to information?",
+   "options": [
+    {
+     "id": "GA211_O1",
+     "text": "Article 25"
+    },
+    {
+     "id": "GA211_O2",
+     "text": "Article 27"
+    },
+    {
+     "id": "GA211_O3",
+     "text": "Article 29"
+    },
+    {
+     "id": "GA211_O4",
+     "text": "Article 32"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Article 27 guarantees citizens the right to demand and receive information on matters of personal or public interest, subject to constitutional exceptions.",
+   "source": "Constitution of Nepal, Article 27",
+   "status": "legacy"
+  },
+  {
+   "id": "GA212",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Constitution of Nepal",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which article of the Constitution of Nepal deals with the right to privacy?",
+   "options": [
+    {
+     "id": "GA212_O1",
+     "text": "Article 25"
+    },
+    {
+     "id": "GA212_O2",
+     "text": "Article 28"
+    },
+    {
+     "id": "GA212_O3",
+     "text": "Article 31"
+    },
+    {
+     "id": "GA212_O4",
+     "text": "Article 35"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Article 28 protects the right to privacy of a person, residence, property, documents, data, correspondence and matters relating to character.",
+   "source": "Constitution of Nepal, Article 28",
+   "status": "legacy"
+  },
+  {
+   "id": "GA213",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Constitution of Nepal",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which article of the Constitution of Nepal deals with the right to employment?",
+   "options": [
+    {
+     "id": "GA213_O1",
+     "text": "Article 30"
+    },
+    {
+     "id": "GA213_O2",
+     "text": "Article 33"
+    },
+    {
+     "id": "GA213_O3",
+     "text": "Article 37"
+    },
+    {
+     "id": "GA213_O4",
+     "text": "Article 40"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Article 33 guarantees the right to employment.",
+   "source": "Constitution of Nepal, Article 33",
+   "status": "legacy"
+  },
+  {
+   "id": "GA214",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Constitution of Nepal",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which article of the Constitution of Nepal provides for the right to social justice?",
+   "options": [
+    {
+     "id": "GA214_O1",
+     "text": "Article 35"
+    },
+    {
+     "id": "GA214_O2",
+     "text": "Article 38"
+    },
+    {
+     "id": "GA214_O3",
+     "text": "Article 42"
+    },
+    {
+     "id": "GA214_O4",
+     "text": "Article 46"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Article 42 provides for the right to social justice.",
+   "source": "Constitution of Nepal, Article 42",
+   "status": "legacy"
+  },
+  {
+   "id": "GA215",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Constitution of Nepal",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which article of the Constitution of Nepal provides for the right to constitutional remedies?",
+   "options": [
+    {
+     "id": "GA215_O1",
+     "text": "Article 42"
+    },
+    {
+     "id": "GA215_O2",
+     "text": "Article 46"
+    },
+    {
+     "id": "GA215_O3",
+     "text": "Article 50"
+    },
+    {
+     "id": "GA215_O4",
+     "text": "Article 55"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Article 46 guarantees the right to constitutional remedies for the enforcement of fundamental rights.",
+   "source": "Constitution of Nepal, Article 46",
+   "status": "legacy"
+  },
+  {
+   "id": "GA216",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Public Administration",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "What is the primary purpose of public administration?",
+   "options": [
+    {
+     "id": "GA216_O1",
+     "text": "To implement public policies and deliver public services"
+    },
+    {
+     "id": "GA216_O2",
+     "text": "To maximize private profit"
+    },
+    {
+     "id": "GA216_O3",
+     "text": "To conduct only political campaigns"
+    },
+    {
+     "id": "GA216_O4",
+     "text": "To regulate family relationships"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Public administration organizes and manages government activities to implement policies and provide services to citizens.",
+   "source": "Public administration fundamentals",
+   "status": "legacy"
+  },
+  {
+   "id": "GA217",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Public Administration",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "easy",
+   "question": "Who is widely regarded as the father of public administration?",
+   "options": [
+    {
+     "id": "GA217_O1",
+     "text": "Max Weber"
+    },
+    {
+     "id": "GA217_O2",
+     "text": "Woodrow Wilson"
+    },
+    {
+     "id": "GA217_O3",
+     "text": "Frederick Taylor"
+    },
+    {
+     "id": "GA217_O4",
+     "text": "Henri Fayol"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Woodrow Wilson is widely regarded as the father of public administration because of his influential 1887 essay on the subject.",
+   "source": "Public administration history",
+   "status": "legacy"
+  },
+  {
+   "id": "GA218",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Public Administration",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which management thinker is associated with the theory of bureaucracy?",
+   "options": [
+    {
+     "id": "GA218_O1",
+     "text": "Max Weber"
+    },
+    {
+     "id": "GA218_O2",
+     "text": "Abraham Maslow"
+    },
+    {
+     "id": "GA218_O3",
+     "text": "Elton Mayo"
+    },
+    {
+     "id": "GA218_O4",
+     "text": "Peter Drucker"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Max Weber developed the influential model of rational-legal bureaucracy based on hierarchy, rules and specialization.",
+   "source": "Public administration theory",
+   "status": "legacy"
+  },
+  {
+   "id": "GA219",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Public Administration",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which principle requires public officials to explain and justify their decisions?",
+   "options": [
+    {
+     "id": "GA219_O1",
+     "text": "Accountability"
+    },
+    {
+     "id": "GA219_O2",
+     "text": "Secrecy"
+    },
+    {
+     "id": "GA219_O3",
+     "text": "Nepotism"
+    },
+    {
+     "id": "GA219_O4",
+     "text": "Arbitrariness"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Accountability requires public officials to be answerable for their actions, decisions and use of public resources.",
+   "source": "Public administration fundamentals",
+   "status": "legacy"
+  },
+  {
+   "id": "GA220",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Public Administration",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What is decentralization?",
+   "options": [
+    {
+     "id": "GA220_O1",
+     "text": "Concentration of all authority at the centre"
+    },
+    {
+     "id": "GA220_O2",
+     "text": "Transfer of authority and responsibility to lower levels"
+    },
+    {
+     "id": "GA220_O3",
+     "text": "Elimination of local institutions"
+    },
+    {
+     "id": "GA220_O4",
+     "text": "Privatization of every public service"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Decentralization involves transferring authority, responsibilities or resources from central institutions to lower levels or other bodies.",
+   "source": "Public administration fundamentals",
+   "status": "legacy"
+  },
+  {
+   "id": "GA221",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Public Administration",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which of the following best describes transparency in public administration?",
+   "options": [
+    {
+     "id": "GA221_O1",
+     "text": "Keeping all decisions secret"
+    },
+    {
+     "id": "GA221_O2",
+     "text": "Making relevant public information and decisions accessible"
+    },
+    {
+     "id": "GA221_O3",
+     "text": "Avoiding public scrutiny"
+    },
+    {
+     "id": "GA221_O4",
+     "text": "Restricting citizens from receiving information"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Transparency means that government decisions, processes and relevant information are open and accessible to the public.",
+   "source": "Good governance principles",
+   "status": "legacy"
+  },
+  {
+   "id": "GA222",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Public Administration",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What is the main purpose of a code of conduct for civil servants?",
+   "options": [
+    {
+     "id": "GA222_O1",
+     "text": "To promote personal political interests"
+    },
+    {
+     "id": "GA222_O2",
+     "text": "To guide professional and ethical behaviour"
+    },
+    {
+     "id": "GA222_O3",
+     "text": "To eliminate public accountability"
+    },
+    {
+     "id": "GA222_O4",
+     "text": "To encourage misuse of authority"
+    }
+   ],
+   "answer": 1,
+   "explanation": "A code of conduct establishes standards of professional behaviour, integrity and responsibility for public employees.",
+   "source": "Civil service ethics principles",
+   "status": "legacy"
+  },
+  {
+   "id": "GA223",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Public Administration",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which principle requires public employees to avoid using official positions for personal gain?",
+   "options": [
+    {
+     "id": "GA223_O1",
+     "text": "Integrity"
+    },
+    {
+     "id": "GA223_O2",
+     "text": "Patronage"
+    },
+    {
+     "id": "GA223_O3",
+     "text": "Nepotism"
+    },
+    {
+     "id": "GA223_O4",
+     "text": "Partisanship"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Integrity requires honesty and ethical conduct, including avoiding misuse of public office for private benefit.",
+   "source": "Civil service ethics principles",
+   "status": "legacy"
+  },
+  {
+   "id": "GA224",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Public Administration",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What does merit-based recruitment mean in the civil service?",
+   "options": [
+    {
+     "id": "GA224_O1",
+     "text": "Selection based on family connections"
+    },
+    {
+     "id": "GA224_O2",
+     "text": "Selection based on qualifications and ability"
+    },
+    {
+     "id": "GA224_O3",
+     "text": "Selection based only on political loyalty"
+    },
+    {
+     "id": "GA224_O4",
+     "text": "Selection without competition"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Merit-based recruitment selects candidates according to relevant qualifications, competence and performance.",
+   "source": "Public personnel administration",
+   "status": "legacy"
+  },
+  {
+   "id": "GA225",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Public Administration",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which of the following is an example of e-governance?",
+   "options": [
+    {
+     "id": "GA225_O1",
+     "text": "Providing public services through online platforms"
+    },
+    {
+     "id": "GA225_O2",
+     "text": "Stopping all digital communication"
+    },
+    {
+     "id": "GA225_O3",
+     "text": "Using only handwritten records"
+    },
+    {
+     "id": "GA225_O4",
+     "text": "Eliminating access to government information"
+    }
+   ],
+   "answer": 0,
+   "explanation": "E-governance uses information and communication technologies to improve government processes and public service delivery.",
+   "source": "E-governance fundamentals",
+   "status": "legacy"
+  },
+  {
+   "id": "GA226",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Public Administration",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "What is the primary objective of performance management in public organizations?",
+   "options": [
+    {
+     "id": "GA226_O1",
+     "text": "To ignore organizational objectives"
+    },
+    {
+     "id": "GA226_O2",
+     "text": "To improve results and employee performance"
+    },
+    {
+     "id": "GA226_O3",
+     "text": "To increase unnecessary procedures"
+    },
+    {
+     "id": "GA226_O4",
+     "text": "To remove all performance standards"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Performance management sets objectives, monitors results and improves organizational and individual performance.",
+   "source": "Public management fundamentals",
+   "status": "legacy"
+  },
+  {
+   "id": "GA227",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Public Administration",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which approach emphasizes achieving measurable results in public organizations?",
+   "options": [
+    {
+     "id": "GA227_O1",
+     "text": "Results-based management"
+    },
+    {
+     "id": "GA227_O2",
+     "text": "Traditional secrecy"
+    },
+    {
+     "id": "GA227_O3",
+     "text": "Patronage administration"
+    },
+    {
+     "id": "GA227_O4",
+     "text": "Unplanned administration"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Results-based management focuses on defining expected outcomes and measuring progress toward them.",
+   "source": "Public management fundamentals",
+   "status": "legacy"
+  },
+  {
+   "id": "GA228",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Public Administration",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which institution investigates the abuse of authority by public officials in Nepal?",
+   "options": [
+    {
+     "id": "GA228_O1",
+     "text": "Public Service Commission"
+    },
+    {
+     "id": "GA228_O2",
+     "text": "Commission for the Investigation of Abuse of Authority"
+    },
+    {
+     "id": "GA228_O3",
+     "text": "Election Commission"
+    },
+    {
+     "id": "GA228_O4",
+     "text": "National Planning Commission"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The Commission for the Investigation of Abuse of Authority investigates corruption and abuse of authority as provided by the Constitution and law.",
+   "source": "Constitution of Nepal, Article 238",
+   "status": "legacy"
+  },
+  {
+   "id": "GA229",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Public Administration",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which constitutional body is responsible for promoting and protecting human rights in Nepal?",
+   "options": [
+    {
+     "id": "GA229_O1",
+     "text": "National Human Rights Commission"
+    },
+    {
+     "id": "GA229_O2",
+     "text": "Election Commission"
+    },
+    {
+     "id": "GA229_O3",
+     "text": "Public Service Commission"
+    },
+    {
+     "id": "GA229_O4",
+     "text": "National Planning Commission"
+    }
+   ],
+   "answer": 0,
+   "explanation": "The National Human Rights Commission is an independent constitutional body responsible for the protection and promotion of human rights.",
+   "source": "Constitution of Nepal, Article 248",
+   "status": "legacy"
+  },
+  {
+   "id": "GA230",
+   "unit": "A1.3",
+   "part": "A",
+   "subject": "Polity and Governance",
+   "topic": "Public Administration",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which principle ensures that public services are delivered without discrimination?",
+   "options": [
+    {
+     "id": "GA230_O1",
+     "text": "Equality"
+    },
+    {
+     "id": "GA230_O2",
+     "text": "Nepotism"
+    },
+    {
+     "id": "GA230_O3",
+     "text": "Patronage"
+    },
+    {
+     "id": "GA230_O4",
+     "text": "Arbitrary treatment"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Equality requires public authorities to treat people fairly and without unlawful discrimination.",
+   "source": "Good governance and constitutional principles",
+   "status": "legacy"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "questions": [
+  {
+   "id": "EN010",
+   "unit": "C3.1",
+   "part": "C",
+   "subject": "Comprehension",
+   "topic": "Comprehension",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Read: 'Public libraries provide access to information and learning resources regardless of a person's income.' What is the main idea?",
+   "options": [
+    {
+     "id": "EN010_O1",
+     "text": "Libraries are only for students"
+    },
+    {
+     "id": "EN010_O2",
+     "text": "Libraries support equitable access to learning resources"
+    },
+    {
+     "id": "EN010_O3",
+     "text": "Libraries replace all schools"
+    },
+    {
+     "id": "EN010_O4",
+     "text": "Libraries charge the same fee to everyone"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The sentence emphasizes access to information and learning resources regardless of income.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  }
+ ]
+}

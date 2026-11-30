@@ -1,0 +1,202 @@
+{
+ "questions": [
+  {
+   "id": "EN004",
+   "unit": "C3.3",
+   "part": "C",
+   "subject": "Syntactic Ability",
+   "topic": "Grammar",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Choose the grammatically correct sentence.",
+   "options": [
+    {
+     "id": "EN004_O1",
+     "text": "She do not agree."
+    },
+    {
+     "id": "EN004_O2",
+     "text": "She does not agrees."
+    },
+    {
+     "id": "EN004_O3",
+     "text": "She does not agree."
+    },
+    {
+     "id": "EN004_O4",
+     "text": "She did not agrees."
+    }
+   ],
+   "answer": 2,
+   "explanation": "After 'does not', the main verb takes its base form: agree.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "EN005",
+   "unit": "C3.3",
+   "part": "C",
+   "subject": "Syntactic Ability",
+   "topic": "Grammar",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Neither the manager nor the employees _____ available yesterday.",
+   "options": [
+    {
+     "id": "EN005_O1",
+     "text": "was"
+    },
+    {
+     "id": "EN005_O2",
+     "text": "were"
+    },
+    {
+     "id": "EN005_O3",
+     "text": "is"
+    },
+    {
+     "id": "EN005_O4",
+     "text": "has been"
+    }
+   ],
+   "answer": 1,
+   "explanation": "With 'neither…nor', the verb agrees with the nearer subject; 'employees' is plural.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "EN006",
+   "unit": "C3.3",
+   "part": "C",
+   "subject": "Syntactic Ability",
+   "topic": "Grammar",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Choose the correct passive form: 'The committee approved the proposal.'",
+   "options": [
+    {
+     "id": "EN006_O1",
+     "text": "The proposal approved the committee."
+    },
+    {
+     "id": "EN006_O2",
+     "text": "The proposal was approved by the committee."
+    },
+    {
+     "id": "EN006_O3",
+     "text": "The proposal is approving by the committee."
+    },
+    {
+     "id": "EN006_O4",
+     "text": "The committee was approved by the proposal."
+    }
+   ],
+   "answer": 1,
+   "explanation": "The simple past passive is formed with 'was/were + past participle'.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "EN007",
+   "unit": "C3.3",
+   "part": "C",
+   "subject": "Syntactic Ability",
+   "topic": "Prepositions",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "She has been working here _____ 2020.",
+   "options": [
+    {
+     "id": "EN007_O1",
+     "text": "for"
+    },
+    {
+     "id": "EN007_O2",
+     "text": "since"
+    },
+    {
+     "id": "EN007_O3",
+     "text": "from"
+    },
+    {
+     "id": "EN007_O4",
+     "text": "during"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Use 'since' with a starting point in time.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "EN008",
+   "unit": "C3.3",
+   "part": "C",
+   "subject": "Syntactic Ability",
+   "topic": "Tense",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "By the time we arrived, the meeting _____.",
+   "options": [
+    {
+     "id": "EN008_O1",
+     "text": "starts"
+    },
+    {
+     "id": "EN008_O2",
+     "text": "has started"
+    },
+    {
+     "id": "EN008_O3",
+     "text": "had started"
+    },
+    {
+     "id": "EN008_O4",
+     "text": "will start"
+    }
+   ],
+   "answer": 2,
+   "explanation": "The past perfect describes an action completed before another past event.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  },
+  {
+   "id": "EN009",
+   "unit": "C3.3",
+   "part": "C",
+   "subject": "Syntactic Ability",
+   "topic": "Sentence structure",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Choose the correct conditional sentence.",
+   "options": [
+    {
+     "id": "EN009_O1",
+     "text": "If I had known, I would have called you."
+    },
+    {
+     "id": "EN009_O2",
+     "text": "If I know, I would have called you."
+    },
+    {
+     "id": "EN009_O3",
+     "text": "If I had knew, I will call you."
+    },
+    {
+     "id": "EN009_O4",
+     "text": "If I knew yesterday, I will have called you."
+    }
+   ],
+   "answer": 0,
+   "explanation": "The third conditional uses 'if + past perfect' and 'would have + past participle'.",
+   "source": "Original practice question; verify against current official references",
+   "status": "legacy"
+  }
+ ]
+}

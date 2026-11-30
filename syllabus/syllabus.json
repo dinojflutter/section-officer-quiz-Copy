@@ -1,0 +1,42 @@
+{
+  "exam": "Section Officer (Gazetted Third Class) – Stage I, Paper I: Administrative Aptitude Test",
+  "exam_np": "शाखा अधिकृत – प्रथम चरण, प्रथम पत्र: प्रशासनिक अभिरुचि परीक्षण",
+  "syllabusApproved": "2081/03/20 BS",
+  "source": "Public Service Commission (Lok Sewa Aayog) syllabus PDF, Table of Specification, pages 4–7",
+  "pattern": {
+    "questions": 100,
+    "marksPerQuestion": 1,
+    "durationMinutes": 90,
+    "passMarks": 45,
+    "negativeMarkingPerWrong": 0.2,
+    "partALevelSplit": { "level1": 0.6, "level2": 0.4 }
+  },
+  "levels": {
+    "1": "Simple four-option multiple-choice question",
+    "2": "Multiple-response style given as four options: true/false statements, match the following, fill in the blank, assertion–reason, chronological order, odd one out"
+  },
+  "parts": {
+    "A": { "name": "General Awareness", "name_np": "सामान्य सचेतना", "questions": 50 },
+    "B": { "name": "Aptitude Test", "name_np": "अभिरुचि परीक्षण", "questions": 30 },
+    "C": { "name": "English Language Competence Test", "name_np": "अङ्ग्रेजी भाषा दक्षता परीक्षण", "questions": 20 }
+  },
+  "units": [
+    { "code": "A1.1", "part": "A", "perPaper": 6, "target": 650, "name": "Geography", "name_np": "भूगोल", "scope": "Physical, social and economic geography of Nepal and the world" },
+    { "code": "A1.2", "part": "A", "perPaper": 6, "target": 650, "name": "History, Culture and Social System", "name_np": "इतिहास, संस्कृति र सामाजिक व्यवस्था", "scope": "Major world events; ancient, medieval and modern Nepal; people's movements; religions, culture, ethnicity, languages, literature and art" },
+    { "code": "A1.3", "part": "A", "perPaper": 6, "target": 650, "name": "Polity and Governance", "name_np": "शासन पद्धति र शासन", "scope": "Constitution, political system, rights-based issues, evolution of Nepalese administration" },
+    { "code": "A1.4", "part": "A", "perPaper": 6, "target": 650, "name": "Economic Development", "name_np": "आर्थिक विकास", "scope": "Infrastructure (agriculture, industry, trade, tourism, transport, communication, education, health, electricity); planning, resources, growth, employment; Nepal's economic interaction with the world" },
+    { "code": "A1.5", "part": "A", "perPaper": 6, "target": 650, "name": "Sustainable Development and Environment", "name_np": "दिगो विकास र वातावरण", "scope": "Sustainable development, ecology, biodiversity, climate change, demography, urbanisation, settlement, pollution, natural resources and national heritage" },
+    { "code": "A1.6", "part": "A", "perPaper": 6, "target": 650, "name": "Science and Technology", "name_np": "विज्ञान र प्रविधि", "scope": "Discoveries, inventions and scientists; impact on society; evolution, heredity, health and diseases" },
+    { "code": "A1.7", "part": "A", "perPaper": 6, "target": 650, "name": "International Affairs and Institutions", "name_np": "अन्तर्राष्ट्रिय मामिला तथा संघसंस्था", "scope": "Relations with SAARC countries, China, USA, UK, Russia, France, Germany, Switzerland, Japan; UN system and multilateral arrangements" },
+    { "code": "A1.8", "part": "A", "perPaper": 8, "target": 950, "name": "Current Affairs", "name_np": "समसामयिक घटना", "scope": "National and international events: politics, society, culture, economy, science, sports, books, prizes, arts, literature, music, personalities", "expires": true },
+    { "code": "B2.1", "part": "B", "perPaper": 6, "target": 500, "name": "Verbal Reasoning", "name_np": "शाब्दिक तर्क", "scope": "Series, analogy, classification, coding-decoding, missing character, direction and distance, ranking, assertion-reason, induction, deduction, courses of action" },
+    { "code": "B2.2", "part": "B", "perPaper": 6, "target": 500, "name": "Non-verbal Reasoning", "name_np": "अशाब्दिक तर्क", "scope": "Figure series, analogy, classification, Venn diagrams, matrices, figure counting, dot situation, mirror and water images, embedded figures" },
+    { "code": "B2.3", "part": "B", "perPaper": 6, "target": 500, "name": "Quantitative Aptitude", "name_np": "संख्यात्मक अभिरुचि", "scope": "Arithmetic, percentage, fraction, decimal, ratio, average, profit and loss, calendar, time and work" },
+    { "code": "B2.4", "part": "B", "perPaper": 6, "target": 500, "name": "General Mental Ability", "name_np": "सामान्य मानसिक क्षमता", "scope": "General mental ability, logical reasoning and analytical ability" },
+    { "code": "B2.5", "part": "B", "perPaper": 6, "target": 500, "name": "Data Interpretation", "name_np": "तथ्याङ्क विश्लेषण", "scope": "Charts, graphs, tables and data sufficiency" },
+    { "code": "C3.1", "part": "C", "perPaper": 5, "target": 400, "name": "Comprehension", "name_np": "बोध", "scope": "Fact finding, inference, core theme, true/false, issues raised, language-based questions on a passage" },
+    { "code": "C3.2", "part": "C", "perPaper": 7, "target": 800, "name": "Vocabulary", "name_np": "शब्दभण्डार", "scope": "Literal/figurative/contextual meaning, one-word substitution, synonyms/antonyms, derivatives, homonyms/homophones" },
+    { "code": "C3.3", "part": "C", "perPaper": 8, "target": 800, "name": "Syntactic Ability", "name_np": "वाक्यगत क्षमता", "scope": "Agreement, tense, parallelism, clauses, modifiers, conditionals, phrasal expressions, shifts, transformations, prepositions/conjunctions, parts of speech" }
+  ],
+  "formats": ["mcq", "statements", "match", "assertion", "order", "odd", "fill"]
+}

@@ -3,6 +3,7 @@
  * Embed options on the <script> tag:
  *   data-base="https://…/section-officer-quiz-Copy/"   (default: folder of this script)
  *   data-unit="A1.3"     open practice for one syllabus unit (for topic-wise Blogger posts)
+ *   data-topic="Number series"   with data-unit: a practice page for one topic only (unseen questions first)
  *   data-mode="mock"     open straight to the full-mock picker
  *   data-repo="https://github.com/<user>/<repo>"   enables the "Report an error" link
  */
@@ -15,6 +16,7 @@
   const REPO = script.dataset.repo || "https://github.com/dinojflutter/section-officer-quiz-Copy";
   const START_UNIT = script.dataset.unit || "";
   const START_MODE = script.dataset.mode || "";
+  const START_TOPIC = script.dataset.topic || "";  // with data-unit: practise one topic only, e.g. data-unit="B2.1" data-topic="Number series"
   const KEY = "soQuiz_v2_", SAVE = KEY + "attempt", LANG = KEY + "lang", STATS = KEY + "stats", HIST = KEY + "history";
 
   const state = { index: null, mode: null, title: "", questions: [], stimuli: {}, i: 0, answers: {}, marked: {}, startedAt: 0, duration: 0, submitted: false, timer: null };
@@ -68,6 +70,7 @@
   /* ---------- home ---------- */
   function home() {
     stopTimer(); state.questions = []; state.submitted = false; clearAlert();
+    if (START_TOPIC && START_UNIT) return topicPanel();  // topic page never leaves its topic
     const ix = state.index, saved = store.get(SAVE, null), stats = store.get(STATS, {}), hist = store.get(HIST, []);
     const parts = { A: 0, B: 0, C: 0 }; ix.units.forEach(u => parts[u.part] += u.count);
     const weak = ix.units.map(u => ({ u, s: stats[u.code] })).filter(x => x.s && x.s.n >= 10).map(x => ({ ...x, p: x.s.c / x.s.n })).sort((a, b) => a.p - b.p).slice(0, 4);
@@ -162,6 +165,34 @@
       }
       const u = unitInfo(code);
       begin("unit", `${code} ${u.name}${l2 ? " (Level II)" : ""}`, picked, d.stimuli, picked.length * 60, null);
+    } catch (e) { fail(e); }
+  }
+
+  /* ---------- one-topic practice page (data-topic) ---------- */
+  function topicPanel() {
+    const u = unitInfo(START_UNIT), saved = store.get(SAVE, null);
+    main.innerHTML = `<section class="so-panel"><span class="so-eyebrow">TOPIC PRACTICE · ${esc(u.code)} ${esc(u.name)}</span><h2>${esc(START_TOPIC)}</h2>
+      <p class="so-muted">Each set gives you new questions first, with 1 minute per question, +1 for a correct answer and −0.20 for a wrong one. After you submit, every question shows the answer with a step-by-step explanation.</p>
+      ${saved ? `<div class="so-resume"><div><strong>Unfinished attempt found</strong><p>${esc(saved.title || "")} – continue where you stopped.</p></div><button class="so-btn so-btn-primary" id="so-resume">Resume</button><button class="so-btn so-btn-light" id="so-discard">Discard</button></div>` : ""}
+      <div class="so-row"><button class="so-btn so-btn-primary" data-n="20">Start 20 questions</button><button class="so-btn so-btn-primary" data-n="50">Start 50 questions</button></div></section>`;
+    main.querySelectorAll("[data-n]").forEach(b => b.onclick = () => startTopic(Number(b.dataset.n)));
+    on("#so-resume", resume); on("#so-discard", () => { store.del(SAVE); home(); });
+  }
+
+  async function startTopic(n) {
+    loading();
+    try {
+      const slug = START_TOPIC.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+      let d;  // a dedicated page set (data/topics/<slug>.json) if it exists, else the topic's questions in the unit file
+      try { d = await getJSON(`data/topics/${slug}.json`); } catch (e) { d = await getJSON(`data/units/${START_UNIT}.json`); }
+      const pool = d.questions.filter(q => (q.topic || "") === START_TOPIC);
+      const SEEN = KEY + "seen_" + START_UNIT + "_" + START_TOPIC;
+      let seen = new Set(store.get(SEEN, []));
+      let fresh = pool.filter(q => !seen.has(q.id));
+      if (fresh.length < n) { seen = new Set(); fresh = pool; }  // whole topic done: start a new round
+      const picked = shuffle(fresh).slice(0, n);
+      picked.forEach(q => seen.add(q.id)); store.set(SEEN, [...seen]);
+      begin("unit", `${START_TOPIC} – ${picked.length} questions`, picked, d.stimuli, picked.length * 60, null);
     } catch (e) { fail(e); }
   }
 
@@ -289,7 +320,8 @@
 
   getJSON("data/index.json").then(ix => {
     state.index = ix;
-    if (START_UNIT && ix.units.some(u => u.code === START_UNIT)) unitPicker(START_UNIT);
+    if (START_TOPIC && START_UNIT && ix.units.some(u => u.code === START_UNIT)) topicPanel();
+    else if (START_UNIT && ix.units.some(u => u.code === START_UNIT)) unitPicker(START_UNIT);
     else if (START_MODE === "mock") startRandomMock();
     else home();
   }).catch(e => {

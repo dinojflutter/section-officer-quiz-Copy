@@ -116,6 +116,22 @@ The output is the same every time for a given seed. To add new kinds of question
 <script src="https://dinojflutter.github.io/section-officer-quiz-Copy/app.js?v=3" data-unit="A1.3"></script>
 ```
 
+**Topic page (one topic only)**, e.g. number series. New questions are shown first on each device:
+```html
+<div id="section-officer-quiz"></div>
+<link rel="stylesheet" href="https://dinojflutter.github.io/section-officer-quiz-Copy/styles.css?v=4">
+<script src="https://dinojflutter.github.io/section-officer-quiz-Copy/app.js?v=4" data-unit="B2.1" data-topic="Number series"></script>
+```
+
+### Number series bank
+
+`python generators/number_series.py --count 3000` writes `content/generated/B2.1-series.json`:
+17 PSC-style pattern families (differences in AP/GP/squares/cubes/primes, ×m±c, alternating operations,
+squares/cubes ± c, primes, Fibonacci, increasing multipliers, two interleaved series …), three kinds
+(next term, missing term, wrong term), trap distractors from plausible wrong rules, and a built-in check
+that rejects a series if another simple rule fits the shown terms with a different answer.
+Mocks still take at most 2 per paper (TOPIC_CAP).
+
 Other script options:
 - `data-mode="mock"` opens straight on the mock-paper list.
 - `data-repo="https://github.com/<user>/<repo>"` sets where the "Report an error" links point.

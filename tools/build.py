@@ -127,6 +127,7 @@ def main():
     stimuli = load_stimuli()
     by_unit = collections.defaultdict(list)
     past = collections.defaultdict(list)
+    page_only = collections.defaultdict(list)
     for _, q in iter_content():
         if q.get("status") not in PUBLISH:
             continue
@@ -140,6 +141,9 @@ def main():
         if ANSWERS_ENGLISH_ONLY:
             q.pop("explanation_np", None)
             q["options"] = [{k: v for k, v in o.items() if k != "text_np"} for o in q["options"]]
+        if q.get("pageOnly"):  # questions for one dedicated Blogger page only (data/topics/<slug>.json)
+            page_only[q["pageOnly"]].append(q)
+            continue
         by_unit[q["unit"]].append(q)
         if q.get("pastPaper"):
             pp = q["pastPaper"]
@@ -173,6 +177,11 @@ def main():
         dump_json(DATA / "past" / f"{slug}.json",
                   {"name": name, "questions": qs, "stimuli": stimuli_for(qs, stimuli)}, compact=True)
         past_index.append({"slug": slug, "name": name, "count": len(qs)})
+
+    for slug, qs in sorted(page_only.items()):
+        qs = sorted(qs, key=lambda q: q["id"])
+        dump_json(DATA / "topics" / f"{slug}.json", {"topic": slug, "questions": qs, "stimuli": stimuli_for(qs, stimuli)}, compact=True)
+        print(f"Page-only set {slug}: {len(qs)} questions (not used in mocks or unit practice)")
 
     total = sum(len(v) for v in by_unit.values())
     index = {
